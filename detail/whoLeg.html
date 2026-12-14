@@ -115,8 +115,265 @@
         justify-content: center;
       }
     }
+    .feature-list,
+    .steps-list {
+      margin: 12px 0 0;
+      padding-left: 1.4em;
+    }
+    .feature-list li,
+    .steps-list li {
+      margin-bottom: 10px;
+    }
+    .feature-list li:last-child,
+    .steps-list li:last-child {
+      margin-bottom: 0;
+    }
+    .steps-list li::marker {
+      color: #007bff;
+      font-weight: 700;
+    }
+    .section h3 {
+      margin: 20px 0 0;
+      font-size: 1.15rem;
+    }
+    .note {
+      margin: 16px 0 0;
+      font-size: 0.85rem;
+      color: #6c757d;
+      overflow-wrap: anywhere;
+    }
+    .note a,
+    .faq-answer a {
+      color: #007bff;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+    .faq-item[open] {
+      border-color: #cfe2ff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    .faq-item summary {
+      position: relative;
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 48px 14px 18px;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid rgba(0, 123, 255, 0.5);
+      outline-offset: 2px;
+    }
+    .faq-answer {
+      padding: 0 18px 16px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    @media (max-width: 480px) {
+      .faq-item summary {
+        padding: 12px 42px 12px 14px;
+      }
+      .faq-item summary::after {
+        right: 14px;
+      }
+      .faq-answer {
+        padding: 0 14px 14px;
+      }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="whoLeg" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html" />
+  <meta property="og:title" content="だれのあし - サポート" />
+  <meta property="og:description" content="いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/whoLeg.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "だれのあし",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html",
+        "description": "いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/whoLeg.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/1465352189",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "だれのあし - 足で当てる動物クイズ",
+        "datePublished": "2019-05-27",
+        "softwareVersion": "3.2.3",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/1465352189"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/WhoLeg/0.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/WhoLeg/1.png"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html",
+        "name": "だれのあし - サポート",
+        "description": "いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "だれのあしは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "だれのあしは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしは iPad でも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、だれのあしは iOS 17.0 以降の iPhone と iPad に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしには何問ありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "だれのあしには全60問の足の問題があります。1回のプレイでは10問に挑戦します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしには動物以外の足も出てきますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、だれのあしには動物のほか、神様や無機物の足も出てきます。簡単な問題から難しい問題まで、バリエーション豊富です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしの図鑑はどうやって埋めますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "だれのあしでは、クイズで正解した問題が図鑑に登録されます。何度もチャレンジして図鑑100%を目指しましょう。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしは子どもでも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、だれのあしの App Store での年齢区分は 4+ で、お子様から大人まで家族みんなで楽しめるクイズです。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "だれのあしの問い合わせ先はどこですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "だれのあし",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -143,12 +400,72 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>シンプルな操作で、すぐにクイズゲームを始められます。</p>
+      <h3>主な機能</h3>
+      <ul class="feature-list">
+        <li><strong>全60問の足クイズ</strong>：動物はもちろん、神様や無機物まで、いろいろな足の問題を用意しています。簡単な問題から難しい問題まであります。</li>
+        <li><strong>1プレイ10問</strong>：1回のプレイで10問に挑戦します。ちょっとした暇つぶしにもおすすめです。</li>
+        <li><strong>スコアで変わる結果画面</strong>：正解した数によって、結果画面のイラストが変化します。</li>
+        <li><strong>図鑑</strong>：正解した問題は図鑑に登録されます。図鑑100%を目指してチャレンジしましょう。</li>
+      </ul>
       <div class="screenshots-group">
         <img src="../image/WhoLeg/0.png" alt="アプリ画面1" class="screenshot" />
         <img src="../image/WhoLeg/1.png" alt="アプリ画面2" class="screenshot" />
       </div>
     </section>
     
+    <section class="section">
+      <h2>遊び方</h2>
+      <ol class="steps-list">
+        <li>クイズを始めると、足の問題が出題されます。</li>
+        <li>足の特徴をよく見て、だれの足かを答えます。</li>
+        <li>10問答えると結果画面へ。正解した数によって、結果画面のイラストが変わります。</li>
+        <li>正解した問題は図鑑に登録されます。図鑑100%を目指して、何度でもチャレンジしましょう。</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>動作環境</h2>
+      <ul class="feature-list">
+        <li>対応環境：iOS 17.0 以降の iPhone・iPad</li>
+        <li>価格：App Store から無料でダウンロードできます。</li>
+        <li>年齢区分：4+（お子様から大人まで楽しめます）</li>
+      </ul>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>だれのあしは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>だれのあしは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしは iPad でも遊べますか？</summary>
+          <div class="faq-answer"><p>はい、だれのあしは iOS 17.0 以降の iPhone と iPad に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしには何問ありますか？</summary>
+          <div class="faq-answer"><p>だれのあしには全60問の足の問題があります。1回のプレイでは10問に挑戦します。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしには動物以外の足も出てきますか？</summary>
+          <div class="faq-answer"><p>はい、だれのあしには動物のほか、神様や無機物の足も出てきます。簡単な問題から難しい問題まで、バリエーション豊富です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしの図鑑はどうやって埋めますか？</summary>
+          <div class="faq-answer"><p>だれのあしでは、クイズで正解した問題が図鑑に登録されます。何度もチャレンジして図鑑100%を目指しましょう。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしは子どもでも遊べますか？</summary>
+          <div class="faq-answer"><p>はい、だれのあしの App Store での年齢区分は 4+ で、お子様から大人まで家族みんなで楽しめるクイズです。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>だれのあしの問い合わせ先はどこですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter</a> で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

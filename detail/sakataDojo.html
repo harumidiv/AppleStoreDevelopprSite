@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="酒田道場は、実例チャートを使ってローソク足30パターンをクイズと図鑑で学べるiPhone・iPadアプリです。" />
+  <meta name="description" content="酒田道場は、実例チャートを使ってローソク足58パターンをクイズと図鑑で学べるiPhone・iPadアプリです。" />
   <meta name="theme-color" content="#050713" />
   <meta name="okiba-verification" content="okiba-6744a45a7d52c54e3b95461aeb374dd2">
   <meta name="apple-itunes-app" content="app-id=6798115410" />
   <meta property="og:title" content="酒田道場 - ローソク足クイズ＆パターン図鑑" />
-  <meta property="og:description" content="実例チャートで、酒田の型を楽しく学ぶ。2つのクイズと30パターン図鑑を収録。" />
+  <meta property="og:description" content="実例チャートで、酒田の型を楽しく学ぶ。2つのクイズと58パターン図鑑を収録。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html" />
   <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/SakataDojo/01_title.jpg" />
@@ -551,8 +551,211 @@
       .hero-shot.main { animation: none; }
       .button, .feature { transition: none; }
     }
+
+    .faq h2 { margin-bottom: 30px; font-size: clamp(1.8rem, 4vw, 2.8rem); }
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--surface);
+      transition: border-color .2s ease;
+    }
+    .faq-item[open] { border-color: rgba(62,216,255,.28); }
+    .faq-item summary {
+      position: relative;
+      list-style: none;
+      cursor: pointer;
+      padding: 20px 64px 20px 24px;
+      border-radius: 20px;
+      font-weight: 800;
+      font-size: 1.02rem;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 22px;
+      top: 50%;
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      transform: translateY(-50%);
+      border-radius: 50%;
+      color: var(--cyan);
+      background: rgba(62,216,255,.12);
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; }
+    .faq-item summary:hover { background: rgba(255,255,255,.03); }
+    .faq-item summary:focus-visible { outline: 3px solid rgba(62,216,255,.68); outline-offset: 3px; }
+    .faq-answer { padding: 0 24px 22px; }
+    .faq-answer p { margin: 0; color: var(--muted); }
+    .faq-answer a { color: var(--cyan); font-weight: 800; text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 18px 56px 18px 18px; font-size: .98rem; }
+      .faq-item summary::after { right: 16px; }
+      .faq-answer { padding: 0 18px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .faq-item { transition: none; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="sakataDojo" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "酒田道場",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html",
+        "description": "酒田道場は、実例チャートを使ってローソク足58パターンをクイズと図鑑で学べるiPhone・iPadアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/sakataDojo.png",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "iOS 18.6 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6798115410",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "酒田道場 - ローソク足チャート練習",
+        "datePublished": "2026-09-02",
+        "softwareVersion": "1.7.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6798115410"
+        },
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html",
+        "name": "酒田道場 - ローソク足クイズ＆パターン図鑑",
+        "description": "酒田道場は、実例チャートを使ってローソク足58パターンをクイズと図鑑で学べるiPhone・iPadアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "酒田道場は無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "酒田道場は App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場はどの端末で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "酒田道場は iOS 18.6 以降の iPhone と iPad に対応しています。iPad ではチャートをより大きく表示して確認できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場ではどんなクイズができますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "チャートを見てその後に株価が上がるか下がるかを予想する「上昇／下落クイズ」と、ローソク足の並びからパターン名を4つの候補から選ぶ「パターン名4択」の2種類があります。問題数は10問・20問・50問・無限から選べます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場のチャートは実際の株価ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、酒田道場では実際の日本株の過去のチャートを実例として出題しています。答え合わせのあとは、パターン成立後の実際の値動きも確認できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場で学んだパターンを見返すことはできますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、酒田道場のパターン図鑑で、各パターンの意味・見方・実例チャートをいつでも確認できます。全58種のパターンが、上昇サインと下落サインに分けて整理されています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場は投資の助言をするアプリですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ、酒田道場はローソク足パターンの学習を目的としたアプリで、特定銘柄の売買や投資判断を推奨するものではありません。掲載している実例は過去のデータで、将来の値動きを保証しません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "酒田道場の問い合わせ先はどこですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter の DM で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "酒田道場",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -582,14 +785,14 @@
         </div>
         <ul class="hero-note" aria-label="対応情報">
           <li>iPhone・iPad対応</li>
-          <li>30パターン収録</li>
+          <li>58パターン収録</li>
           <li>自分のペースで反復</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="hero-stack">
           <img class="hero-shot left" src="../image/SakataDojo/02_direction.jpg?v=3" alt="上昇か下落かを予測するクイズ画面" width="739" height="1600" />
-          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="30パターンを確認できる図鑑画面" width="739" height="1600" />
+          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="58パターンを確認できる図鑑画面" width="739" height="1600" />
           <img class="hero-shot main" src="../image/SakataDojo/01_title.jpg?v=3" alt="酒田道場の出題形式と問題数を選ぶ画面" width="739" height="1600" />
         </div>
       </div>
@@ -597,7 +800,7 @@
   </header>
 
   <div class="statbar wrap" aria-label="アプリの収録内容">
-    <div class="stat"><strong>30</strong><span>ローソク足パターン</span></div>
+    <div class="stat"><strong>58</strong><span>ローソク足パターン</span></div>
     <div class="stat"><strong>2</strong><span>選べるクイズ形式</span></div>
     <div class="stat"><strong>10・20・50・∞</strong><span>選べる問題数</span></div>
   </div>
@@ -628,7 +831,7 @@
         </article>
         <article class="feature" data-number="4">
           <div class="feature-icon" aria-hidden="true">本</div>
-          <h3>30パターン図鑑</h3>
+          <h3>58パターン図鑑</h3>
           <p>上昇サインと下落サインに分けて、意味・見方・複数の実例チャートをいつでも復習できます。</p>
         </article>
       </div>
@@ -658,7 +861,7 @@
 
     <section class="section pattern-panel" id="patterns">
       <div class="pattern-panel-copy">
-        <p class="section-label">30 PATTERNS</p>
+        <p class="section-label">58 PATTERNS</p>
         <h2>酒田の型を、<br />ひとつずつ。</h2>
         <p>代表的な上昇・下落サインから複合パターンまで、実例と一緒に整理して学べます。</p>
       </div>
@@ -685,7 +888,7 @@
         <figure><img src="../image/SakataDojo/02_direction.jpg?v=2" alt="チャートを見て上昇か下落かを選ぶクイズ画面" loading="lazy" width="739" height="1600" /><figcaption>上昇／下落クイズ</figcaption></figure>
         <figure><img src="../image/SakataDojo/03_pattern.jpg?v=2" alt="ローソク足パターン名を4択で答える画面" loading="lazy" width="739" height="1600" /><figcaption>パターン名4択</figcaption></figure>
         <figure><img src="../image/SakataDojo/04_answer.jpg?v=4" alt="正解とパターン成立後の値動きを表示した画面" loading="lazy" width="739" height="1600" /><figcaption>答えとその後</figcaption></figure>
-        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="ローソク足30パターンを一覧できる図鑑画面" loading="lazy" width="739" height="1600" /><figcaption>30パターン図鑑</figcaption></figure>
+        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="ローソク足58パターンを一覧できる図鑑画面" loading="lazy" width="739" height="1600" /><figcaption>58パターン図鑑</figcaption></figure>
       </div>
     </section>
 
@@ -700,6 +903,40 @@
       <div>
         <h2 id="investment-notice">投資についてのご注意</h2>
         <p>本アプリはローソク足パターンの学習を目的としたもので、特定銘柄の売買や投資判断を推奨するものではありません。掲載する実例は過去のデータであり、将来の値動きを保証しません。</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>酒田道場は無料で使えますか？</summary>
+          <div class="faq-answer"><p>酒田道場は App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場はどの端末で使えますか？</summary>
+          <div class="faq-answer"><p>酒田道場は iOS 18.6 以降の iPhone と iPad に対応しています。iPad ではチャートをより大きく表示して確認できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場ではどんなクイズができますか？</summary>
+          <div class="faq-answer"><p>チャートを見てその後に株価が上がるか下がるかを予想する「上昇／下落クイズ」と、ローソク足の並びからパターン名を4つの候補から選ぶ「パターン名4択」の2種類があります。問題数は10問・20問・50問・無限から選べます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場のチャートは実際の株価ですか？</summary>
+          <div class="faq-answer"><p>はい、酒田道場では実際の日本株の過去のチャートを実例として出題しています。答え合わせのあとは、パターン成立後の実際の値動きも確認できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場で学んだパターンを見返すことはできますか？</summary>
+          <div class="faq-answer"><p>はい、酒田道場のパターン図鑑で、各パターンの意味・見方・実例チャートをいつでも確認できます。全58種のパターンが、上昇サインと下落サインに分けて整理されています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場は投資の助言をするアプリですか？</summary>
+          <div class="faq-answer"><p>いいえ、酒田道場はローソク足パターンの学習を目的としたアプリで、特定銘柄の売買や投資判断を推奨するものではありません。掲載している実例は過去のデータで、将来の値動きを保証しません。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道場の問い合わせ先はどこですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter の DM</a> で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

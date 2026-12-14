@@ -92,6 +92,99 @@
         align-items: center;
         margin-top: 25px;
     }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+    .feature-list li {
+      background-color: #f8f9fa;
+      border-left: 4px solid #a29bfe;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .feature-list h3 {
+      margin: 0 0 4px;
+      font-size: 1.1rem;
+    }
+    .feature-list p {
+      margin: 0;
+    }
+    .spec-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .spec-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #e9ecef;
+    }
+    .spec-list li:last-child {
+      border-bottom: none;
+    }
+    .spec-list strong {
+      display: inline-block;
+      min-width: 7em;
+      margin-right: 8px;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      display: block;
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 48px 14px 18px;
+      font-weight: 600;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.3rem;
+      font-weight: 700;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid #007bff;
+      outline-offset: -3px;
+      border-radius: 10px;
+    }
+    .faq-item[open] summary {
+      border-bottom: 1px solid #e9ecef;
+    }
+    .faq-answer {
+      padding: 14px 18px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    .faq-answer a {
+      color: #007bff;
+    }
     footer {
       text-align: center;
       padding: 20px;
@@ -110,6 +203,9 @@
       .media-card img {
         margin: 0;
       }
+      .feature-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
       .screenshots-group {
         flex-direction: row;
         justify-content: center;
@@ -117,6 +213,162 @@
     }
   </style>
   <script src="../site-i18n/lang.js" data-page="digiralBookmark" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html" />
+  <meta property="og:title" content="まんがのしおり - サポート" />
+  <meta property="og:description" content="たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/DigitalBookmark.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "まんがのしおり",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html",
+        "description": "たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/DigitalBookmark.png",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "iOS 26.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6469087739",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "まんがのしおり - 漫画の読書記録",
+        "datePublished": "2023-10-12",
+        "softwareVersion": "1.4.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6469087739"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/digitalBookmark/0.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/digitalBookmark/1.png"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html",
+        "name": "まんがのしおり - サポート",
+        "description": "たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "まんがのしおりは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "まんがのしおりは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "まんがのしおりはどの端末で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "まんがのしおりは iPhone と iPad に対応しています。iOS 26.0 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "まんがのしおりでは何ができますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "まんがのしおりは、いろんなサイトで読んでいる漫画を一括管理し、何巻・何話まで読んだかを記録できるアプリです。読んだ場所を忘れても、続きから漫画を読むことができます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ブラウザで読んでいる漫画をまんがのしおりに保存するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ブラウザの共有ボタンから、読んでいる漫画をまんがのしおりに保存できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "まんがのしおりに記録した内容は外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "まんがのしおりで記録した内容はお使いの端末内に保存され、開発者のサーバーへ送信されることはありません。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "まんがのしおりについての問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter（@u11238123）で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "まんがのしおり",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -143,12 +395,71 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>シンプルな操作で、すぐにどのサイトで何巻、何話まで読んだかを管理できます。</p>
+      <ul class="feature-list">
+        <li>
+          <h3>漫画を一括管理</h3>
+          <p>いろんなサイトで読んでいる漫画を、ひとつのアプリでまとめて管理できます。</p>
+        </li>
+        <li>
+          <h3>続きからすぐに読める</h3>
+          <p>どこまで読んだかを記録しておけるので、読んだ場所を忘れても続きから漫画を読むことができます。</p>
+        </li>
+        <li>
+          <h3>ブラウザの共有ボタンから保存</h3>
+          <p>ブラウザで読んでいる漫画は、共有ボタンからまんがのしおりに保存できます。</p>
+        </li>
+        <li>
+          <h3>ちょっとしたミニゲーム</h3>
+          <p>タグに漫画が1冊もないときは、本の山を飛び越えるミニゲームで遊べます。</p>
+        </li>
+      </ul>
+
       <div class="screenshots-group">
         <img src="../image/digitalBookmark/0.png" alt="アプリ画面1" class="screenshot" />
         <img src="../image/digitalBookmark/1.png" alt="アプリ画面2" class="screenshot" />
       </div>
     </section>
     
+    <section class="section">
+      <h2>動作環境・ご利用にあたって</h2>
+      <ul class="spec-list">
+        <li><strong>対応端末</strong>iPhone・iPad</li>
+        <li><strong>対応 OS</strong>iOS 26.0 以降</li>
+        <li><strong>価格</strong>App Store から無料でダウンロードできます</li>
+        <li><strong>対応言語</strong>日本語、英語、中国語、韓国語、フランス語、ドイツ語、スペイン語</li>
+      </ul>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>まんがのしおりは無料で使えますか？</summary>
+          <div class="faq-answer"><p>まんがのしおりは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>まんがのしおりはどの端末で使えますか？</summary>
+          <div class="faq-answer"><p>まんがのしおりは iPhone と iPad に対応しています。iOS 26.0 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>まんがのしおりでは何ができますか？</summary>
+          <div class="faq-answer"><p>まんがのしおりは、いろんなサイトで読んでいる漫画を一括管理し、何巻・何話まで読んだかを記録できるアプリです。読んだ場所を忘れても、続きから漫画を読むことができます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ブラウザで読んでいる漫画をまんがのしおりに保存するには？</summary>
+          <div class="faq-answer"><p>ブラウザの共有ボタンから、読んでいる漫画をまんがのしおりに保存できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>まんがのしおりに記録した内容は外部に送信されますか？</summary>
+          <div class="faq-answer"><p>まんがのしおりで記録した内容はお使いの端末内に保存され、開発者のサーバーへ送信されることはありません。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>まんがのしおりについての問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter（@u11238123）</a>で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

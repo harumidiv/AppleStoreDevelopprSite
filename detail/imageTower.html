@@ -386,8 +386,219 @@
       .hero-shot.main { animation: none; }
       .button { transition: none; }
     }
+
+    /* よくある質問 */
+    .faq-list { display: grid; gap: 16px; max-width: 900px; }
+    .faq-item {
+      border: var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      box-shadow: 4px 4px 0 var(--ink);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 1.06rem;
+      font-weight: 800;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--yellow);
+      font-size: 1.2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--sky); }
+    .faq-item summary:hover { background: var(--cream); }
+    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -6px; border-radius: 16px; }
+    .faq-answer { padding: 0 22px 20px; }
+    .faq-answer p { margin: 0; color: var(--muted); font-weight: 500; }
+    .faq-answer p + p { margin-top: 8px; }
+    .faq-answer a { font-weight: 900; color: #c4451b; text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 16px 18px; font-size: 1rem; }
+      .faq-answer { padding: 0 18px 18px; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="imageTower" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "のっけタワー",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html",
+        "description": "のっけタワーは、写真から切り抜いた被写体を積み上げていくタワーゲームです。ペットや食べもの、推しのグッズを切り抜いて、どこまで高く積めるかチャレンジ。作ったステージはコードで友達に共有できるiPhone・iPadアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/imageTower.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 26.2 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6822193103",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "のっけタワー - 写真を積むバランスゲーム",
+        "datePublished": "2026-10-21",
+        "softwareVersion": "1.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6822193103"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/screen_editor.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/screen_result.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/screen_game.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/screen_home.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/01_tower.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/02_create.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/03_stages.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ImageTower/04_share.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html",
+        "name": "のっけタワー - 写真が、タワーになる。",
+        "description": "のっけタワーは、写真から切り抜いた被写体を積み上げていくタワーゲームです。ペットや食べもの、推しのグッズを切り抜いて、どこまで高く積めるかチャレンジ。作ったステージはコードで友達に共有できるiPhone・iPadアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "のっけタワーは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "のっけタワーは App Store から無料でダウンロードして遊べます。アプリ内には広告が表示されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "のっけタワーは iPad でも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iPhone と iPad の両方で遊べます。iOS 26.2 以降（iPad は iPadOS 26.2 以降）が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "のっけタワーはどうやって遊びますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "上から落ちてくる素材を左右に動かし、指を離すと落下します。右下のボタンで素材を回転させながら、バランスを崩さずにどこまで高く積めるかチャレンジします。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "写真の被写体はどの端末でも切り抜けますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "被写体の自動切り抜きは、対応している端末でのみ利用できます。写真アプリでコピーした切り抜き画像を、そのまま追加することもできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "のっけタワーで自分だけのステージを作るには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "切り抜いた素材を6〜11個選んで、落ちてくる順番を決めるだけで作れます。好きな名前をつけて保存すると、「マイステージ」からいつでも遊べます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ステージを友だちと共有するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "作ったステージは8文字の共有コードで友だちに送れ、友だちはコードを入力するとそのステージで遊べます。ステージの共有には iCloud へのサインインが必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "のっけタワーで使った写真は外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "切り抜いた画像と作ったステージは、端末内にのみ保存します。共有コードを発行したときだけ、そのステージの切り抜き画像とステージ名を iCloud（CloudKit）の公開データベースにアップロードし、コードを知っている人なら誰でも受け取れます。共有は「共有をやめる」またはステージの削除でいつでも停止できます。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "のっけタワー",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -517,6 +728,43 @@
         <figure><img src="../image/ImageTower/02_create.jpg" alt="好きな写真でステージをつくる" loading="lazy" width="739" height="1605" /><figcaption>ステージをつくる</figcaption></figure>
         <figure><img src="../image/ImageTower/03_stages.jpg" alt="自分だけのステージをいつでも遊べる" loading="lazy" width="739" height="1605" /><figcaption>マイステージ</figcaption></figure>
         <figure><img src="../image/ImageTower/04_share.jpg" alt="どこまで積める？結果はスクショでかんたんシェア" loading="lazy" width="739" height="1605" /><figcaption>結果をシェア</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>のっけタワーは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>のっけタワーは App Store から無料でダウンロードして遊べます。アプリ内には広告が表示されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>のっけタワーは iPad でも遊べますか？</summary>
+          <div class="faq-answer"><p>iPhone と iPad の両方で遊べます。iOS 26.2 以降（iPad は iPadOS 26.2 以降）が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>のっけタワーはどうやって遊びますか？</summary>
+          <div class="faq-answer"><p>上から落ちてくる素材を左右に動かし、指を離すと落下します。右下のボタンで素材を回転させながら、バランスを崩さずにどこまで高く積めるかチャレンジします。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>写真の被写体はどの端末でも切り抜けますか？</summary>
+          <div class="faq-answer"><p>被写体の自動切り抜きは、対応している端末でのみ利用できます。写真アプリでコピーした切り抜き画像を、そのまま追加することもできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>のっけタワーで自分だけのステージを作るには？</summary>
+          <div class="faq-answer"><p>切り抜いた素材を6〜11個選んで、落ちてくる順番を決めるだけで作れます。好きな名前をつけて保存すると、「マイステージ」からいつでも遊べます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ステージを友だちと共有するには？</summary>
+          <div class="faq-answer"><p>作ったステージは8文字の共有コードで友だちに送れ、友だちはコードを入力するとそのステージで遊べます。ステージの共有には iCloud へのサインインが必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>のっけタワーで使った写真は外部に送信されますか？</summary>
+          <div class="faq-answer"><p>切り抜いた画像と作ったステージは、端末内にのみ保存します。共有コードを発行したときだけ、そのステージの切り抜き画像とステージ名を iCloud（CloudKit）の公開データベースにアップロードし、コードを知っている人なら誰でも受け取れます。共有は「共有をやめる」またはステージの削除でいつでも停止できます。</p></div>
+        </details>
       </div>
     </section>
 

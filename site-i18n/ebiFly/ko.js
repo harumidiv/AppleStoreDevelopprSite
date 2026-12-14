@@ -147,6 +147,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>에비후라이는 무료로 플레이할 수 있나요?</summary>
+          <div class="faq-answer"><p>에비후라이는 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이는 iPad에서도 플레이할 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 에비후라이는 iPhone과 iPad를 지원합니다. iOS 17.6 이상이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이는 어떤 게임인가요?</summary>
+          <div class="faq-answer"><p>새우를 만들고, 튀김옷을 입혀 튀기고, 소스를 뿌린 뒤 하늘로 발사해 장애물을 피하며 얼마나 높이 날 수 있는지 겨루는 액션 게임입니다. 최종 비행 거리가 점수가 됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이를 더 멀리 날리는 요령이 있나요?</summary>
+          <div class="faq-answer"><p>빵가루와 튀김 정도로 연료가, 소스로 상승 속도가 정해집니다. 튀길 때는 황금빛을 노리고, 소스를 뿌릴 때는 iPhone을 많이 흔들수록 빠르게 상승합니다. 나는 동안 소스 병을 먹으면 연료가 보충됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이가 잘 안 될 때는 어떻게 하나요?</summary>
+          <div class="faq-answer"><p>흔들어도 반응이 없을 때는 화면을 탭해도 소스를 뿌릴 수 있습니다. 기울이기 어려울 때는 화면을 좌우로 드래그해도 피할 수 있습니다. 랭킹이 보이지 않을 때는 기기의 '설정'에서 Game Center에 로그인해 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이는 움직임 데이터나 기록을 외부로 보내나요?</summary>
+          <div class="faq-answer"><p>iPhone을 흔들고 기울이는 움직임은 조작을 위해서만 기기 안에서 사용되며, 외부로 전송되지 않습니다. 만든 새우와 기록은 기기 안에만 저장되고, 랭킹을 위해 비행 거리를 Apple의 Game Center로 전송합니다. 광고 표시에는 Google AdMob을 사용합니다(자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요).</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>에비후라이에 관한 문의나 버그 제보는 어디로 하면 되나요?</summary>
+          <div class="faq-answer"><p>의견, 요청, 버그 제보는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="에비후라이 다운로드">
       <img class="download-icon" src="../image/icon/ebiFly.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>진정한 에비 플라이어는 <wbr />누구!?</h2><p>튀김옷을 입히고, 튀겨서, 하늘 저편으로. 무료로 즐길 수 있어요.</p></div>

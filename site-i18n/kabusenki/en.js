@@ -27,11 +27,74 @@ window.SITE_I18N = window.SITE_I18N || {};
     <section class="section">
       <h2>Features</h2>
       <p>Leave a note when you buy a stock, and save how you felt at that moment with an emoji.</p>
+      <ul class="feature-list">
+        <li>
+          <h3>Log your trades</h3>
+          <p>Record your buy and sell history in detail. Holding days and profit or loss are calculated automatically.</p>
+        </li>
+        <li>
+          <h3>Performance analysis</h3>
+          <p>Look back on your annual profit and loss, win rate, number of trades, average holding days, how you felt when trading, and more.</p>
+        </li>
+        <li>
+          <h3>Learn from your trades</h3>
+          <p>Analyze the patterns in your winning and losing trades to get an objective view of your trading style.</p>
+        </li>
+        <li>
+          <h3>Keep notes and feelings</h3>
+          <p>Leave a note when you buy a stock, and save how you felt at that moment with an emoji.</p>
+        </li>
+        <li>
+          <h3>Review on the chart</h3>
+          <p>Enter a ticker code to pull out your buy and sell timing, then see on the results screen exactly where on the chart you bought.</p>
+        </li>
+      </ul>
+
       <div class="screenshots-group">
         <img src="../image/Kabusenki/iPhone0.png" alt="App screen 1" class="screenshot" />
         <img src="../image/Kabusenki/iPhone1.png" alt="App screen 2" class="screenshot" />
         <img src="../image/Kabusenki/iPhone2.png" alt="App screen 3" class="screenshot" />
         <img src="../image/Kabusenki/iPhone3.png" alt="App screen 4" class="screenshot" />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Requirements</h2>
+      <ul class="spec-list">
+        <li><strong>Designed for</strong>Logging and analyzing Japanese stock trades</li>
+        <li><strong>Devices</strong>iPhone and iPad</li>
+        <li><strong>OS</strong>iOS 26.0 or later</li>
+        <li><strong>Price</strong>Free to download on the App Store</li>
+      </ul>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Stock War Chronicles free?</summary>
+          <div class="faq-answer"><p>Stock War Chronicles is free to download on the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which devices does Stock War Chronicles support?</summary>
+          <div class="faq-answer"><p>Stock War Chronicles works on iPhone and iPad. It requires iOS 26.0 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of stock trades is Stock War Chronicles for?</summary>
+          <div class="faq-answer"><p>Stock War Chronicles is an investment notebook app dedicated to logging and analyzing Japanese stock trades. When you record your buys and sells, holding days and profit or loss are calculated automatically.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What can I review in Stock War Chronicles?</summary>
+          <div class="faq-answer"><p>In Stock War Chronicles, you can look back on your annual profit and loss, win rate, number of trades, average holding days, how you felt when trading, and more. The results screen also shows where on the chart you bought.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the trade data I record in Stock War Chronicles sent anywhere?</summary>
+          <div class="faq-answer"><p>The trade records you enter in Stock War Chronicles are saved on your device and are never sent to the developer&#39;s servers. For details, please see the <a href="../privacy.html">Privacy Policy</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How can I contact the developer of Stock War Chronicles?</summary>
+          <div class="faq-answer"><p>Feedback, requests, and bug reports are welcome on <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter (@u11238123)</a>.</p></div>
+        </details>
       </div>
     </section>
 

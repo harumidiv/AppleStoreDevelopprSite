@@ -142,6 +142,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常見問題</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>KUTTUKE 可以免費玩嗎？</summary>
+          <div class="faq-answer"><p>KUTTUKE 可以在 App Store 免費下載。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE 支援哪些裝置？</summary>
+          <div class="faq-answer"><p>KUTTUKE 支援 iPhone 和 iPad，需要 iOS 18.6 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>在 KUTTUKE 使用的照片會傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>照片去背後的圖片、製作的關卡以及錄製的進化音效只會儲存在裝置內，而且只會讀取你自己選擇的照片。只有在透過「分享給朋友」產生分享代碼時，該關卡的去背圖片、進化音效和關卡名稱才會上傳到 Apple iCloud（CloudKit）的公開資料庫，知道代碼的任何人都能接收。詳情請參閱<a href="../privacy.html">隱私權政策</a>。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何把 KUTTUKE 的關卡分享給朋友？</summary>
+          <div class="faq-answer"><p>做好的關卡可以用 8 個字元的分享代碼傳給朋友。收到的朋友也能用同樣的照片和進化音效來玩。選擇「停止分享」或刪除關卡，即可隨時停止分享。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何變更 KUTTUKE 的進化音效？</summary>
+          <div class="faq-answer"><p>在「進階設定」中，可以為每張照片設定進化時播放的音效。可以當場錄音，也可以選擇音訊檔案。未設定音效的照片會播放預設的「啵嚶」。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何參加 KUTTUKE 的排行榜？</summary>
+          <div class="faq-answer"><p>登入 Game Center 後，即可參加依使用的照片數量（6～11 個）劃分的排行榜。為了排行榜功能，遊戲分數會傳送到 Apple 的 Game Center。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>關於 KUTTUKE，該如何聯絡？</summary>
+          <div class="faq-answer"><p>歡迎透過 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊（@u11238123）</a>提供意見、需求或回報問題。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載 KUTTUKE">
       <img class="download-icon" src="../image/icon/kuttuke.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>用心愛的照片，<wbr />來合體吧。</h2><p>用自己的照片來玩的掉落益智遊戲。</p></div>

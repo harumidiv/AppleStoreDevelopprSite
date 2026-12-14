@@ -139,6 +139,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>青空俊达可以免费使用吗？</summary>
+          <div class="faq-answer"><p>青空俊达可在 App Store 免费下载使用。应用内会显示广告。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊达可以读哪些书？</summary>
+          <div class="faq-answer"><p>可以阅读青空文库公开的作品，如夏目漱石、芥川龙之介、宫泽贤治、太宰治等作家的作品。收录作品均为著作权保护期已届满的作品。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊达可以在 iPad 上使用吗？</summary>
+          <div class="faq-answer"><p>iPhone 和 iPad 均可使用。需要 iOS 26.2 或更高版本（iPad 需要 iPadOS 26.2 或更高版本）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>俊达萌朗读的声音可以更换吗？</summary>
+          <div class="faq-answer"><p>在阅读界面按一下按钮，俊达萌就会为你朗读。声音可从普通、甜美、傲娇、性感、耳语、悄悄话、有气无力、泪眼汪汪 8 种中选择。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>关闭屏幕后还会继续朗读吗？</summary>
+          <div class="faq-answer"><p>会。在使用其他应用或关闭屏幕时也会继续朗读，还能在锁定屏幕上暂停或继续。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊达可以离线阅读吗？</summary>
+          <div class="faq-answer"><p>借过一次的书即使没有网络也能阅读。获取作品列表和下载书籍时需要连接互联网。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何联系青空俊达的开发者？</summary>
+          <div class="faq-answer"><p>欢迎通过开发者的 Twitter（<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>）私信提出意见、建议或反馈问题。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载青空俊达">
       <img class="download-icon" src="../image/icon/aozoraZunda.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>和俊达萌一起，<wbr />读名作吧。</h2><p>边走边找，还能听朗读的阅读应用。</p></div>

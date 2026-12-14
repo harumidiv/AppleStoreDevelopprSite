@@ -92,6 +92,99 @@
         align-items: center;
         margin-top: 25px;
     }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+    .feature-list li {
+      background-color: #f8f9fa;
+      border-left: 4px solid #a29bfe;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .feature-list h3 {
+      margin: 0 0 4px;
+      font-size: 1.1rem;
+    }
+    .feature-list p {
+      margin: 0;
+    }
+    .spec-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .spec-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #e9ecef;
+    }
+    .spec-list li:last-child {
+      border-bottom: none;
+    }
+    .spec-list strong {
+      display: inline-block;
+      min-width: 7em;
+      margin-right: 8px;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      display: block;
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 48px 14px 18px;
+      font-weight: 600;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.3rem;
+      font-weight: 700;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid #007bff;
+      outline-offset: -3px;
+      border-radius: 10px;
+    }
+    .faq-item[open] summary {
+      border-bottom: 1px solid #e9ecef;
+    }
+    .faq-answer {
+      padding: 14px 18px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    .faq-answer a {
+      color: #007bff;
+    }
     footer {
       text-align: center;
       padding: 20px;
@@ -110,6 +203,9 @@
       .media-card img {
         margin: 0;
       }
+      .feature-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
       .screenshots-group {
         flex-direction: row;
         justify-content: center;
@@ -117,6 +213,164 @@
     }
   </style>
   <script src="../site-i18n/lang.js" data-page="kabusenki" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="株のトレードで戦った記録を感情やメモとともに記録するアプリです" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html" />
+  <meta property="og:title" content="かぶ戦記 - サポート" />
+  <meta property="og:description" content="株のトレードで戦った記録を感情やメモとともに記録するアプリです" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/kabusenki.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "かぶ戦記",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html",
+        "description": "株のトレードで戦った記録を感情やメモとともに記録するアプリです",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/kabusenki.png",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "iOS 26.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6752121856",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "かぶ戦記 - 株トレード記録と投資日記",
+        "datePublished": "2025-09-17",
+        "softwareVersion": "1.8.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6752121856"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kabusenki/iPhone0.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kabusenki/iPhone1.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kabusenki/iPhone2.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kabusenki/iPhone3.png"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html",
+        "name": "かぶ戦記 - サポート",
+        "description": "株のトレードで戦った記録を感情やメモとともに記録するアプリです",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "かぶ戦記は無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "かぶ戦記は App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "かぶ戦記はどの端末で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "かぶ戦記は iPhone と iPad に対応しています。iOS 26.0 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "かぶ戦記はどんな株の記録に使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "かぶ戦記は、日本株の取引記録と分析に特化した投資ノートアプリです。購入・売却の履歴を記録すると、保有日数や損益が自動で計算されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "かぶ戦記ではどんな振り返りができますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "かぶ戦記では、年間の損益額、勝率、取引回数、平均保有日数、トレード時の感情などを振り返って確認できます。結果画面では、チャート上のどこで買ったのかも確認できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "かぶ戦記に記録した取引データは外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "かぶ戦記に入力した取引の記録はお使いの端末内に保存され、開発者のサーバーへ送信されることはありません。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "かぶ戦記についての問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter（@u11238123）で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "かぶ戦記",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -143,6 +397,29 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>株を買った時のメモを残したりその時の感情を絵文字で保存することができます</p>
+      <ul class="feature-list">
+        <li>
+          <h3>取引を記録</h3>
+          <p>購入・売却の履歴を詳しく記録できます。保有日数や損益は自動で計算されます。</p>
+        </li>
+        <li>
+          <h3>パフォーマンス分析</h3>
+          <p>年間の損益額、勝率、取引回数、平均保有日数、トレード時の感情などを振り返って確認できます。</p>
+        </li>
+        <li>
+          <h3>取引の学びを深める</h3>
+          <p>勝ち・負け取引それぞれの傾向を分析して、自分の取引スタイルを客観的に把握できます。</p>
+        </li>
+        <li>
+          <h3>メモと感情を残す</h3>
+          <p>株を買ったときのメモや、そのときの感情を絵文字で保存できます。</p>
+        </li>
+        <li>
+          <h3>チャートで振り返る</h3>
+          <p>銘柄コードから買いと売りのタイミングを抜き出し、チャート上のどこで買ったのかを結果画面で振り返れます。</p>
+        </li>
+      </ul>
+
       <div class="screenshots-group">
         <img src="../image/Kabusenki/iPhone0.png" alt="アプリ画面1" class="screenshot" />
         <img src="../image/Kabusenki/iPhone1.png" alt="アプリ画面2" class="screenshot" />
@@ -151,6 +428,46 @@
       </div>
     </section>
     
+    <section class="section">
+      <h2>動作環境・ご利用にあたって</h2>
+      <ul class="spec-list">
+        <li><strong>対象</strong>日本株の取引記録と分析</li>
+        <li><strong>対応端末</strong>iPhone・iPad</li>
+        <li><strong>対応 OS</strong>iOS 26.0 以降</li>
+        <li><strong>価格</strong>App Store から無料でダウンロードできます</li>
+      </ul>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>かぶ戦記は無料で使えますか？</summary>
+          <div class="faq-answer"><p>かぶ戦記は App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>かぶ戦記はどの端末で使えますか？</summary>
+          <div class="faq-answer"><p>かぶ戦記は iPhone と iPad に対応しています。iOS 26.0 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>かぶ戦記はどんな株の記録に使えますか？</summary>
+          <div class="faq-answer"><p>かぶ戦記は、日本株の取引記録と分析に特化した投資ノートアプリです。購入・売却の履歴を記録すると、保有日数や損益が自動で計算されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>かぶ戦記ではどんな振り返りができますか？</summary>
+          <div class="faq-answer"><p>かぶ戦記では、年間の損益額、勝率、取引回数、平均保有日数、トレード時の感情などを振り返って確認できます。結果画面では、チャート上のどこで買ったのかも確認できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>かぶ戦記に記録した取引データは外部に送信されますか？</summary>
+          <div class="faq-answer"><p>かぶ戦記に入力した取引の記録はお使いの端末内に保存され、開発者のサーバーへ送信されることはありません。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>かぶ戦記についての問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter（@u11238123）</a>で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

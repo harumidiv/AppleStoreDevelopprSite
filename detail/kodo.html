@@ -426,8 +426,210 @@
       .hero-shot.main, h1 em, .specimens .dot { animation: none; }
       .button { transition: none; }
     }
+    /* よくある質問 */
+    .faq-list { display: grid; gap: 12px; max-width: 900px; }
+    .faq-item { border: 2px solid var(--border); border-radius: 20px; background: var(--box); }
+    .faq-item[open] { border-color: var(--heart-deep); }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--mincho);
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border: 1px solid var(--heart);
+      border-radius: 50%;
+      color: var(--heart);
+      font-family: var(--mono);
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--heart-deep); border-color: var(--heart-deep); color: var(--ink); }
+    .faq-item summary:hover { background: #151311; }
+    .faq-item summary:focus-visible { outline: 3px solid var(--heart); outline-offset: 3px; }
+    .faq-answer { padding: 0 20px 18px; }
+    .faq-answer p { margin: 0; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-weight: 500; }
+    .faq-answer a { font-weight: 800; color: var(--heart); text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 14px 16px; font-size: 1rem; }
+      .faq-answer { padding: 0 16px 16px; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="kodo" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Kodo-心臓博物館",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html",
+        "description": "Kodo -心臓博物館-は、いろんな生き物の心臓の鼓動を、画面とiPhoneの振動で感じられるアプリです。すずめの800bpmから、ぞうの20bpmまで、9種類の生き物の生きる速さを手のひらで比べられます。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/kodo.png",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "iOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/6444230294",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "datePublished": "2022-11-06",
+        "softwareVersion": "1.2.5",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/6444230294"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kodo/03_monitor_list.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kodo/02_detail_horse.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kodo/01_list.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kodo/05_detail_human.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kodo/04_monitor_detail_horse.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html",
+        "name": "Kodo -心臓博物館- - 生き物の鼓動を手のひらで",
+        "description": "Kodo -心臓博物館-は、いろんな生き物の心臓の鼓動を、画面とiPhoneの振動で感じられるアプリです。すずめの800bpmから、ぞうの20bpmまで、9種類の生き物の生きる速さを手のひらで比べられます。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-は無料ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kodo -心臓博物館-は、App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-では、どんな生き物の鼓動を体験できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "人間、すずめ、ぞう、たこ、にわとり、ねこ、犬、馬、ネズミの9種類です。生き物を選ぶと、その心拍の間隔で iPhone が「ドクン」と振動します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-の心拍数は正確ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "表示している心拍数は、おおよその目安です。人間の安静・運動・睡眠のように、状態を切り替えると心拍の速さも変わります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-は iPad でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kodo -心臓博物館-は iPhone と iPad に対応しています。iOS 17.0 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-で振動が感じられないときは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "振動は、生き物の詳細画面を開いている間だけ伝わります。端末の「設定」＞「サウンドと触覚」で「システムの触覚」がオンになっているか確認し、iPhone を手のひらでしっかり持ってみてください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-は個人情報を集めますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "お名前などの個人を特定できる情報を集めることはありません。広告の表示には Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodo -心臓博物館-の問い合わせや不具合の報告はどこにすればいいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望、不具合のご報告は、Twitter の DMで受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Kodo-心臓博物館",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -457,7 +659,7 @@
           <a class="button secondary" href="#features">特徴を見る</a>
         </div>
         <ul class="hero-note" aria-label="対応情報">
-          <li>iPhone対応</li>
+          <li>iPhone・iPad対応</li>
           <li>振動で鼓動を体感</li>
           <li>10の言語に対応</li>
         </ul>
@@ -581,6 +783,43 @@
         <figure><img src="../image/Kodo/03_monitor_list.jpg" alt="心電図の波形で並んだ一覧画面" loading="lazy" width="739" height="1606" /><figcaption>心電図で並べる</figcaption></figure>
         <figure><img src="../image/Kodo/04_monitor_detail_horse.jpg" alt="馬の心電図モニター画面" loading="lazy" width="739" height="1606" /><figcaption>心電図モニター</figcaption></figure>
         <figure><img src="../image/Kodo/05_detail_human.jpg" alt="人間の鼓動の詳細画面" loading="lazy" width="739" height="1606" /><figcaption>自分の鼓動と比べる</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-は無料ですか？</summary>
+          <div class="faq-answer"><p>Kodo -心臓博物館-は、App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-では、どんな生き物の鼓動を体験できますか？</summary>
+          <div class="faq-answer"><p>人間、すずめ、ぞう、たこ、にわとり、ねこ、犬、馬、ネズミの9種類です。生き物を選ぶと、その心拍の間隔で iPhone が「ドクン」と振動します。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-の心拍数は正確ですか？</summary>
+          <div class="faq-answer"><p>表示している心拍数は、おおよその目安です。人間の安静・運動・睡眠のように、状態を切り替えると心拍の速さも変わります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-は iPad でも使えますか？</summary>
+          <div class="faq-answer"><p>Kodo -心臓博物館-は iPhone と iPad に対応しています。iOS 17.0 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-で振動が感じられないときは？</summary>
+          <div class="faq-answer"><p>振動は、生き物の詳細画面を開いている間だけ伝わります。端末の「設定」＞「サウンドと触覚」で「システムの触覚」がオンになっているか確認し、iPhone を手のひらでしっかり持ってみてください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-は個人情報を集めますか？</summary>
+          <div class="faq-answer"><p>お名前などの個人を特定できる情報を集めることはありません。広告の表示には Google AdMob を利用しています。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臓博物館-の問い合わせや不具合の報告はどこにすればいいですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望、不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter の DM</a>で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

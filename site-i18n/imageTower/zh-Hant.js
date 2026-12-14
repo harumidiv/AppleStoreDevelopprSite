@@ -133,6 +133,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Nokke Tower 可以免費玩嗎？</summary>
+          <div class="faq-answer"><p>Nokke Tower 可在 App Store 免費下載遊玩。App 內會顯示廣告。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 可以在 iPad 上玩嗎？</summary>
+          <div class="faq-answer"><p>iPhone 和 iPad 都能遊玩。需要 iOS 26.2 或以上版本（iPad 需要 iPadOS 26.2 或以上版本）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 怎麼玩？</summary>
+          <div class="faq-answer"><p>左右移動從上方落下的素材，放開手指即落下。點右下角的按鈕旋轉素材，挑戰在不失去平衡的情況下能疊多高。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>所有裝置都能從照片去背主體嗎？</summary>
+          <div class="faq-answer"><p>自動去背功能僅限支援的裝置使用。也可以直接加入在「照片」App 中拷貝的去背影像。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何在 Nokke Tower 中建立自己的關卡？</summary>
+          <div class="faq-answer"><p>只要選出 6〜11 個去背圖並決定落下的順序即可。取一個喜歡的名稱儲存後，隨時都能從「我的關卡」開始遊玩。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何把關卡分享給朋友？</summary>
+          <div class="faq-answer"><p>建立的關卡可以透過 8 碼分享代碼傳給朋友，朋友輸入代碼就能遊玩該關卡。分享關卡需要登入 iCloud。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 使用的照片會被傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>去背影像與建立的關卡只會儲存在裝置上。只有在產生分享代碼時，才會將該關卡的去背影像與關卡名稱上傳到 iCloud（CloudKit）的公開資料庫，知道代碼的任何人都能取得。可隨時透過「停止分享」或刪除關卡來停止分享。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載 Nokke Tower">
       <img class="download-icon" src="../image/icon/imageTower.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>把最愛的照片，<wbr />疊起來吧。</h2><p>用自己的照片來玩的疊塔遊戲。</p></div>

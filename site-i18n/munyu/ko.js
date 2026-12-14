@@ -158,6 +158,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>무뉴는 무료로 플레이할 수 있나요?</summary>
+          <div class="faq-answer"><p>무뉴는 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴는 iPad에서도 플레이할 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 무뉴는 iPhone과 iPad를 지원합니다. iOS 17.0 이상이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴는 어떤 게임인가요?</summary>
+          <div class="faq-answer"><p>작은 애벌레 '무뉴'가 버섯을 먹으며 외길을 나아가는 액션 게임입니다. 화면을 손가락으로 밀면 상하좌우로 움직이고, 레벨이 오르면 나뭇잎 탄으로 벌레와 바위를 쓰러뜨리며 나아갑니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴의 진화는 몇 종류인가요?</summary>
+          <div class="faq-answer"><p>빨강·파랑·초록 중 어떤 버섯을 가장 많이 먹었는지에 따라 진화 계통이 정해지고, 불·얼음·번개 마법과의 조합으로 최종 형태는 모두 12종류입니다. Lv.10까지 키우면 '전설의 모습'이 됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴는 난이도를 고를 수 있나요?</summary>
+          <div class="faq-answer"><p>네, '쉬움', '보통', '어려움'의 3가지 난이도가 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴는 점수 등의 데이터를 외부로 보내나요?</summary>
+          <div class="faq-answer"><p>최고 점수는 기기 내에만 저장됩니다. 랭킹을 위해 점수를 Apple의 Game Center로 전송하며, 광고 표시에 Google AdMob을 이용하고 있습니다. 자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴에 관한 문의나 버그 신고는 어디로 하면 되나요?</summary>
+          <div class="faq-answer"><p>의견·요청 사항, 버그 신고는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="무뉴 다운로드">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>당신의 무뉴는 <wbr />어떤 모습으로 진화할까?</h2><p>쓱 밀기만 하면 즐길 수 있는 애벌레 진화 액션.</p></div>

@@ -30,7 +30,7 @@ window.SITE_I18N = window.SITE_I18N || {};
           <a class="button secondary" href="#features">특징 보기</a>
         </div>
         <ul class="hero-note" aria-label="지원 정보">
-          <li>iPhone 지원</li>
+          <li>iPhone·iPad 지원</li>
           <li>진동으로 심장 박동 체감</li>
           <li>10개 언어 지원</li>
         </ul>
@@ -154,6 +154,43 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/Kodo/03_monitor_list.jpg" alt="심전도 파형으로 나열된 목록 화면" loading="lazy" width="739" height="1606" /><figcaption>심전도로 나열하기</figcaption></figure>
         <figure><img src="../image/Kodo/04_monitor_detail_horse.jpg" alt="말의 심전도 모니터 화면" loading="lazy" width="739" height="1606" /><figcaption>심전도 모니터</figcaption></figure>
         <figure><img src="../image/Kodo/05_detail_human.jpg" alt="사람의 심장 박동 상세 화면" loading="lazy" width="739" height="1606" /><figcaption>나의 심장 박동과 비교하기</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-은 무료인가요?</summary>
+          <div class="faq-answer"><p>Kodo -심장 박물관-은 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-에서는 어떤 생물의 심장 박동을 체험할 수 있나요?</summary>
+          <div class="faq-answer"><p>사람, 참새, 코끼리, 문어, 닭, 고양이, 개, 말, 쥐의 9종류입니다. 생물을 고르면 그 심박 간격에 맞춰 iPhone이 '두근' 하고 진동합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-의 심박수는 정확한가요?</summary>
+          <div class="faq-answer"><p>표시되는 심박수는 대략적인 기준입니다. 사람의 안정·운동·수면처럼 상태를 바꾸면 심장이 뛰는 속도도 달라집니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-은 iPad에서도 쓸 수 있나요?</summary>
+          <div class="faq-answer"><p>Kodo -심장 박물관-은 iPhone과 iPad를 지원합니다. iOS 17.0 이상이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-에서 진동이 느껴지지 않을 때는 어떻게 하나요?</summary>
+          <div class="faq-answer"><p>진동은 생물의 상세 화면을 열어 둔 동안에만 전해집니다. 기기의 '설정' &gt; '사운드 및 햅틱'에서 '시스템 햅틱'이 켜져 있는지 확인하고, iPhone을 손바닥으로 단단히 쥐어 보세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-은 개인정보를 수집하나요?</summary>
+          <div class="faq-answer"><p>이름 등 개인을 식별할 수 있는 정보는 수집하지 않습니다. 광고 표시에는 Google AdMob을 이용하고 있습니다. 자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -심장 박물관-에 관한 문의나 버그 신고는 어디로 하면 되나요?</summary>
+          <div class="faq-answer"><p>의견·요청 사항, 버그 신고는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
+        </details>
       </div>
     </section>
 

@@ -144,6 +144,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Tangomiru free?</summary>
+          <div class="faq-answer"><p>Tangomiru is free to download from the App Store. If you'd like to hide the in-app ads, an auto-renewing subscription called the "Ad-Free Plan (Monthly)" is also available.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which devices and iOS versions does Tangomiru support?</summary>
+          <div class="faq-answer"><p>Tangomiru works on iPhone and iPad and requires iOS 26.2 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the English text I enter in Tangomiru sent anywhere?</summary>
+          <div class="faq-answer"><p>All AI processing happens on your device, and the English text you enter is never sent anywhere. Your study records are also stored only on your device.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Tangomiru on a device that doesn't support Apple Intelligence?</summary>
+          <div class="faq-answer"><p>Yes. Even on unsupported devices, you can use the vocabulary book and four-choice quizzes with the built-in dictionary. Sentence-by-sentence Japanese translations and explanations, and the "Comprehension Quiz," are available on devices that support Apple Intelligence.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I make a vocabulary book in Tangomiru?</summary>
+          <div class="faq-answer"><p>Copy and paste the text of an English news story or article, and Tangomiru automatically picks out the words and phrases worth learning, leaving out basic junior-high-level words. You can also find articles to read from the in-app list of English news and learning sites.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I cancel Tangomiru's Ad-Free Plan?</summary>
+          <div class="faq-answer"><p>You can manage or cancel it from your App Store account settings. It renews automatically unless you cancel at least 24 hours before the end of the current period.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How can I contact the developer of Tangomiru?</summary>
+          <div class="faq-answer"><p>Feedback, requests, and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Tangomiru">
       <img class="download-icon" src="../image/icon/tangomiru.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Today's words, <wbr />from the English you want to read.</h2><p>Paste English text and get your very own vocabulary book.</p></div>

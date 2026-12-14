@@ -137,6 +137,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">常見問題</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Mikke Answer 可以免費使用嗎？</summary>
+          <div class="faq-answer"><p>可以。Mikke Answer 可在 App Store 免費下載。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 可以在 iPad 上使用嗎？</summary>
+          <div class="faq-answer"><p>可以。Mikke Answer 同時支援 iPhone 和 iPad。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 支援哪個 iOS 版本？</summary>
+          <div class="faq-answer"><p>Mikke Answer 需要 iOS 17.0 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何用 Mikke Answer 找到找碴的答案？</summary>
+          <div class="faq-answer"><p>拍下找碴題目或從照片中選擇，把 ● 對齊兩張圖的四個角落。用手指把兩張圖完全疊合後，點一下「尋找不同之處」，不同的地方就會標上⭕️和編號。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>用 Mikke Answer 拍攝的照片會傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>不會。拍攝的照片和選擇的圖片，只會在裝置上處理，用來尋找不同之處。照片不會傳送到外部，也不會儲存在 App 中。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 也能用在雜誌或書上的找碴嗎？</summary>
+          <div class="faq-answer"><p>可以。無論是雜誌、習作本，還是餐廳紙餐墊上的找碴遊戲，拍張照片就能對答案。斜著拍的照片也會先校正傾斜和透視變形，再進行比對。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 找不太到不同之處時該怎麼辦？</summary>
+          <div class="faq-answer"><p>請在明亮的地方重新拍攝，讓兩張圖完整入鏡，或從「調整範圍與疊合」重新對齊四角和疊合位置。如果還是找不到，可以將結果畫面的滑桿調向「高」後重新分析。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載 Mikke Answer">
       <img class="download-icon" src="../image/icon/mikkeAnswer.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>最後那 1 處不同，<wbr />把它找出來吧。</h2><p>只要拍照、疊合，就能知道答案的找碴 App。</p></div>

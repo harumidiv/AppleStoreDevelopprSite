@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["sakataDojo"] = window.SITE_I18N["sakataDojo"] || {})["ko"] = {
   title: "사카타 도장 - 캔들 퀴즈 & 패턴 도감",
-  description: "사카타 도장은 실제 차트 사례로 30가지 캔들 패턴을 퀴즈와 도감으로 배우는 iPhone·iPad 앱입니다.",
+  description: "사카타 도장은 실제 차트 사례로 58가지 캔들 패턴을 퀴즈와 도감으로 배우는 iPhone·iPad 앱입니다.",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="페이지 내비게이션">
@@ -30,14 +30,14 @@ window.SITE_I18N = window.SITE_I18N || {};
         </div>
         <ul class="hero-note" aria-label="지원 정보">
           <li>iPhone·iPad 지원</li>
-          <li>30가지 패턴 수록</li>
+          <li>58가지 패턴 수록</li>
           <li>내 페이스로 반복 학습</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="hero-stack">
           <img class="hero-shot left" src="../image/SakataDojo/02_direction.jpg?v=3" alt="상승인지 하락인지 예측하는 퀴즈 화면" width="739" height="1600" />
-          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="30가지 패턴을 확인할 수 있는 도감 화면" width="739" height="1600" />
+          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="58가지 패턴을 확인할 수 있는 도감 화면" width="739" height="1600" />
           <img class="hero-shot main" src="../image/SakataDojo/01_title.jpg?v=3" alt="사카타 도장의 출제 형식과 문제 수를 고르는 화면" width="739" height="1600" />
         </div>
       </div>
@@ -45,7 +45,7 @@ window.SITE_I18N = window.SITE_I18N || {};
   </header>
 
   <div class="statbar wrap" aria-label="앱 수록 내용">
-    <div class="stat"><strong>30</strong><span>캔들 패턴</span></div>
+    <div class="stat"><strong>58</strong><span>캔들 패턴</span></div>
     <div class="stat"><strong>2</strong><span>고를 수 있는 퀴즈 형식</span></div>
     <div class="stat"><strong>10 · 20 · 50 · ∞</strong><span>고를 수 있는 문제 수</span></div>
   </div>
@@ -76,7 +76,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         </article>
         <article class="feature" data-number="4">
           <div class="feature-icon" aria-hidden="true">📖</div>
-          <h3>30가지 패턴 도감</h3>
+          <h3>58가지 패턴 도감</h3>
           <p>상승 신호와 하락 신호로 나누어 의미, 보는 법, 여러 실제 차트 사례를 언제든 복습할 수 있어요.</p>
         </article>
       </div>
@@ -106,7 +106,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="section pattern-panel" id="patterns">
       <div class="pattern-panel-copy">
-        <p class="section-label">30 PATTERNS</p>
+        <p class="section-label">58 PATTERNS</p>
         <h2>사카타 5법의 패턴을<br />하나씩.</h2>
         <p>대표적인 상승·하락 신호부터 복합 패턴까지, 실제 사례와 함께 정리하며 배울 수 있어요.</p>
       </div>
@@ -133,7 +133,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/SakataDojo/02_direction.jpg?v=2" alt="차트를 보고 상승 또는 하락을 고르는 퀴즈 화면" loading="lazy" width="739" height="1600" /><figcaption>상승／하락 퀴즈</figcaption></figure>
         <figure><img src="../image/SakataDojo/03_pattern.jpg?v=2" alt="캔들 패턴 이름을 4지선다로 답하는 화면" loading="lazy" width="739" height="1600" /><figcaption>패턴 이름 4지선다</figcaption></figure>
         <figure><img src="../image/SakataDojo/04_answer.jpg?v=4" alt="정답과 패턴 완성 후의 가격 흐름을 보여 주는 화면" loading="lazy" width="739" height="1600" /><figcaption>정답과 그 이후</figcaption></figure>
-        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="30가지 캔들 패턴을 한눈에 볼 수 있는 도감 화면" loading="lazy" width="739" height="1600" /><figcaption>30가지 패턴 도감</figcaption></figure>
+        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="58가지 캔들 패턴을 한눈에 볼 수 있는 도감 화면" loading="lazy" width="739" height="1600" /><figcaption>58가지 패턴 도감</figcaption></figure>
       </div>
     </section>
 
@@ -148,6 +148,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div>
         <h2 id="investment-notice">투자 관련 유의 사항</h2>
         <p>이 앱은 캔들 패턴 학습을 목적으로 하며, 특정 종목의 매매나 투자 판단을 권유하지 않습니다. 수록된 사례는 과거 데이터이며, 미래의 가격 흐름을 보장하지 않습니다.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>사카타 도장은 무료인가요?</summary>
+          <div class="faq-answer"><p>사카타 도장은 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장은 어떤 기기에서 사용할 수 있나요?</summary>
+          <div class="faq-answer"><p>사카타 도장은 iOS 18.6 이상의 iPhone과 iPad를 지원합니다. iPad에서는 차트를 더 크게 확인할 수 있어요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장에서는 어떤 퀴즈를 풀 수 있나요?</summary>
+          <div class="faq-answer"><p>차트를 보고 이후에 주가가 오를지 내릴지 예측하는 ‘상승／하락 퀴즈’와, 캔들의 배열을 보고 4개의 후보 중에서 패턴 이름을 고르는 ‘패턴 이름 4지선다’ 두 가지가 있습니다. 문제 수는 10문제·20문제·50문제·무한 중에서 고를 수 있어요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장의 차트는 실제 주가인가요?</summary>
+          <div class="faq-answer"><p>네, 사카타 도장은 실제 일본 주식의 과거 차트를 사례로 출제합니다. 정답을 확인한 뒤에는 패턴 완성 후의 실제 가격 흐름도 볼 수 있어요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장에서 배운 패턴을 다시 볼 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 사카타 도장의 패턴 도감에서 각 패턴의 의미, 보는 법, 실제 사례 차트를 언제든지 확인할 수 있습니다. 전체 58가지 패턴이 상승 신호와 하락 신호로 나뉘어 정리되어 있어요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장은 투자 조언을 해 주는 앱인가요?</summary>
+          <div class="faq-answer"><p>아니요. 사카타 도장은 캔들 패턴 학습을 목적으로 한 앱으로, 특정 종목의 매매나 투자 판단을 권유하지 않습니다. 수록된 사례는 과거 데이터이며 미래의 가격 흐름을 보장하지 않습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사카타 도장 문의는 어디로 하면 되나요?</summary>
+          <div class="faq-answer"><p>의견, 요청 사항, 버그 신고는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
+        </details>
       </div>
     </section>
 

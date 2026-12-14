@@ -142,6 +142,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>KUTTUKE는 무료로 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>KUTTUKE는 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE는 어떤 기기에서 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>KUTTUKE는 iPhone과 iPad를 지원합니다. iOS 18.6 이상이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE에서 사용한 사진이 외부로 전송되나요?</summary>
+          <div class="faq-answer"><p>사진에서 오려 낸 이미지, 만든 스테이지, 녹음한 진화 소리는 기기 안에만 저장되며, 사진은 직접 고른 것만 불러옵니다. '친구에게 공유'로 공유 코드를 발급했을 때에만 해당 스테이지의 오린 이미지·진화 소리·스테이지 이름이 Apple iCloud(CloudKit)의 공개 데이터베이스에 업로드되며, 코드를 아는 사람은 누구나 받을 수 있습니다. 자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE에서 만든 스테이지를 친구와 공유하려면?</summary>
+          <div class="faq-answer"><p>만든 스테이지는 8자리 공유 코드로 친구에게 보낼 수 있습니다. 받은 친구도 같은 사진과 진화 소리로 즐길 수 있습니다. '공유 중지'를 누르거나 스테이지를 삭제하면 언제든지 공유를 멈출 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE에서 진화할 때 나는 소리를 바꾸려면?</summary>
+          <div class="faq-answer"><p>'고급 설정'에서 사진마다 진화할 때 나는 소리를 설정할 수 있습니다. 그 자리에서 녹음해도, 오디오 파일을 골라도 됩니다. 설정하지 않은 사진은 기본 '뿅' 소리가 납니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE 랭킹에 참여하려면?</summary>
+          <div class="faq-answer"><p>Game Center에 로그인하면 사용하는 사진 수(6~11개)별로 나뉜 랭킹에 참여할 수 있습니다. 랭킹을 위해 게임 점수가 Apple의 Game Center로 전송됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE 관련 문의는 어디로 하면 되나요?</summary>
+          <div class="faq-answer"><p>의견, 요청, 버그 제보는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM(@u11238123)</a>으로 받고 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="KUTTUKE 다운로드">
       <img class="download-icon" src="../image/icon/kuttuke.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>아끼는 사진으로 <wbr />합쳐 보세요.</h2><p>내 사진으로 즐기는 낙하 퍼즐.</p></div>

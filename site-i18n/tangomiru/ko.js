@@ -144,6 +144,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>탕고미루는 무료인가요?</summary>
+          <div class="faq-answer"><p>탕고미루는 App Store에서 무료로 다운로드할 수 있습니다. 앱 내 광고를 표시하지 않으려는 분을 위해 자동 갱신 구독 '광고 제거 플랜(월간)'도 준비되어 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>탕고미루는 어떤 기기와 iOS에서 사용할 수 있나요?</summary>
+          <div class="faq-answer"><p>탕고미루는 iPhone과 iPad에서 사용할 수 있으며, iOS 26.2 이상이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>탕고미루에 입력한 영문이 외부로 전송되나요?</summary>
+          <div class="faq-answer"><p>AI 처리는 모두 기기 안에서 이루어지며, 입력한 영문이 외부로 전송되는 일은 없습니다. 학습 기록도 기기에만 저장됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Apple Intelligence를 지원하지 않는 기기에서도 탕고미루를 사용할 수 있나요?</summary>
+          <div class="faq-answer"><p>네. 지원하지 않는 기기에서도 내장 사전으로 단어장과 4지선다 퀴즈를 사용할 수 있습니다. 한 문장씩 보는 일본어 번역과 해설, '내용 이해 퀴즈'는 Apple Intelligence 지원 기기에서 사용할 수 있는 기능입니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>탕고미루로 단어장을 만들려면?</summary>
+          <div class="faq-answer"><p>영어 뉴스나 기사 본문을 복사해 붙여넣으면, 중학교 수준의 기본 단어를 제외한 단어와 숙어를 자동으로 골라내 단어장을 만듭니다. 앱 안의 영어 뉴스·학습 사이트 목록에서 읽고 싶은 기사를 찾을 수도 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>탕고미루의 광고 제거 플랜을 해지하려면?</summary>
+          <div class="faq-answer"><p>App Store 계정 설정에서 관리하거나 해지할 수 있습니다. 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>탕고미루 문의처는 어디인가요?</summary>
+          <div class="faq-answer"><p>의견, 요청 사항, 버그 제보는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="탕고미루 다운로드">
       <img class="download-icon" src="../image/icon/tangomiru.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>읽고 싶은 영문에서 <wbr />오늘의 단어를.</h2><p>영문을 붙여넣기만 하면 나만의 단어장.</p></div>

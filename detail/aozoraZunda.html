@@ -389,8 +389,219 @@
       .hero-shot.main { animation: none; }
       .button { transition: none; }
     }
+
+    /* よくある質問 */
+    .faq-list { display: grid; gap: 16px; max-width: 900px; }
+    .faq-item {
+      border: var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      box-shadow: 4px 4px 0 var(--ink);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 1.06rem;
+      font-weight: 800;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--yellow);
+      font-size: 1.2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--sky); }
+    .faq-item summary:hover { background: var(--cream); }
+    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -6px; border-radius: 16px; }
+    .faq-answer { padding: 0 22px 20px; }
+    .faq-answer p { margin: 0; color: var(--muted); font-weight: 500; }
+    .faq-answer p + p { margin-top: 8px; }
+    .faq-answer a { font-weight: 900; color: #c4451b; text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 16px 18px; font-size: 1rem; }
+      .faq-answer { padding: 0 18px 18px; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="aozoraZunda" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "青空ずんだ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html",
+        "description": "青空ずんだは、ずんだもんと一緒にドット絵の図書館を歩いて、青空文庫の作品を探して読めるiPhone・iPadアプリです。縦書きのページをめくって読んだり、ずんだもんの声で読み上げてもらったりできます。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/aozoraZunda.png",
+        "applicationCategory": "ReferenceApplication",
+        "operatingSystem": "iOS 26.2 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6824322042",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "青空ずんだ - 青空文庫をずんだもんが読み上げ",
+        "datePublished": "2026-11-04",
+        "softwareVersion": "1.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6824322042"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_shelf.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_room.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_map.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_reader.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_myshelf.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/screen_librarian.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/01_map.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/AozoraZunda/02_shelf.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html",
+        "name": "青空ずんだ - ずんだもんと読む青空文庫",
+        "description": "青空ずんだは、ずんだもんと一緒にドット絵の図書館を歩いて、青空文庫の作品を探して読めるiPhone・iPadアプリです。縦書きのページをめくって読んだり、ずんだもんの声で読み上げてもらったりできます。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "青空ずんだは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "青空ずんだは App Store から無料でダウンロードしてご利用いただけます。アプリ内には広告が表示されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "青空ずんだではどんな本が読めますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "夏目漱石、芥川龍之介、宮沢賢治、太宰治など、青空文庫で公開されている作品を読めます。収録作品は、著作権の保護期間が満了した作品です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "青空ずんだは iPad でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iPhone と iPad の両方で使えます。iOS 26.2 以降（iPad は iPadOS 26.2 以降）が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ずんだもんの読み上げの声は変えられますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "読書画面のボタンひとつで、ずんだもんの声で読み上げます。声はノーマル・あまあま・ツンツン・セクシー・ささやき・ヒソヒソ・ヘロヘロ・なみだめの8種類から選べます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "画面を消しても読み上げは続きますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。ほかのアプリを使っている間や画面を消している間も読み上げを続け、ロック画面から一時停止・再開できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "青空ずんだはオフラインでも読めますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "一度借りた本は、通信がなくても読めます。作品一覧の取得と本のダウンロードには、インターネット接続が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "青空ずんだの問い合わせ先はどこですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、開発者の Twitter（@u11238123）の DM で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "青空ずんだ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -526,6 +737,43 @@
         <figure><img src="../image/AozoraZunda/04_librarian.jpg" alt="司書さんと話してさがす" loading="lazy" width="739" height="1605" /><figcaption>司書さんに相談</figcaption></figure>
         <figure><img src="../image/AozoraZunda/05_room.jpg" alt="借りた本はずんだもんの部屋へ" loading="lazy" width="739" height="1605" /><figcaption>ずんだもんの部屋</figcaption></figure>
         <figure><img src="../image/AozoraZunda/06_myshelf.jpg" alt="しおりで読み具合がわかる" loading="lazy" width="739" height="1605" /><figcaption>読み具合がわかる本棚</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>青空ずんだは無料で使えますか？</summary>
+          <div class="faq-answer"><p>青空ずんだは App Store から無料でダウンロードしてご利用いただけます。アプリ内には広告が表示されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空ずんだではどんな本が読めますか？</summary>
+          <div class="faq-answer"><p>夏目漱石、芥川龍之介、宮沢賢治、太宰治など、青空文庫で公開されている作品を読めます。収録作品は、著作権の保護期間が満了した作品です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空ずんだは iPad でも使えますか？</summary>
+          <div class="faq-answer"><p>iPhone と iPad の両方で使えます。iOS 26.2 以降（iPad は iPadOS 26.2 以降）が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ずんだもんの読み上げの声は変えられますか？</summary>
+          <div class="faq-answer"><p>読書画面のボタンひとつで、ずんだもんの声で読み上げます。声はノーマル・あまあま・ツンツン・セクシー・ささやき・ヒソヒソ・ヘロヘロ・なみだめの8種類から選べます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>画面を消しても読み上げは続きますか？</summary>
+          <div class="faq-answer"><p>はい。ほかのアプリを使っている間や画面を消している間も読み上げを続け、ロック画面から一時停止・再開できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空ずんだはオフラインでも読めますか？</summary>
+          <div class="faq-answer"><p>一度借りた本は、通信がなくても読めます。作品一覧の取得と本のダウンロードには、インターネット接続が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空ずんだの問い合わせ先はどこですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、開発者の Twitter（<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>）の DM で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

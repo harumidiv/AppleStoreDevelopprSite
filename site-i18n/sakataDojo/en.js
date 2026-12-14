@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["sakataDojo"] = window.SITE_I18N["sakataDojo"] || {})["en"] = {
   title: "Sakata Dojo - Candlestick Quiz & Pattern Guide",
-  description: "Sakata Dojo is an iPhone and iPad app for learning 30 candlestick patterns through quizzes and a pattern guide, using real historical charts.",
+  description: "Sakata Dojo is an iPhone and iPad app for learning 58 candlestick patterns through quizzes and a pattern guide, using real historical charts.",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="Page navigation">
@@ -30,14 +30,14 @@ window.SITE_I18N = window.SITE_I18N || {};
         </div>
         <ul class="hero-note" aria-label="Compatibility">
           <li>For iPhone &amp; iPad</li>
-          <li>30 patterns included</li>
+          <li>58 patterns included</li>
           <li>Practice at your own pace</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="hero-stack">
           <img class="hero-shot left" src="../image/SakataDojo/02_direction.jpg?v=3" alt="Quiz screen for predicting whether the price goes up or down" width="739" height="1600" />
-          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="Pattern guide screen showing all 30 patterns" width="739" height="1600" />
+          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="Pattern guide screen showing all 58 patterns" width="739" height="1600" />
           <img class="hero-shot main" src="../image/SakataDojo/01_title.jpg?v=3" alt="Sakata Dojo screen for choosing the quiz type and number of questions" width="739" height="1600" />
         </div>
       </div>
@@ -45,7 +45,7 @@ window.SITE_I18N = window.SITE_I18N || {};
   </header>
 
   <div class="statbar wrap" aria-label="What’s included">
-    <div class="stat"><strong>30</strong><span>Candlestick patterns</span></div>
+    <div class="stat"><strong>58</strong><span>Candlestick patterns</span></div>
     <div class="stat"><strong>2</strong><span>Quiz modes</span></div>
     <div class="stat"><strong>10 · 20 · 50 · ∞</strong><span>Question counts to choose from</span></div>
   </div>
@@ -76,7 +76,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         </article>
         <article class="feature" data-number="4">
           <div class="feature-icon" aria-hidden="true">📖</div>
-          <h3>30-Pattern Guide</h3>
+          <h3>58-Pattern Guide</h3>
           <p>Review each pattern’s meaning, how to read it, and multiple real chart examples anytime, organized into bullish and bearish signals.</p>
         </article>
       </div>
@@ -106,7 +106,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="section pattern-panel" id="patterns">
       <div class="pattern-panel-copy">
-        <p class="section-label">30 PATTERNS</p>
+        <p class="section-label">58 PATTERNS</p>
         <h2>The Sakata patterns,<br />one at a time.</h2>
         <p>From classic bullish and bearish signals to multi-candle patterns, learn them in an organized way alongside real examples.</p>
       </div>
@@ -133,7 +133,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/SakataDojo/02_direction.jpg?v=2" alt="Quiz screen for reading a chart and choosing up or down" loading="lazy" width="739" height="1600" /><figcaption>Up / Down Quiz</figcaption></figure>
         <figure><img src="../image/SakataDojo/03_pattern.jpg?v=2" alt="Screen for answering the candlestick pattern name from four choices" loading="lazy" width="739" height="1600" /><figcaption>Name the Pattern</figcaption></figure>
         <figure><img src="../image/SakataDojo/04_answer.jpg?v=4" alt="Screen showing the correct answer and the price movement after the pattern formed" loading="lazy" width="739" height="1600" /><figcaption>The answer, and what came next</figcaption></figure>
-        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="Pattern guide screen listing all 30 candlestick patterns" loading="lazy" width="739" height="1600" /><figcaption>30-Pattern Guide</figcaption></figure>
+        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="Pattern guide screen listing all 58 candlestick patterns" loading="lazy" width="739" height="1600" /><figcaption>58-Pattern Guide</figcaption></figure>
       </div>
     </section>
 
@@ -148,6 +148,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div>
         <h2 id="investment-notice">Investment Disclaimer</h2>
         <p>This app is intended for learning candlestick patterns and does not recommend buying or selling any specific security or making any investment decision. The examples shown are based on historical data and do not guarantee future price movements.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Sakata Dojo free?</summary>
+          <div class="faq-answer"><p>Sakata Dojo is free to download from the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which devices does Sakata Dojo support?</summary>
+          <div class="faq-answer"><p>Sakata Dojo works on iPhone and iPad with iOS 18.6 or later. On iPad, you can view the charts at a larger size.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What kinds of quizzes does Sakata Dojo have?</summary>
+          <div class="faq-answer"><p>There are two modes: the Up / Down Quiz, where you look at a chart and predict whether the price will rise or fall next, and Name the Pattern, where you choose the pattern name from four options based on the candlesticks. You can choose 10, 20, 50, or unlimited questions.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are the charts in Sakata Dojo real stock prices?</summary>
+          <div class="faq-answer"><p>Yes, Sakata Dojo uses real historical charts of Japanese stocks as examples. After checking your answer, you can also see how the price actually moved after the pattern formed.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I review the patterns I've learned in Sakata Dojo?</summary>
+          <div class="faq-answer"><p>Yes, the pattern guide in Sakata Dojo lets you check each pattern's meaning, how to read it, and real example charts at any time. All 58 patterns are organized into bullish and bearish signals.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Sakata Dojo give investment advice?</summary>
+          <div class="faq-answer"><p>No. Sakata Dojo is intended for learning candlestick patterns and does not recommend buying or selling any specific security or making any investment decision. The examples are based on historical data and do not guarantee future price movements.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How can I contact the developer of Sakata Dojo?</summary>
+          <div class="faq-answer"><p>Feedback, requests, and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>.</p></div>
+        </details>
       </div>
     </section>
 

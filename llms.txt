@@ -1,0 +1,36 @@
+# 野生のプログラマZ
+
+> 野生のプログラマZ（Harumi Sagawa）が個人で開発しているiPhone・iPadアプリの公式サイトです。写真で遊ぶゲームから、勉強・読書・ちょっと便利な道具まで、各アプリの紹介とサポート情報を掲載しています。
+
+- 開発者: Harumi Sagawa（野生のプログラマZ）
+- 対応端末: iPhone・iPad（App Store で配信）
+- サイトの表示言語: 日本語・English・简体中文・繁體中文・한국어
+- お問い合わせ: Twitter（X）の DM https://twitter.com/u11238123
+
+## アプリ
+
+- [みっけアンサー](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/mikkeAnswer.html): 見つからない間違い探しの答えを教えてくれるアプリです。2つの絵を撮って重ねるだけで、違う所に⭕️が付きます（ライフスタイル / 無料・App Store: https://apps.apple.com/jp/app/id6825153683）
+- [フォトブレード](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html): 写真から切り抜いた被写体が回転するバトルコマになる、3D物理バトルゲームです（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id6824405332）
+- [青空ずんだ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/aozoraZunda.html): ずんだもんと図書館を歩いて、青空文庫の名作を探して読める読書アプリです。ずんだもんの声で読み上げもできます（ブック / 無料・App Store: https://apps.apple.com/jp/app/id6824322042）
+- [のっけタワー](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/imageTower.html): 写真から切り抜いた被写体を積み上げて、どこまで高く積めるかチャレンジするタワーゲームです（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id6822193103）
+- [くっつけ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html): じぶんの写真を切り抜いて遊ぶ、写真がくっついて進化する落ちものパズルです（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id6820843882）
+- [タンゴミル](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html): 英文を貼るだけで、自分だけの単語帳と4択クイズが作れるアプリです（教育 / 無料・App Store: https://apps.apple.com/jp/app/id6818413919）
+- [酒田道場](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/sakataDojo.html): 実例チャートでローソク足58パターンをクイズと図鑑で学べるアプリです（教育 / 無料・App Store: https://apps.apple.com/jp/app/id6798115410）
+- [かぶ戦記](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kabusenki.html): 株のトレードで戦った記録を感情やメモとともに記録するアプリです（ファイナンス / 無料・App Store: https://apps.apple.com/jp/app/id6752121856）
+- [AI俳句バトル](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html): 「AI俳句バトル」は、日本の伝統文化である俳句と、最新のAI技術を融合させた新感覚の言葉遊びアプリです。（エンターテインメント / 無料・App Store: https://apps.apple.com/jp/app/id6753979897）
+- [ぺろのーむ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html): 振り子の動作をアメを舐める動きで表現したメトロノームアプリです。（ミュージック / 無料・App Store: https://apps.apple.com/jp/app/id1454250247）
+- [oh!natto](https://inouefood.github.io/inouefood/natto.html): Oh!Natto!は納豆アクションゲームです。たくさん混ぜて時間内にたくさん食べよう（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1457049172）
+- [まんがのしおり](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html): たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？（ユーティリティ / 無料・App Store: https://apps.apple.com/jp/app/id6469087739）
+- [アニメ手帳](https://animeschedule-23f6d.web.app/): 今期視聴しているアニメを一括管理できるアプリ、見ているサイトに直接飛べる！（エンターテインメント / 無料・App Store: https://apps.apple.com/jp/app/id1556976347）
+- [だれのあし](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html): いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/1465352189）
+- [むにゅ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html): キノコを食べて進化するイモムシのアクションゲーム。キノコの色と魔法の組み合わせで、最終形態は全12種類！（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1461761608）
+- [えびフライ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html): 衣をつけて、揚げて、ソースをかけて空へ発射！障害物をよけて、🍤をどこまで高く飛ばせるかな？（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1461666071）
+- [Kodo-心臓博物館](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html): 心臓の鼓動は生き物によって速さが違う、みんなの生きる速さを手の中で感じてください（教育 / 無料・App Store: https://apps.apple.com/jp/app/6444230294）
+- [たぷれこ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tapreco.html): パワハラが横行する現代社会でいつでもワンタップで録音ができる防犯アプリ（仕事効率化 / 無料・App Store: https://apps.apple.com/jp/app/id6443822117）
+- [toio コントローラアプリ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html): toio 用コントローラ、ゲームソフトがなくてもtoioを操作してラジコンのように楽しめます（エンターテインメント / 無料・App Store: https://apps.apple.com/jp/app/id1469030441）
+- [Switchキャプチャ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html): Switchのキャプチャを扱うユーティリティ、iPadでゲームを楽しめます（ユーティリティ / 無料・App Store: https://apps.apple.com/jp/app/id6471073089）
+
+## サポート
+
+- [プライバシーポリシー](https://harumidiv.github.io/AppleStoreDevelopprSite/privacy.html): すべてのアプリ共通
+- [お問い合わせ](https://twitter.com/u11238123): ご意見・ご要望・不具合のご報告は Twitter の DM で受け付けています

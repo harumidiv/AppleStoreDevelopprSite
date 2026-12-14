@@ -147,6 +147,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Ebi Fly free to play?</summary>
+          <div class="faq-answer"><p>Ebi Fly is a free download on the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I play Ebi Fly on iPad?</summary>
+          <div class="faq-answer"><p>Yes. Ebi Fly works on both iPhone and iPad and requires iOS 17.6 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of game is Ebi Fly?</summary>
+          <div class="faq-answer"><p>Ebi Fly is an action game where you make a shrimp, bread it, fry it, add sauce and launch it into the sky, dodging obstacles to see how high it can go. Your final flight distance becomes your score.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Any tips for flying farther in Ebi Fly?</summary>
+          <div class="faq-answer"><p>Bread crumbs and frying set your fuel, and sauce sets your climbing speed. Aim for golden brown when frying, and the more you shake your iPhone during the sauce step, the faster you climb. While flying, grab sauce bottles to refuel.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What can I do if Ebi Fly isn't working well?</summary>
+          <div class="faq-answer"><p>If shaking doesn't work, you can also tap the screen to add sauce. If tilting is tricky, you can also drag left and right on the screen to dodge. If you can't see the rankings, sign in to Game Center in your device's Settings.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Ebi Fly send motion data or records anywhere?</summary>
+          <div class="faq-answer"><p>Your iPhone's shake and tilt motions are used only on your device for controls and are never sent anywhere. The shrimp you make and your records are saved only on your device, and your flight distance is sent to Apple's Game Center for rankings. The app uses Google AdMob to show ads (see our <a href="../privacy.html">Privacy Policy</a> for details).</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I contact the developer or report a bug in Ebi Fly?</summary>
+          <div class="faq-answer"><p>Feedback, requests and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Ebi Fly">
       <img class="download-icon" src="../image/icon/ebiFly.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Who's the ultimate <wbr />Ebi Flyer!?</h2><p>Bread it, fry it, and send it soaring. Free to play.</p></div>

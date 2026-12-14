@@ -362,6 +362,53 @@
     .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     footer a { text-underline-offset: 4px; }
 
+    /* よくある質問 */
+    .faq-list { display: grid; gap: 16px; }
+    .faq-item {
+      border: var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      box-shadow: 4px 4px 0 var(--ink);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 64px 18px 22px;
+      font-weight: 900;
+      font-size: 1.05rem;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      transform: translateY(-50%);
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--mint);
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--yellow); }
+    .faq-item[open] summary { border-bottom: 2px dashed var(--mint-dot); }
+    .faq-item summary:hover { background: var(--mint-soft); }
+    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -6px; border-radius: 18px; }
+    .faq-answer { padding: 14px 22px 20px; color: var(--muted); font-weight: 500; }
+    .faq-answer p { margin: 0; }
+    .faq-answer a { font-weight: 900; color: #c4581b; text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 16px 56px 16px 18px; font-size: 1rem; }
+      .faq-item summary::after { right: 14px; }
+      .faq-answer { padding: 12px 18px 18px; }
+    }
+
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; padding-top: 28px; }
       .hero-copy { text-align: center; }
@@ -398,6 +445,169 @@
     }
   </style>
   <script src="../site-i18n/lang.js" data-page="tangomiru" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "タンゴミル",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html",
+        "description": "タンゴミルは、読みたい英文を貼り付けるだけで知らない英単語と熟語を抜き出し、自分だけの単語帳と4択クイズを作るiPhone・iPadアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/tangomiru.png",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "iOS 26.2 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6818413919",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "タンゴミル - 好きな英文で英語学習",
+        "datePublished": "2026-11-17",
+        "softwareVersion": "1.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6818413919"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_review.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_reading.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_quiz.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_detail.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_study.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/screen_comprehension.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/01_review.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Tangomiru/02_quiz.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html",
+        "name": "タンゴミル - 英文を貼るだけで、自分だけの単語帳",
+        "description": "タンゴミルは、読みたい英文を貼り付けるだけで知らない英単語と熟語を抜き出し、自分だけの単語帳と4択クイズを作るiPhone・iPadアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "タンゴミルは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "タンゴミルは App Store から無料でダウンロードできます。アプリ内の広告を表示しないようにしたい方向けに、自動更新のサブスクリプション「広告なしプラン（月額）」も用意しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "タンゴミルに対応している端末と iOS は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "タンゴミルは iPhone と iPad で使えます。iOS 26.2 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "タンゴミルに入力した英文は外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI の処理はすべて端末内で行い、入力した英文が外部に送信されることはありません。学習記録も端末内にのみ保存します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apple Intelligence 非対応の端末でもタンゴミルは使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、非対応の端末でも、内蔵の辞書で単語帳と4択クイズを使えます。1文ずつの和訳と解説や「内容理解クイズ」は、Apple Intelligence 対応端末で使える機能です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "タンゴミルで単語帳を作るには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "英語ニュースや記事の本文をコピーして貼り付けると、中学レベルの基本語を除いた単語と熟語を自動で抜き出して単語帳を作ります。アプリ内の英語ニュースや学習サイトの一覧から、読みたい記事を探すこともできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "タンゴミルの広告なしプランを解約するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "App Store のアカウント設定から管理・解約できます。期間が終了する24時間前までに解約しない限り、自動で更新されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "タンゴミルの問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter の DM で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "タンゴミル",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tangomiru.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -538,6 +748,43 @@
       <div>
         <h2 id="plan-heading">広告なしプラン<wbr />（月額）</h2>
         <p>アプリ内の広告がすべて表示されなくなる、自動更新のサブスクリプションです。App Store のアカウント設定から、いつでも管理・解約できます。</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>タンゴミルは無料で使えますか？</summary>
+          <div class="faq-answer"><p>タンゴミルは App Store から無料でダウンロードできます。アプリ内の広告を表示しないようにしたい方向けに、自動更新のサブスクリプション「広告なしプラン（月額）」も用意しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>タンゴミルに対応している端末と iOS は？</summary>
+          <div class="faq-answer"><p>タンゴミルは iPhone と iPad で使えます。iOS 26.2 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>タンゴミルに入力した英文は外部に送信されますか？</summary>
+          <div class="faq-answer"><p>AI の処理はすべて端末内で行い、入力した英文が外部に送信されることはありません。学習記録も端末内にのみ保存します。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Apple Intelligence 非対応の端末でもタンゴミルは使えますか？</summary>
+          <div class="faq-answer"><p>はい、非対応の端末でも、内蔵の辞書で単語帳と4択クイズを使えます。1文ずつの和訳と解説や「内容理解クイズ」は、Apple Intelligence 対応端末で使える機能です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>タンゴミルで単語帳を作るには？</summary>
+          <div class="faq-answer"><p>英語ニュースや記事の本文をコピーして貼り付けると、中学レベルの基本語を除いた単語と熟語を自動で抜き出して単語帳を作ります。アプリ内の英語ニュースや学習サイトの一覧から、読みたい記事を探すこともできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>タンゴミルの広告なしプランを解約するには？</summary>
+          <div class="faq-answer"><p>App Store のアカウント設定から管理・解約できます。期間が終了する24時間前までに解約しない限り、自動で更新されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>タンゴミルの問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter の DM</a> で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

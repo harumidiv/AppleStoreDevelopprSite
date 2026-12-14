@@ -369,8 +369,212 @@
       .flyer { display: none; }
       .button { transition: none; }
     }
+    /* ---------- よくある質問 ---------- */
+    .faq-list { display: grid; gap: 14px; max-width: 900px; }
+    .faq-item { border: var(--line); border-radius: 20px; background: var(--paper); box-shadow: 0 5px 0 var(--ink); }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 17px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 1.05rem;
+      font-weight: 900;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--gold);
+      font-family: var(--display);
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--crust); }
+    .faq-item summary:hover { background: #fff3d6; }
+    .faq-item summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .faq-answer { padding: 0 20px 18px; }
+    .faq-answer p { margin: 0; padding-top: 14px; border-top: 2px dashed var(--crust); font-size: .95rem; font-weight: 700; color: var(--muted); }
+    .faq-answer a { font-weight: 900; color: var(--accent); text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 14px 16px; font-size: 1rem; }
+      .faq-answer { padding: 0 16px 16px; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="ebiFly" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "えびフライ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html",
+        "description": "えびフライは、エビフライを空のかなたまで飛ばすアクションゲームです。衣をつけて、揚げて、ソースをかけたら発射！鳥や飛行機、いん石をよけながら、どこまで高く飛べるかを競います。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/ebiFly.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 17.6 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id1461666071",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "とべ！えびフライ - 空飛ぶ揚げ物ゲーム",
+        "datePublished": "2019-04-30",
+        "softwareVersion": "2.1.5",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id1461666071"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_batter.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_fly.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_title.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_make.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_fry.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_shake.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_result.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/EbiFly/screen_records.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html",
+        "name": "えびフライ - とべ！エビフライ",
+        "description": "えびフライは、エビフライを空のかなたまで飛ばすアクションゲームです。衣をつけて、揚げて、ソースをかけたら発射！鳥や飛行機、いん石をよけながら、どこまで高く飛べるかを競います。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "えびフライは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "えびフライは、App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライは iPad でも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、えびフライは iPhone と iPad に対応しています。iOS 17.6 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライはどんなゲームですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "エビをつくって、衣をつけて、揚げて、ソースをかけたら空へ発射し、障害物をよけながらどこまで高く飛べるかをきそうアクションゲームです。最終的な飛距離がスコアになります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライを遠くまで飛ばすコツはありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "パン粉と揚げ加減で燃料が、ソースで上昇スピードが決まります。揚げるときはきつね色をねらい、ソースのときは iPhone をたくさんふるほど速く上昇します。飛んでいる間は、ソースのボトルを取ると燃料をほきゅうできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライがうまく遊べないときは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ふっても反応しないときは、画面をタップしてもソースをかけられます。かたむけにくいときは、画面を左右にドラッグしてもよけられます。ランキングが見られないときは、端末の「設定」で Game Center にサインインしてください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライは動きのデータや記録を外部に送信しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iPhone をふる・かたむける動きは、操作のために端末の中だけで使い、外部に送信することはありません。作ったエビや記録は端末内にのみ保存し、ランキングのために飛距離を Apple の Game Center に送信します。広告の表示には Google AdMob を利用しています（詳しくはプライバシーポリシーをご覧ください）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "えびフライの問い合わせや不具合の報告はどこにすればいいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望、不具合のご報告は、Twitter の DMで受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "えびフライ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -514,6 +718,43 @@
         <figure><img src="../image/EbiFly/screen_fly.jpg" alt="とばす画面" loading="lazy" width="739" height="1606" /><figcaption>よけて上へ</figcaption></figure>
         <figure><img src="../image/EbiFly/screen_result.jpg" alt="けっか画面" loading="lazy" width="739" height="1606" /><figcaption>お弁当に入って、けっか発表</figcaption></figure>
         <figure><img src="../image/EbiFly/screen_records.jpg" alt="きろく画面" loading="lazy" width="739" height="1606" /><figcaption>きろくとコレクション</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>えびフライは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>えびフライは、App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライは iPad でも遊べますか？</summary>
+          <div class="faq-answer"><p>はい、えびフライは iPhone と iPad に対応しています。iOS 17.6 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライはどんなゲームですか？</summary>
+          <div class="faq-answer"><p>エビをつくって、衣をつけて、揚げて、ソースをかけたら空へ発射し、障害物をよけながらどこまで高く飛べるかをきそうアクションゲームです。最終的な飛距離がスコアになります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライを遠くまで飛ばすコツはありますか？</summary>
+          <div class="faq-answer"><p>パン粉と揚げ加減で燃料が、ソースで上昇スピードが決まります。揚げるときはきつね色をねらい、ソースのときは iPhone をたくさんふるほど速く上昇します。飛んでいる間は、ソースのボトルを取ると燃料をほきゅうできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライがうまく遊べないときは？</summary>
+          <div class="faq-answer"><p>ふっても反応しないときは、画面をタップしてもソースをかけられます。かたむけにくいときは、画面を左右にドラッグしてもよけられます。ランキングが見られないときは、端末の「設定」で Game Center にサインインしてください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライは動きのデータや記録を外部に送信しますか？</summary>
+          <div class="faq-answer"><p>iPhone をふる・かたむける動きは、操作のために端末の中だけで使い、外部に送信することはありません。作ったエビや記録は端末内にのみ保存し、ランキングのために飛距離を Apple の Game Center に送信します。広告の表示には Google AdMob を利用しています（詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>えびフライの問い合わせや不具合の報告はどこにすればいいですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望、不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter の DM</a>で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

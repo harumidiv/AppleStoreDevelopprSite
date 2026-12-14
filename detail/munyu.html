@@ -345,8 +345,212 @@
       .hero-shot.main { animation: none; }
       .button { transition: none; }
     }
+    /* よくある質問 */
+    .faq-list { display: grid; gap: 14px; max-width: 900px; }
+    .faq-item { border: var(--line); border-radius: 20px; background: var(--card); box-shadow: 4px 4px 0 var(--ink); }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 17px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 1.05rem;
+      font-weight: 800;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--gold);
+      font-size: 1.25rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--leaf); }
+    .faq-item summary:hover { background: #fff8dc; }
+    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .faq-answer { padding: 0 20px 18px; }
+    .faq-answer p { margin: 0; padding-top: 14px; border-top: 2px dashed var(--road); color: var(--muted); font-weight: 500; }
+    .faq-answer a { font-weight: 900; color: #2f7fd6; text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 14px 16px; font-size: 1rem; }
+      .faq-answer { padding: 0 16px 16px; }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="munyu" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "むにゅ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
+        "description": "むにゅは、キノコを食べて進化するイモムシの一本道アクションゲームです。キノコの色と魔法の組み合わせで最終形態は全12種類。指でなぞるだけのかんたん操作で、3つのエリアと3体のボスに挑もう。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/munyu.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id1461761608",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "むにゅ - 進化する育成ゲーム",
+        "datePublished": "2019-05-01",
+        "softwareVersion": "2.0.3",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id1461761608"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_title.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_boss.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_evo.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_play.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_cave.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/01_title.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/02_evo.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/03_forms.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
+        "name": "むにゅ - 食べて進化するイモムシアクション",
+        "description": "むにゅは、キノコを食べて進化するイモムシの一本道アクションゲームです。キノコの色と魔法の組み合わせで最終形態は全12種類。指でなぞるだけのかんたん操作で、3つのエリアと3体のボスに挑もう。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "むにゅは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "むにゅは、App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅは iPad でも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅはどんなゲームですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "小さなイモムシ「むにゅ」が、キノコを食べながら一本道を進むアクションゲームです。画面を指でなぞると上下左右に動き、レベルが上がると葉っぱ弾で虫や岩をたおしながら進めます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅの進化は何種類ありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "赤・青・緑のどのキノコを多く食べたかで進化の系統が決まり、炎・氷・雷の魔法との組み合わせで、最終形態は全12種類あります。Lv.10まで育てると「伝説の姿」になります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅの難易度は選べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、「かんたん」「ふつう」「むずかしい」の3つの難易度があります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅはスコアなどのデータを外部に送信しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ベストスコアは端末内にのみ保存します。ランキングのためにスコアを Apple の Game Center に送信するほか、広告の表示に Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "むにゅの問い合わせや不具合の報告はどこにすればいいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望、不具合のご報告は、Twitter の DMで受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "むにゅ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -501,6 +705,43 @@
         <figure><img src="../image/Munyu/04_play.jpg" alt="なぞるだけのかんたん操作！" loading="lazy" width="739" height="1606" /><figcaption>なぞるだけのかんたん操作</figcaption></figure>
         <figure><img src="../image/Munyu/05_boss.jpg" alt="3体の強力なボスにいどめ！" loading="lazy" width="739" height="1606" /><figcaption>3体のボスにいどむ</figcaption></figure>
         <figure><img src="../image/Munyu/06_cave.jpg" alt="3つのエリアを大冒険！" loading="lazy" width="739" height="1606" /><figcaption>3つのエリアを大冒険</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>むにゅは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>むにゅは、App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅは iPad でも遊べますか？</summary>
+          <div class="faq-answer"><p>はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅはどんなゲームですか？</summary>
+          <div class="faq-answer"><p>小さなイモムシ「むにゅ」が、キノコを食べながら一本道を進むアクションゲームです。画面を指でなぞると上下左右に動き、レベルが上がると葉っぱ弾で虫や岩をたおしながら進めます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅの進化は何種類ありますか？</summary>
+          <div class="faq-answer"><p>赤・青・緑のどのキノコを多く食べたかで進化の系統が決まり、炎・氷・雷の魔法との組み合わせで、最終形態は全12種類あります。Lv.10まで育てると「伝説の姿」になります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅの難易度は選べますか？</summary>
+          <div class="faq-answer"><p>はい、「かんたん」「ふつう」「むずかしい」の3つの難易度があります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅはスコアなどのデータを外部に送信しますか？</summary>
+          <div class="faq-answer"><p>ベストスコアは端末内にのみ保存します。ランキングのためにスコアを Apple の Game Center に送信するほか、広告の表示に Google AdMob を利用しています。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>むにゅの問い合わせや不具合の報告はどこにすればいいですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望、不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter の DM</a>で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

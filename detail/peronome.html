@@ -115,8 +115,264 @@
         justify-content: center;
       }
     }
+    .feature-list {
+      margin: 20px 0 0;
+      padding-left: 1.3em;
+    }
+    .feature-list li,
+    .step-list li {
+      margin-bottom: 8px;
+    }
+    .step-list {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+    .spec-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .spec-list li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      padding: 10px 0;
+      border-bottom: 1px solid #e9ecef;
+    }
+    .spec-list li:last-child {
+      border-bottom: 0;
+    }
+    .spec-list span {
+      flex: 0 0 8em;
+      font-weight: 600;
+      color: #6c757d;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 48px 14px 18px;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      transform: translateY(-50%);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid #007bff;
+      outline-offset: -3px;
+      border-radius: 10px;
+    }
+    .faq-answer {
+      padding: 0 18px 14px;
+      color: #495057;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    .faq-answer a {
+      color: #007bff;
+    }
+    @media (max-width: 480px) {
+      .section {
+        padding: 22px 18px;
+      }
+      .spec-list span {
+        flex-basis: 100%;
+      }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="peronome" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="振り子の動作をアメを舐める動きで表現したメトロノームアプリです。" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html" />
+  <meta property="og:title" content="ぺろのーむ - サポート" />
+  <meta property="og:description" content="振り子の動作をアメを舐める動きで表現したメトロノームアプリです。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/peronome.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "ぺろのーむ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html",
+        "description": "振り子の動作をアメを舐める動きで表現したメトロノームアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/peronome.png",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "iOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id1454250247",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "ぺろのーむ - かわいいメトロノーム",
+        "datePublished": "2023-10-25",
+        "softwareVersion": "1.1.3",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id1454250247"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/peronome/0.png"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html",
+        "name": "ぺろのーむ - サポート",
+        "description": "振り子の動作をアメを舐める動きで表現したメトロノームアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ぺろのーむは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「ぺろのーむ」は App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむは iPad でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、「ぺろのーむ」は iPhone と iPad の両方で使えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむの対応 iOS バージョンは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「ぺろのーむ」は iOS 17.0 以降に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむで設定できるテンポの範囲は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "テンポは、いちばん遅くて40、いちばん速くて240まで設定できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむでテンポをすばやく変えるには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ボタンを長押しすると、テンポが連続して変わります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむは個人情報を収集しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「ぺろのーむ」は、個人を特定できる情報を収集しません。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ぺろのーむの問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter の DM で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "ぺろのーむ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/peronome.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -143,11 +399,60 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>シンプルな操作で、すぐにメトロノームを使えます。</p>
+      <ul class="feature-list">
+        <li><strong>アメを舐める振り子</strong>：振り子の動きを、キャンディーを舐める可愛らしい動きで表現しています。</li>
+        <li><strong>テンポは40〜240</strong>：テンポは、いちばん遅くて40、いちばん速くて240まで設定できます。</li>
+        <li><strong>長押しで連続変更</strong>：ボタンを長押しすると、テンポが連続して変わります。</li>
+        <li><strong>YOSHIKI MURAMATSUのデザイン</strong>：かわいいデザインもお楽しみください。</li>
+      </ul>
       <div class="screenshots-group">
         <img src="../image/peronome/0.png" alt="アプリ画面1" class="screenshot" />
       </div>
     </section>
     
+    <section class="section">
+      <h2>動作環境</h2>
+      <ul class="spec-list">
+        <li><span>対応端末</span>iPhone・iPad</li>
+        <li><span>対応 OS</span>iOS 17.0 以降</li>
+        <li><span>価格</span>App Store から無料でダウンロードできます</li>
+      </ul>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>ぺろのーむは無料で使えますか？</summary>
+          <div class="faq-answer"><p>「ぺろのーむ」は App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむは iPad でも使えますか？</summary>
+          <div class="faq-answer"><p>はい、「ぺろのーむ」は iPhone と iPad の両方で使えます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむの対応 iOS バージョンは？</summary>
+          <div class="faq-answer"><p>「ぺろのーむ」は iOS 17.0 以降に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむで設定できるテンポの範囲は？</summary>
+          <div class="faq-answer"><p>テンポは、いちばん遅くて40、いちばん速くて240まで設定できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむでテンポをすばやく変えるには？</summary>
+          <div class="faq-answer"><p>ボタンを長押しすると、テンポが連続して変わります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむは個人情報を収集しますか？</summary>
+          <div class="faq-answer"><p>「ぺろのーむ」は、個人を特定できる情報を収集しません。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ぺろのーむの問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter</a> の DM で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

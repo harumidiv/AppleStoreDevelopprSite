@@ -158,6 +158,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Munyu free to play?</summary>
+          <div class="faq-answer"><p>Munyu is a free download on the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I play Munyu on iPad?</summary>
+          <div class="faq-answer"><p>Yes. Munyu works on both iPhone and iPad and requires iOS 17.0 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of game is Munyu?</summary>
+          <div class="faq-answer"><p>Munyu is an action game where a tiny caterpillar named Munyu munches mushrooms as it travels down a one-way path. Trace the screen to move up, down, left and right, and as you level up, Munyu fires leaf shots to clear away bugs and rocks.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How many evolutions does Munyu have?</summary>
+          <div class="faq-answer"><p>Whichever mushroom you eat most (red, blue or green) decides your evolution line, and combined with Fire, Ice or Thunder magic, there are 12 final forms in all. Raise Munyu to Lv.10 to reach its Legendary form.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I choose the difficulty in Munyu?</summary>
+          <div class="faq-answer"><p>Yes. There are three difficulty levels: Easy, Normal and Hard.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Munyu send my scores or other data anywhere?</summary>
+          <div class="faq-answer"><p>Your best score is saved only on your device. Scores are sent to Apple's Game Center for leaderboards, and the app uses Google AdMob to display ads. For details, please see our <a href="../privacy.html">Privacy Policy</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I contact the developer or report a bug in Munyu?</summary>
+          <div class="faq-answer"><p>Feedback, feature requests and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Munyu">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>What will your Munyu <wbr />evolve into?</h2><p>A caterpillar evolution action game you play with just a swipe.</p></div>

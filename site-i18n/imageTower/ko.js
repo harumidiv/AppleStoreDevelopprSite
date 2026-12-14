@@ -133,6 +133,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Nokke Tower는 무료인가요?</summary>
+          <div class="faq-answer"><p>Nokke Tower는 App Store에서 무료로 다운로드해 플레이할 수 있습니다. 앱 안에 광고가 표시됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower는 iPad에서도 플레이할 수 있나요?</summary>
+          <div class="faq-answer"><p>iPhone과 iPad 모두에서 플레이할 수 있습니다. iOS 26.2 이상(iPad는 iPadOS 26.2 이상)이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower는 어떻게 플레이하나요?</summary>
+          <div class="faq-answer"><p>위에서 떨어지는 이미지를 좌우로 움직이다 손가락을 떼면 낙하합니다. 오른쪽 아래 버튼으로 회전시키며, 균형을 잃지 않고 얼마나 높이 쌓을 수 있는지 도전해 보세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>모든 기기에서 사진의 피사체를 오려낼 수 있나요?</summary>
+          <div class="faq-answer"><p>피사체 자동 오려내기는 지원되는 기기에서만 사용할 수 있습니다. 사진 앱에서 복사한 오려낸 이미지를 그대로 추가할 수도 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower에서 나만의 스테이지를 만들려면?</summary>
+          <div class="faq-answer"><p>오려낸 이미지 6~11개를 고르고 떨어지는 순서를 정하기만 하면 됩니다. 원하는 이름을 붙여 저장하면 '내 스테이지'에서 언제든 플레이할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>친구와 스테이지를 공유하려면?</summary>
+          <div class="faq-answer"><p>만든 스테이지는 8자리 공유 코드로 친구에게 보낼 수 있고, 친구는 코드를 입력하면 그 스테이지로 플레이할 수 있습니다. 스테이지를 공유하려면 iCloud 로그인이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower에서 사용한 사진이 외부로 전송되나요?</summary>
+          <div class="faq-answer"><p>오려낸 이미지와 만든 스테이지는 기기 안에만 저장됩니다. 공유 코드를 발급할 때만 해당 스테이지의 오려낸 이미지와 스테이지 이름을 iCloud(CloudKit) 공개 데이터베이스에 업로드하며, 코드를 아는 사람은 누구나 받을 수 있습니다. 공유는 '공유 중지' 또는 스테이지 삭제로 언제든 멈출 수 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Nokke Tower 다운로드">
       <img class="download-icon" src="../image/icon/imageTower.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>좋아하는 사진을 <wbr />쌓아 올려 보세요.</h2><p>내 사진으로 노는 타워 게임.</p></div>

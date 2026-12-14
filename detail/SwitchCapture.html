@@ -111,8 +111,258 @@
         margin: 0;
       }
     }
+
+    .feature-list,
+    .step-list {
+      margin: 20px 0 0;
+      padding-left: 1.5em;
+    }
+    .feature-list li + li,
+    .step-list li + li {
+      margin-top: 8px;
+    }
+    .step-list li::marker {
+      font-weight: 700;
+      color: #007bff;
+    }
+    .note {
+      margin: 12px 0 0;
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+    /* よくある質問 */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      cursor: pointer;
+      list-style: none;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: #fff;
+      font-weight: 700;
+      line-height: 28px;
+      text-align: center;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid #007bff;
+      outline-offset: -3px;
+      border-radius: 10px;
+    }
+    .faq-answer {
+      padding: 0 20px 16px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    .faq-answer a {
+      color: #007bff;
+    }
+    @media (max-width: 600px) {
+      .faq-item summary {
+        padding: 14px 16px;
+      }
+      .faq-answer {
+        padding: 0 16px 14px;
+      }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="SwitchCapture" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="Switchのキャプチャを扱うユーティリティ、iPadでゲームを楽しめます" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html" />
+  <meta property="og:title" content="Switchキャプチャ - サポート" />
+  <meta property="og:description" content="Switchのキャプチャを扱うユーティリティ、iPadでゲームを楽しめます" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/switch-svc-icon-deleteAlpha.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Switchキャプチャ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html",
+        "description": "Switchのキャプチャを扱うユーティリティ、iPadでゲームを楽しめます",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/switch-svc-icon-deleteAlpha.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iPadOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6471073089",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "Switchキャプチャ - iPadがゲームモニターに",
+        "datePublished": "2023-11-03",
+        "softwareVersion": "2.2.1",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6471073089"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/SwitchCapture/01_start.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/SwitchCapture/02_permission.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/SwitchCapture/03_game.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html",
+        "name": "Switchキャプチャ - サポート",
+        "description": "Switchのキャプチャを扱うユーティリティ、iPadでゲームを楽しめます",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Switchキャプチャは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switchキャプチャは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Switchキャプチャは iPhone でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switchキャプチャの対応端末は iPad です。iPadOS 17.0 以降の、USB-C 端子を搭載した iPad でお使いください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Switchキャプチャにはどんなキャプチャーボードが使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UVC（USB Video Class）対応のキャプチャーボードが使えます。製品の仕様欄に「UVC対応」と記載されているものをお使いください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Nintendo Switch™ 以外のゲーム機もつなげますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "HDMI 出力に対応した機器であれば、Nintendo Switch™ 以外のゲーム機なども iPad に映せます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Switchキャプチャで音が出ないときは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nintendo Switch™ を iPad に接続した状態でアプリを一度強制終了し、キャッシュを削除してから再度開いてみてください。音声の再生には、マイクへのアクセスの許可が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "カメラやマイクの許可は何に使われますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "カメラの許可は映像の表示、マイクの許可は音声の再生にのみ使用します。これらの情報は端末内での処理にのみ使用し、外部へ送信することはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Switchキャプチャの問い合わせ先はどこですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、開発者の Twitter（@u11238123）で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Switchキャプチャ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/SwitchCapture.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -120,7 +370,7 @@
 
     <div data-lang-slot style="display:flex;justify-content:flex-end;margin:-40px -4px 20px;"></div>
     <h1>Switchキャプチャ</h1>
-    <p>Switchのキャプチャをスマートフォンに転送</p>
+    <p>Switchのゲーム画面をiPadに映す、iPad専用アプリ</p>
   </header>
 
   <main class="container">
@@ -139,6 +389,12 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>シンプルな操作で、SwitchのキャプチャをすぐにiPadで表示することが可能です</p>
+      <h3>主な機能</h3>
+      <ul class="feature-list">
+        <li>HDMI 機器の映像を iPad の画面に表示</li>
+        <li>ゲームなどの音声も iPad のスピーカーから再生</li>
+        <li>初めてでも迷わない、接続方法のチュートリアル付き</li>
+      </ul>
       <div class="screenshots-group">
         <img src="../image/SwitchCapture/01_start.jpg" alt="設定いらずですぐ使える" class="screenshot" />
         <img src="../image/SwitchCapture/02_permission.jpg" alt="許可は2つだけで準備完了" class="screenshot" />
@@ -146,6 +402,63 @@
       </div>
     </section>
     
+    <section class="section">
+      <h2>使い方（接続手順）</h2>
+      <p>難しい設定は不要です。キャプチャーボードをつないでボタンを押すだけで、映像と音声をすぐに表示できます。</p>
+      <ol class="step-list">
+        <li>ゲーム機などの HDMI 出力に対応した機器に HDMI ケーブルを接続します</li>
+        <li>HDMI ケーブルを UVC 対応のキャプチャーボードに接続します</li>
+        <li>キャプチャーボードを iPad の USB-C 端子に接続します</li>
+        <li>アプリを起動し、カメラとマイクのアクセスを許可します</li>
+        <li>「キャプチャ開始」ボタンを押すと、接続した機器の映像が表示されます</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>動作環境・ご利用にあたって</h2>
+      <ul class="feature-list">
+        <li>iPadOS 17.0 以降の、USB-C 端子を搭載した iPad</li>
+        <li>UVC（USB Video Class）対応のキャプチャーボード</li>
+        <li>Nintendo Switch™ などの HDMI 出力に対応した機器</li>
+      </ul>
+      <p class="note">※UVC対応とは、ドライバなしで USB に挿すだけで映像を取り込める規格です。製品の仕様欄に「UVC対応」と記載されているものをお使いください。</p>
+      <p class="note">※カメラの許可は映像の表示、マイクの許可は音声の再生にのみ使用します。</p>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Switchキャプチャは無料で使えますか？</summary>
+          <div class="faq-answer"><p>Switchキャプチャは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Switchキャプチャは iPhone でも使えますか？</summary>
+          <div class="faq-answer"><p>Switchキャプチャの対応端末は iPad です。iPadOS 17.0 以降の、USB-C 端子を搭載した iPad でお使いください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Switchキャプチャにはどんなキャプチャーボードが使えますか？</summary>
+          <div class="faq-answer"><p>UVC（USB Video Class）対応のキャプチャーボードが使えます。製品の仕様欄に「UVC対応」と記載されているものをお使いください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nintendo Switch™ 以外のゲーム機もつなげますか？</summary>
+          <div class="faq-answer"><p>HDMI 出力に対応した機器であれば、Nintendo Switch™ 以外のゲーム機なども iPad に映せます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Switchキャプチャで音が出ないときは？</summary>
+          <div class="faq-answer"><p>Nintendo Switch™ を iPad に接続した状態でアプリを一度強制終了し、キャッシュを削除してから再度開いてみてください。音声の再生には、マイクへのアクセスの許可が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>カメラやマイクの許可は何に使われますか？</summary>
+          <div class="faq-answer"><p>カメラの許可は映像の表示、マイクの許可は音声の再生にのみ使用します。これらの情報は端末内での処理にのみ使用し、外部へ送信することはありません。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Switchキャプチャの問い合わせ先はどこですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、開発者の Twitter（<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>）で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

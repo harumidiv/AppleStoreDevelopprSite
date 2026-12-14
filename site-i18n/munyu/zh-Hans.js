@@ -158,6 +158,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Munyu 可以免费玩吗？</summary>
+          <div class="faq-answer"><p>Munyu 可以在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Munyu 可以在 iPad 上玩吗？</summary>
+          <div class="faq-answer"><p>可以。Munyu 支持 iPhone 与 iPad，需要 iOS 17.0 或更高版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Munyu 是什么样的游戏？</summary>
+          <div class="faq-answer"><p>这是一款小小的毛毛虫“Munyu”一边吃蘑菇一边沿着小路前进的动作游戏。用手指在屏幕上滑动即可上下左右移动，等级提升后会发射叶子弹，打倒虫子和岩石继续前进。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Munyu 有多少种进化形态？</summary>
+          <div class="faq-answer"><p>吃得最多的是红、蓝、绿哪种蘑菇决定进化路线，再结合火、冰、雷魔法，最终形态共有12种。培养到 Lv.10 就会成为“传说形态”。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Munyu 可以选择难度吗？</summary>
+          <div class="faq-answer"><p>可以。共有“简单”“普通”“困难”3种难度。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Munyu 会把分数等数据发送到外部吗？</summary>
+          <div class="faq-answer"><p>最佳分数只保存在设备中。为了排行榜功能，分数会发送到 Apple 的 Game Center；此外，本应用使用 Google AdMob 显示广告。详情请参阅<a href="../privacy.html">隐私政策</a>。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>关于 Munyu 的意见或故障该向哪里反馈？</summary>
+          <div class="faq-answer"><p>欢迎通过<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私信</a>提出意见、建议或反馈问题。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载 Munyu">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>你的 Munyu，<wbr />会进化成什么样子？</h2><p>只需滑动就能玩的毛毛虫进化动作游戏。</p></div>

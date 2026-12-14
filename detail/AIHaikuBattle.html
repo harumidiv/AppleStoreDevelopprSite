@@ -115,8 +115,254 @@
         justify-content: center;
       }
     }
+    .section h3 {
+      font-size: 1.15rem;
+      margin: 24px 0 4px;
+    }
+    .info-list {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+    .info-list li {
+      margin-bottom: 6px;
+    }
+    /* よくある質問 */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      display: block;
+      padding: 14px 52px 14px 18px;
+      cursor: pointer;
+      list-style: none;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      transform: translateY(-50%);
+      font-size: 1.4rem;
+      font-weight: 400;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid #a29bfe;
+      outline-offset: -3px;
+      border-radius: 10px;
+    }
+    .faq-item[open] summary {
+      border-bottom: 1px solid #e9ecef;
+    }
+    .faq-answer {
+      padding: 12px 18px 14px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    .faq-answer a {
+      color: #007bff;
+    }
+    @media (max-width: 600px) {
+      .section {
+        padding: 22px 18px;
+      }
+      .faq-item summary {
+        padding: 12px 44px 12px 14px;
+      }
+      .faq-item summary::after {
+        right: 14px;
+      }
+      .faq-answer {
+        padding: 10px 14px 12px;
+      }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="AIHaikuBattle" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="「AI俳句バトル」は、日本の伝統文化である俳句と、最新のAI技術を融合させた新感覚の言葉遊びアプリです。" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html" />
+  <meta property="og:title" content="AI俳句バトル" />
+  <meta property="og:description" content="「AI俳句バトル」は、日本の伝統文化である俳句と、最新のAI技術を融合させた新感覚の言葉遊びアプリです。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/aiHaikuBattle.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "AI俳句バトル",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html",
+        "description": "「AI俳句バトル」は、日本の伝統文化である俳句と、最新のAI技術を融合させた新感覚の言葉遊びアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/aiHaikuBattle.png",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "iOS 26.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6753979897",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "AI俳句バトル - 俳句で対決ゲーム",
+        "datePublished": "2025-10-23",
+        "softwareVersion": "1.1.4",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6753979897"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/aiHaikuBattle/screenShot.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html",
+        "name": "AI俳句バトル",
+        "description": "「AI俳句バトル」は、日本の伝統文化である俳句と、最新のAI技術を融合させた新感覚の言葉遊びアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、AI俳句バトルは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルは iPad でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、AI俳句バトルは iPhone と iPad で使えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルはどの iOS バージョンに対応していますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI俳句バトルは iOS 26.0 以降に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルにはどんな遊び方がありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AIが俳句を採点する「AI採点モード」、AIがその場で詠んだ一句とスコアを競う「バトルモード」、家族や友人と同じお題で競う「一句勝負モード」の3つがあります。気に入った句をアプリ内に保存できる「名句コレクション機能」もあります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルのAIは、俳句をどのように採点しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「季語は適切か」「情景が浮かぶか」「独創性はあるか」など、AIが多角的な視点から句を分析して採点します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルは友達や家族と一緒に遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、「一句勝負モード」で、家族や友人と同じお題（テーマ）で俳句を詠み合い、誰の句が一番高いAIスコアを獲得できるかを競えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AI俳句バトルについての問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI俳句バトル",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/AIHaikuBattle.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -146,25 +392,70 @@
 
     <section class="section">
       <h2>アプリの機能</h2>
-      <p>1. 腕試し！ AI採点モード（ソロプレイ）</p>
+      <h3>1. 腕試し！ AI採点モード（ソロプレイ）</h3>
       <p>じっくり俳句と向き合う
 あなたが詠んだ俳句を、AIが瞬時に採点します。「季語は適切か」「情景が浮かぶか」「独創性はあるか」など、AIが多角的な視点からあなたの句を分析。自分の長所や、新たな表現のヒントが見つかるかもしれません。日々の創作活動や、ちょっとした力試しに最適です。</p>
-      <p>2. AI対人間！ バトルモード（VS AI）</p>
+      <h3>2. AI対人間！ バトルモード（VS AI）</h3>
       <p>創造性の真剣勝負
 あなたの一句と、AIがその場で生成する一句でスコアを競い合います。人間の感性が勝つか、AIの論理が勝るか。毎回展開の読めない、スリリングな言葉の対決が楽しめます。AIが詠む、時にユーモラスで、時に哲学的な一句も必見です。</p>
-      <p>3. みんなで挑戦！ 一句勝負モード（マルチプレイ）</p>
+      <h3>3. みんなで挑戦！ 一句勝負モード（マルチプレイ）</h3>
       <p>一番のセンスは誰だ
 家族や友人と同じお題（テーマ）で俳句を詠み合い、誰の句が一番高いAIスコアを獲得できるかを競います。パーティーや集まりで盛り上がること間違いなし。他の人のユニークな視点に触れることで、あなたの創作意欲もきっと刺激されます。</p>
-
-
-
-
-</p>
+      <h3>4. 名句コレクション機能</h3>
+      <p>心に残る一句をストック
+AIに勝利した会心の一句、自分で気に入っている句、AIが作った面白い句などを、アプリ内に簡単に保存できます。あなただけのオリジナル句集を作成して、いつでも好きな時に見返すことができます。</p>
       <div class="screenshots-group">
         <img src="../image/aiHaikuBattle/screenShot.jpg" alt="アプリ画面1" class="screenshot" />
       </div>
     </section>
     
+    <section class="section">
+      <h2>動作環境・ご利用にあたって</h2>
+      <ul class="info-list">
+        <li><strong>価格：</strong>App Store から無料でダウンロードできます。</li>
+        <li><strong>対応端末：</strong>iPhone・iPad</li>
+        <li><strong>対応 OS：</strong>iOS 26.0 以降</li>
+        <li><strong>クレジット：</strong>本アプリでは、VOICEVOX（ずんだもん）を使用しています。</li>
+      </ul>
+      <div class="btn-group">
+        <a href="https://apps.apple.com/jp/app/id6753979897" target="_blank" rel="noopener" class="btn">App Storeで見る</a>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>AI俳句バトルは無料で使えますか？</summary>
+          <div class="faq-answer"><p>はい、AI俳句バトルは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルは iPad でも使えますか？</summary>
+          <div class="faq-answer"><p>はい、AI俳句バトルは iPhone と iPad で使えます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルはどの iOS バージョンに対応していますか？</summary>
+          <div class="faq-answer"><p>AI俳句バトルは iOS 26.0 以降に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルにはどんな遊び方がありますか？</summary>
+          <div class="faq-answer"><p>AIが俳句を採点する「AI採点モード」、AIがその場で詠んだ一句とスコアを競う「バトルモード」、家族や友人と同じお題で競う「一句勝負モード」の3つがあります。気に入った句をアプリ内に保存できる「名句コレクション機能」もあります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルのAIは、俳句をどのように採点しますか？</summary>
+          <div class="faq-answer"><p>「季語は適切か」「情景が浮かぶか」「独創性はあるか」など、AIが多角的な視点から句を分析して採点します。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルは友達や家族と一緒に遊べますか？</summary>
+          <div class="faq-answer"><p>はい、「一句勝負モード」で、家族や友人と同じお題（テーマ）で俳句を詠み合い、誰の句が一番高いAIスコアを獲得できるかを競えます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>AI俳句バトルについての問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter</a> で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>
@@ -175,7 +466,7 @@
 
     <section class="section">
       <h2>プライバシーポリシー</h2>
-      <p>「Switchキャプチャ」は、ユーザーのプライバシーを尊重します。</p>
+      <p>「AI俳句バトル」は、ユーザーのプライバシーを尊重します。</p>
       <p>本アプリは、個人を特定できる情報を一切収集しません。詳細については、以下をご確認ください。</p>
       <div class="btn-group">
         <a href="../privacy.html" class="btn">プライバシーポリシーを読む</a>

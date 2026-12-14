@@ -30,22 +30,67 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="section">
       <h2>应用功能</h2>
-      <p>1. 小试身手！AI评分模式（单人游戏）</p>
+      <h3>1. 小试身手！AI评分模式（单人游戏）</h3>
       <p>静心与俳句对话
 AI会即时为你创作的俳句打分。“季语用得是否恰当”“能否让人联想到画面”“是否具有独创性”等，AI会从多个角度分析你的作品。也许你会发现自己的长处，或找到新的表达灵感。非常适合日常创作练习或随手测试实力。</p>
-      <p>2. AI对人类！对战模式（VS AI）</p>
+      <h3>2. AI对人类！对战模式（VS AI）</h3>
       <p>创造力的真剑对决
 你的俳句将与AI当场创作的俳句比拼分数。是人类的感性取胜，还是AI的逻辑更胜一筹？每一局都充满悬念，尽享惊险刺激的文字对决。AI创作的俳句时而幽默、时而富有哲理，绝对不容错过。</p>
-      <p>3. 大家一起来挑战！一句定胜负模式（多人游戏）</p>
+      <h3>3. 大家一起来挑战！一句定胜负模式（多人游戏）</h3>
       <p>谁的品味最出众
 与家人朋友围绕同一题目（主题）各自创作俳句，比比谁的作品能获得最高的AI评分。在聚会派对上一定能玩得热火朝天。接触他人独特的视角，也一定会激发你的创作热情。</p>
-
-
-
-
-</p>
+      <h3>4. 名句收藏功能</h3>
+      <p>珍藏打动人心的佳句
+战胜AI的得意之作、自己喜欢的俳句、AI创作的有趣俳句等，都能轻松保存在应用内。打造专属于你的原创句集，随时都能翻阅回味。</p>
       <div class="screenshots-group">
         <img src="../image/aiHaikuBattle/screenShot.jpg" alt="应用界面1" class="screenshot" />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>运行环境与使用须知</h2>
+      <ul class="info-list">
+        <li><strong>价格：</strong>可在 App Store 免费下载。</li>
+        <li><strong>支持设备：</strong>iPhone、iPad</li>
+        <li><strong>系统要求：</strong>iOS 26.0 或更高版本</li>
+        <li><strong>致谢：</strong>本应用使用了 VOICEVOX（俊达萌）。</li>
+      </ul>
+      <div class="btn-group">
+        <a href="https://apps.apple.com/jp/app/id6753979897" target="_blank" rel="noopener" class="btn">在 App Store 查看</a>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常见问题</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>“AI俳句对战”可以免费使用吗？</summary>
+          <div class="faq-answer"><p>可以。“AI俳句对战”可在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>“AI俳句对战”可以在 iPad 上使用吗？</summary>
+          <div class="faq-answer"><p>可以。“AI俳句对战”支持 iPhone 和 iPad。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>“AI俳句对战”支持哪个 iOS 版本？</summary>
+          <div class="faq-answer"><p>“AI俳句对战”需要 iOS 26.0 或更高版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>“AI俳句对战”有哪些玩法？</summary>
+          <div class="faq-answer"><p>共有 3 种模式：由AI为俳句打分的“AI评分模式”、与AI当场创作的俳句比拼分数的“对战模式”，以及与家人朋友围绕同一题目一较高下的“一句定胜负模式”。此外还有可将喜欢的俳句保存在应用内的“名句收藏功能”。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>“AI俳句对战”的AI如何为俳句打分？</summary>
+          <div class="faq-answer"><p>AI会从“季语用得是否恰当”“能否让人联想到画面”“是否具有独创性”等多个角度分析作品并打分。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>“AI俳句对战”可以和朋友、家人一起玩吗？</summary>
+          <div class="faq-answer"><p>可以。在“一句定胜负模式”中，你可以与家人朋友围绕同一题目（主题）各自创作俳句，比比谁的作品能获得最高的AI评分。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>关于“AI俳句对战”的问题该如何联系？</summary>
+          <div class="faq-answer"><p>意见、建议和问题反馈，欢迎通过 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter</a> 与我们联系。</p></div>
+        </details>
       </div>
     </section>
 
