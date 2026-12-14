@@ -147,6 +147,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>炸蝦飛飛可以免費玩嗎？</summary>
+          <div class="faq-answer"><p>炸蝦飛飛可以在 App Store 免費下載。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸蝦飛飛可以在 iPad 上玩嗎？</summary>
+          <div class="faq-answer"><p>可以。炸蝦飛飛支援 iPhone 與 iPad，需要 iOS 17.6 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸蝦飛飛是什麼樣的遊戲？</summary>
+          <div class="faq-answer"><p>這是一款製作蝦子、裹上麵包粉、油炸、淋上醬汁後發射上天，一邊閃避障礙物一邊比拚能飛多高的動作遊戲。最終的飛行距離就是分數。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸蝦飛飛有讓蝦子飛得更遠的訣竅嗎？</summary>
+          <div class="faq-answer"><p>麵包粉和火候決定燃料，醬汁決定上升速度。油炸時瞄準金黃酥脆，淋醬汁時搖晃 iPhone 越多，上升得越快。飛行中拿到醬汁瓶就能補充燃料。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸蝦飛飛玩得不順時該怎麼辦？</summary>
+          <div class="faq-answer"><p>搖晃沒有反應時，也可以點一下螢幕來淋醬汁。不方便傾斜時，也可以在螢幕上左右拖曳來閃避。無法查看排行榜時，請在裝置的「設定」中登入 Game Center。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸蝦飛飛會把動作資料或記錄傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>iPhone 的搖晃與傾斜動作只會在裝置內用於操作，絕不會傳送到外部。製作的蝦子和記錄只會儲存在裝置中，為了排行榜功能，飛行距離會傳送至 Apple 的 Game Center。本 App 使用 Google AdMob 顯示廣告（詳情請參閱<a href="../privacy.html">隱私權政策</a>）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>關於炸蝦飛飛的意見或問題該向哪裡回報？</summary>
+          <div class="faq-answer"><p>歡迎透過<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊</a>提供意見、需求或回報問題。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載炸蝦飛飛">
       <img class="download-icon" src="../image/icon/ebiFly.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>誰才是真正的<wbr />炸蝦飛行家！？</h2><p>裹上麵衣，下鍋油炸，飛向天空盡頭。免費暢玩。</p></div>

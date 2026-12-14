@@ -401,6 +401,52 @@
       main { padding: 64px 0; }
       .section { margin-bottom: 76px; }
     }
+    /* よくある質問 */
+    .faq h2 { margin-bottom: 28px; }
+    .faq-list { display: grid; gap: 16px; max-width: 900px; }
+    .faq-item { border: 3px solid var(--paper); border-radius: 20px; background: var(--card); box-shadow: 4px 4px 0 var(--accent); overflow: hidden; }
+    .faq-item:nth-child(even) { box-shadow: 4px 4px 0 var(--blue); }
+    .faq-item summary {
+      position: relative;
+      display: block;
+      padding: 18px 66px 18px 22px;
+      cursor: pointer;
+      list-style: none;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--text);
+      transition: background-color .15s ease;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--ink);
+      font-weight: 900;
+      line-height: 1;
+      transform: translateY(-50%);
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--accent); color: var(--paper); }
+    .faq-item summary:hover { background: rgba(255, 255, 255, .06); }
+    .faq-item summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -6px; border-radius: 16px; }
+    .faq-item[open] summary { border-bottom: 2px dashed rgba(255, 250, 242, .35); }
+    .faq-answer { padding: 16px 22px 20px; }
+    .faq-answer p { margin: 0; color: var(--muted); font-weight: 500; }
+    .faq-answer a { font-weight: 900; color: var(--gold); text-underline-offset: 4px; }
+    @media (max-width: 620px) {
+      .faq-item summary { padding: 16px 58px 16px 18px; font-size: 1rem; }
+      .faq-item summary::after { right: 14px; }
+      .faq-answer { padding: 14px 18px 18px; }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .top { animation: none !important; }
@@ -408,6 +454,159 @@
     }
   </style>
   <script src="../site-i18n/lang.js" data-page="photoBlade" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "フォトブレード",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html",
+        "description": "フォトブレードは、写真から切り抜いた被写体が回転するバトルコマになるiPhone・iPadゲームです。ペットも推しもコマにして、3Dの物理バトルで辞書から飛び出した文字たちと戦おう。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/photoBlade.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 18.6 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6824405332",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "フォトブレード：写真バトルvs文字軍団",
+        "datePublished": "2026-11-04",
+        "softwareVersion": "1.2.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6824405332"
+        },
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html",
+        "name": "フォトブレード - 写真コマバトル",
+        "description": "フォトブレードは、写真から切り抜いた被写体が回転するバトルコマになるiPhone・iPadゲームです。ペットも推しもコマにして、3Dの物理バトルで辞書から飛び出した文字たちと戦おう。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "フォトブレードは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、フォトブレードは App Store から無料でダウンロードできます。アプリ内には広告が表示されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "フォトブレードは iPad でも遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、フォトブレードは iPhone と iPad の両方に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "フォトブレードはどの iOS バージョンに対応していますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "フォトブレードは iOS 18.6 以降に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "フォトブレードで写真からコマを作るには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iPhone の写真アプリで被写体を長押しして「コピー」し、アプリに貼り付けるか、ドラッグ＆ドロップします。アプリ内で撮った写真やアルバムの写真から、被写体を自動で切り抜いてコマにすることもできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "手元に写真がなくてもフォトブレードで遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、アプリ内の写真検索からコマを作れます。写真検索では Pexels が提供する写真を使います。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "フォトブレードのコマの強さはどう決まりますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "切り抜いた写真の形と色で自動的に決まります。トゲトゲした形はアタック、大きな形はディフェンス、丸くて空気抵抗が少ない形はスタミナ、鮮やかな色はスピードがアップします。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "フォトブレードで使った写真やデータは外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "写真から作ったコマと、ストーリーの進み具合・連勝記録は端末内にのみ保存します。アプリ内の写真検索を使った場合は検索語を Pexels に、ランキングのために連勝記録を Apple の Game Center に送信します。また、広告の表示に Google AdMob を利用しています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "フォトブレード",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/photoBlade.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -525,6 +724,41 @@
         <li>スタミナ<div class="meter"><span style="--value: 64%; --color: #2bb673"></span></div><small>丸くて空気抵抗が少ない形ほどアップ</small></li>
         <li>スピード<div class="meter"><span style="--value: 78%; --color: var(--purple)"></span></div><small>鮮やかな色ほどアップ</small></li>
       </ul>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>フォトブレードは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>はい、フォトブレードは App Store から無料でダウンロードできます。アプリ内には広告が表示されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>フォトブレードは iPad でも遊べますか？</summary>
+          <div class="faq-answer"><p>はい、フォトブレードは iPhone と iPad の両方に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>フォトブレードはどの iOS バージョンに対応していますか？</summary>
+          <div class="faq-answer"><p>フォトブレードは iOS 18.6 以降に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>フォトブレードで写真からコマを作るには？</summary>
+          <div class="faq-answer"><p>iPhone の写真アプリで被写体を長押しして「コピー」し、アプリに貼り付けるか、ドラッグ＆ドロップします。アプリ内で撮った写真やアルバムの写真から、被写体を自動で切り抜いてコマにすることもできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>手元に写真がなくてもフォトブレードで遊べますか？</summary>
+          <div class="faq-answer"><p>はい、アプリ内の写真検索からコマを作れます。写真検索では Pexels が提供する写真を使います。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>フォトブレードのコマの強さはどう決まりますか？</summary>
+          <div class="faq-answer"><p>切り抜いた写真の形と色で自動的に決まります。トゲトゲした形はアタック、大きな形はディフェンス、丸くて空気抵抗が少ない形はスタミナ、鮮やかな色はスピードがアップします。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>フォトブレードで使った写真やデータは外部に送信されますか？</summary>
+          <div class="faq-answer"><p>写真から作ったコマと、ストーリーの進み具合・連勝記録は端末内にのみ保存します。アプリ内の写真検索を使った場合は検索語を Pexels に、ランキングのために連勝記録を Apple の Game Center に送信します。また、広告の表示に Google AdMob を利用しています。</p></div>
+        </details>
+      </div>
     </section>
 
     <section class="download-cta" aria-label="フォトブレードをダウンロード">

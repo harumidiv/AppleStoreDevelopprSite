@@ -120,6 +120,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </ul>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">常見問題</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>PhotoBlade 可以免費玩嗎？</summary>
+          <div class="faq-answer"><p>可以。PhotoBlade 可在 App Store 免費下載。App 內會顯示廣告。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>PhotoBlade 可以在 iPad 上玩嗎？</summary>
+          <div class="faq-answer"><p>可以。PhotoBlade 同時支援 iPhone 和 iPad。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>PhotoBlade 支援哪個 iOS 版本？</summary>
+          <div class="faq-answer"><p>PhotoBlade 需要 iOS 18.6 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何在 PhotoBlade 中用照片製作陀螺？</summary>
+          <div class="faq-answer"><p>在 iPhone 的「照片」App 中長按主體並「拷貝」，再貼到 App 中，或直接拖放即可。也可以在 App 內拍照或選擇相簿中的照片，系統會自動將主體去背製作成陀螺。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>手邊沒有照片也能玩 PhotoBlade 嗎？</summary>
+          <div class="faq-answer"><p>可以。你可以用 App 內的照片搜尋來製作陀螺，照片搜尋使用的是 Pexels 提供的照片。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>PhotoBlade 中陀螺的強弱是怎麼決定的？</summary>
+          <div class="faq-answer"><p>會依照去背照片的形狀和顏色自動決定。形狀越尖刺攻擊越高，形狀越大防禦越高，形狀越圓、空氣阻力越小耐力越高，顏色越鮮豔速度越高。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>PhotoBlade 會把我的照片或資料傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>用照片製作的陀螺、故事進度和連勝紀錄只會儲存在裝置上。使用 App 內的照片搜尋時，搜尋字詞會傳送給 Pexels；為了排行榜，連勝紀錄會傳送至 Apple 的 Game Center。此外，App 使用 Google AdMob 顯示廣告。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載 PhotoBlade">
       <img class="download-icon" src="../image/icon/photoBlade.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>用你的照片，<wbr />打造最強陀螺。</h2><p>照片去背就能開戰的 3D 陀螺對戰遊戲。</p></div>

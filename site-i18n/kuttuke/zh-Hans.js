@@ -142,6 +142,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常见问题</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>KUTTUKE 可以免费玩吗？</summary>
+          <div class="faq-answer"><p>KUTTUKE 可以在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>KUTTUKE 支持哪些设备？</summary>
+          <div class="faq-answer"><p>KUTTUKE 支持 iPhone 和 iPad，需要 iOS 18.6 或更高版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>在 KUTTUKE 中使用的照片会被发送到外部吗？</summary>
+          <div class="faq-answer"><p>从照片抠出的图片、制作的关卡以及录制的进化音效只保存在设备内，并且只会读取你自己选择的照片。只有在通过“分享给朋友”生成分享代码时，该关卡的抠图、进化音效和关卡名称才会上传到 Apple iCloud（CloudKit）的公共数据库，知道代码的任何人都可以接收。详情请查看<a href="../privacy.html">隐私政策</a>。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何把 KUTTUKE 的关卡分享给朋友？</summary>
+          <div class="faq-answer"><p>做好的关卡可以用 8 位分享代码发给朋友。收到的朋友也能用同样的照片和进化音效来玩。选择“停止分享”或删除关卡，即可随时停止分享。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何更改 KUTTUKE 的进化音效？</summary>
+          <div class="faq-answer"><p>在“高级设置”中，可以为每张照片设置进化时播放的音效。可以当场录音，也可以选择音频文件。未设置音效的照片会播放默认的“啵嘤”。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何参加 KUTTUKE 的排行榜？</summary>
+          <div class="faq-answer"><p>登录 Game Center 后，即可参加按使用的照片数量（6～11 个）划分的排行榜。为了排行榜功能，游戏分数会发送到 Apple 的 Game Center。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>关于 KUTTUKE，该如何联系？</summary>
+          <div class="faq-answer"><p>欢迎通过 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私信（@u11238123）</a>提出意见、建议或反馈问题。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载 KUTTUKE">
       <img class="download-icon" src="../image/icon/kuttuke.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>用心爱的照片，<wbr />来合体吧。</h2><p>用自己的照片来玩的掉落消除游戏。</p></div>

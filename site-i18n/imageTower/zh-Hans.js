@@ -133,6 +133,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Nokke Tower 可以免费玩吗？</summary>
+          <div class="faq-answer"><p>Nokke Tower 可在 App Store 免费下载游玩。应用内会显示广告。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 可以在 iPad 上玩吗？</summary>
+          <div class="faq-answer"><p>iPhone 和 iPad 均可游玩。需要 iOS 26.2 或更高版本（iPad 需要 iPadOS 26.2 或更高版本）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 怎么玩？</summary>
+          <div class="faq-answer"><p>左右移动从上方落下的素材，松开手指即落下。点右下角的按钮旋转素材，挑战在不失去平衡的情况下能叠多高。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>所有设备都能从照片抠出主体吗？</summary>
+          <div class="faq-answer"><p>自动抠图功能仅限支持的设备使用。也可以直接添加在“照片”应用中拷贝的抠图图像。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何在 Nokke Tower 中制作自己的关卡？</summary>
+          <div class="faq-answer"><p>只需选出 6〜11 个抠图并决定落下的顺序即可。取一个喜欢的名字保存后，随时都能从“我的关卡”开始游玩。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何把关卡分享给朋友？</summary>
+          <div class="faq-answer"><p>制作的关卡可以通过 8 位分享代码发送给朋友，朋友输入代码即可游玩该关卡。分享关卡需要登录 iCloud。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Nokke Tower 中使用的照片会被发送到外部吗？</summary>
+          <div class="faq-answer"><p>抠图图像和制作的关卡仅保存在设备上。只有在生成分享代码时，才会将该关卡的抠图图像和关卡名称上传到 iCloud（CloudKit）的公共数据库，知道代码的任何人都可以获取。可随时通过“停止分享”或删除关卡来停止分享。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载 Nokke Tower">
       <img class="download-icon" src="../image/icon/imageTower.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>把最爱的照片，<wbr />叠起来吧。</h2><p>用自己的照片来玩的叠塔游戏。</p></div>

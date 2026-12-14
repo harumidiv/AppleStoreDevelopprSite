@@ -139,6 +139,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Aozora Zunda free?</summary>
+          <div class="faq-answer"><p>Aozora Zunda is free to download from the App Store. The app displays ads.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What books can I read in Aozora Zunda?</summary>
+          <div class="faq-answer"><p>You can read works published on Aozora Bunko, including Natsume Soseki, Akutagawa Ryunosuke, Miyazawa Kenji, and Dazai Osamu. All included works are in the public domain.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Aozora Zunda on iPad?</summary>
+          <div class="faq-answer"><p>Yes, it works on both iPhone and iPad. It requires iOS 26.2 or later (iPadOS 26.2 or later on iPad).</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I change Zundamon's reading voice?</summary>
+          <div class="faq-answer"><p>With a single button on the reading screen, Zundamon reads the text aloud. You can choose from 8 voices: Normal, Sweet, Tsundere, Sexy, Whisper, Hushed, Worn Out, and Teary.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does reading aloud continue with the screen off?</summary>
+          <div class="faq-answer"><p>Yes. Reading continues while you use other apps or with the screen off, and you can pause and resume from the Lock Screen.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I read Aozora Zunda offline?</summary>
+          <div class="faq-answer"><p>Books you've borrowed can be read even without a connection. An internet connection is needed to fetch the list of works and download books.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I contact the Aozora Zunda developer?</summary>
+          <div class="faq-answer"><p>Feedback, feature requests, and bug reports are welcome via DM on the developer's Twitter (<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>).</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Aozora Zunda">
       <img class="download-icon" src="../image/icon/aozoraZunda.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Read the classics <wbr />with Zundamon.</h2><p>A reading app where you walk, search, and get books read aloud to you.</p></div>

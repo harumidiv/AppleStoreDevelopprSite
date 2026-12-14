@@ -139,6 +139,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>아오조라 즌다는 무료인가요?</summary>
+          <div class="faq-answer"><p>아오조라 즌다는 App Store에서 무료로 다운로드해 이용할 수 있습니다. 앱 안에 광고가 표시됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>아오조라 즌다에서는 어떤 책을 읽을 수 있나요?</summary>
+          <div class="faq-answer"><p>나쓰메 소세키, 아쿠타가와 류노스케, 미야자와 겐지, 다자이 오사무 등 아오조라 문고에 공개된 작품을 읽을 수 있습니다. 수록 작품은 저작권 보호 기간이 만료된 작품입니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>아오조라 즌다는 iPad에서도 쓸 수 있나요?</summary>
+          <div class="faq-answer"><p>iPhone과 iPad 모두에서 사용할 수 있습니다. iOS 26.2 이상(iPad는 iPadOS 26.2 이상)이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>즌다몬의 낭독 목소리를 바꿀 수 있나요?</summary>
+          <div class="faq-answer"><p>독서 화면의 버튼 하나로 즌다몬의 목소리로 낭독해요. 목소리는 노멀・달달・츤츤・섹시・속삭임・소곤소곤・헤롱헤롱・울먹울먹 8종 중에서 고를 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>화면을 꺼도 낭독이 계속되나요?</summary>
+          <div class="faq-answer"><p>네. 다른 앱을 쓰는 동안이나 화면을 꺼 둔 동안에도 계속 읽고, 잠금 화면에서 일시 정지・재개할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>아오조라 즌다는 오프라인에서도 읽을 수 있나요?</summary>
+          <div class="faq-answer"><p>한 번 빌린 책은 인터넷 연결 없이도 읽을 수 있습니다. 작품 목록을 가져오거나 책을 다운로드할 때는 인터넷 연결이 필요합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>아오조라 즌다 문의는 어디로 하나요?</summary>
+          <div class="faq-answer"><p>의견, 요청 사항, 버그 제보는 개발자의 Twitter(<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>) DM으로 받고 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="아오조라 즌다 다운로드">
       <img class="download-icon" src="../image/icon/aozoraZunda.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>즌다몬과 함께 <wbr />명작을 읽어요.</h2><p>걸으며 찾고, 낭독까지 해 주는 독서 앱.</p></div>

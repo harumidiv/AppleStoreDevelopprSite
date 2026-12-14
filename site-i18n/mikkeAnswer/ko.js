@@ -137,6 +137,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Mikke Answer는 무료로 사용할 수 있나요?</summary>
+          <div class="faq-answer"><p>네, Mikke Answer는 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer는 iPad에서도 사용할 수 있나요?</summary>
+          <div class="faq-answer"><p>네, Mikke Answer는 iPhone과 iPad를 모두 지원합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer는 어떤 iOS 버전을 지원하나요?</summary>
+          <div class="faq-answer"><p>Mikke Answer는 iOS 17.0 이상을 지원합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer로 틀린 그림 찾기의 정답을 찾으려면 어떻게 하나요?</summary>
+          <div class="faq-answer"><p>틀린 그림 찾기를 촬영하거나 사진에서 선택한 뒤, 두 그림의 네 모서리에 ●을 맞춥니다. 손가락으로 두 장을 딱 맞게 겹치고 ‘틀린 부분 찾기’를 누르면 다른 곳에 ⭕️와 번호가 붙습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer로 촬영한 사진이 외부로 전송되나요?</summary>
+          <div class="faq-answer"><p>아니요. 촬영한 사진이나 선택한 이미지는 틀린 곳을 찾기 위해 기기 안에서만 처리합니다. 사진을 외부로 전송하거나 앱 안에 저장하는 일은 없습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer는 잡지나 책의 틀린 그림 찾기에도 쓸 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 잡지나 학습지, 식당의 종이 매트에 있는 틀린 그림 찾기도 사진만 찍으면 정답을 맞춰 볼 수 있습니다. 비스듬히 찍은 사진도 기울기와 원근 왜곡을 보정한 뒤 비교합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer에서 틀린 곳이 잘 찾아지지 않을 때는 어떻게 하나요?</summary>
+          <div class="faq-answer"><p>두 그림 전체가 나오도록 밝은 곳에서 다시 촬영하거나, ‘범위 및 겹치기 조절’에서 네 모서리와 겹침을 다시 맞춰 주세요. 그래도 찾지 못할 때는 결과 화면의 슬라이더를 ‘높음’ 쪽으로 옮겨 다시 분석할 수 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Mikke Answer 다운로드">
       <img class="download-icon" src="../image/icon/mikkeAnswer.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>마지막 틀린 곳, <wbr />찾아내 봐요.</h2><p>찍고 겹치기만 하면 정답을 알 수 있는 틀린 그림 찾기 앱.</p></div>

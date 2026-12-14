@@ -139,6 +139,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>青空俊達可以免費使用嗎？</summary>
+          <div class="faq-answer"><p>青空俊達可在 App Store 免費下載使用。App 內會顯示廣告。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊達可以讀哪些書？</summary>
+          <div class="faq-answer"><p>可以閱讀青空文庫公開的作品，如夏目漱石、芥川龍之介、宮澤賢治、太宰治等作家的作品。收錄作品皆為著作權保護期間已屆滿的作品。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊達可以在 iPad 上使用嗎？</summary>
+          <div class="faq-answer"><p>iPhone 和 iPad 都能使用。需要 iOS 26.2 或以上版本（iPad 需要 iPadOS 26.2 或以上版本）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>俊達萌朗讀的聲音可以更換嗎？</summary>
+          <div class="faq-answer"><p>在閱讀畫面按一下按鈕，俊達萌就會為你朗讀。聲音可從普通、甜美、傲嬌、性感、耳語、悄悄話、有氣無力、淚眼汪汪 8 種中選擇。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>關閉螢幕後還會繼續朗讀嗎？</summary>
+          <div class="faq-answer"><p>會。在使用其他 App 或關閉螢幕時也會繼續朗讀，還能在鎖定畫面上暫停或繼續。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>青空俊達可以離線閱讀嗎？</summary>
+          <div class="faq-answer"><p>借過一次的書即使沒有網路也能閱讀。取得作品列表與下載書籍時需要連上網路。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何聯絡青空俊達的開發者？</summary>
+          <div class="faq-answer"><p>歡迎透過開發者的 Twitter（<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">@u11238123</a>）私訊提供意見、建議或回報問題。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載青空俊達">
       <img class="download-icon" src="../image/icon/aozoraZunda.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>和俊達萌一起，<wbr />讀名作吧。</h2><p>邊走邊找，還能聽朗讀的閱讀 App。</p></div>

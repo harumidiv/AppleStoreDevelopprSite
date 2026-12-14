@@ -144,6 +144,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Tangomiru 是免費的嗎？</summary>
+          <div class="faq-answer"><p>Tangomiru 可從 App Store 免費下載。若想隱藏 App 內的廣告，也可以選擇自動續訂訂閱項目「無廣告方案（月費）」。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Tangomiru 支援哪些裝置和 iOS 版本？</summary>
+          <div class="faq-answer"><p>Tangomiru 支援 iPhone 和 iPad，需要 iOS 26.2 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>在 Tangomiru 輸入的英文會被傳送到外部嗎？</summary>
+          <div class="faq-answer"><p>所有 AI 處理都在裝置上完成，輸入的英文不會傳送到外部。學習紀錄也只會儲存在裝置上。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>不支援 Apple Intelligence 的裝置也能使用 Tangomiru 嗎？</summary>
+          <div class="faq-answer"><p>可以。即使是不支援的裝置，也能透過內建字典使用單字本和四選一測驗。逐句日文翻譯與解說，以及「內容理解測驗」，是支援 Apple Intelligence 的裝置才能使用的功能。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何在 Tangomiru 中建立單字本？</summary>
+          <div class="faq-answer"><p>複製並貼上英文新聞或文章的內文，就會自動排除國中程度的基本單字，挑出值得記的單字和片語，建立單字本。也可以從 App 內的英文新聞與學習網站清單中，尋找想讀的文章。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何取消 Tangomiru 的無廣告方案？</summary>
+          <div class="faq-answer"><p>可以在 App Store 的帳號設定中管理或取消。除非在目前期間結束前至少 24 小時取消，否則會自動續訂。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何聯絡 Tangomiru 的開發者？</summary>
+          <div class="faq-answer"><p>歡迎透過 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊</a>提供意見、建議或回報問題。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下載 Tangomiru">
       <img class="download-icon" src="../image/icon/tangomiru.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>從想讀的英文中，<wbr />學今天的單字。</h2><p>貼上英文，打造你的專屬單字本。</p></div>

@@ -34,7 +34,7 @@ window.SITE_I18N = window.SITE_I18N || {};
     "のっけタワー": { name: "Nokke Tower", desc: "A tower game where you stack subjects cut out from your photos and see how high you can build." },
     "くっつけ": { name: "KUTTUKE", desc: "A falling-block puzzle played with cutouts from your own photos, where matching photos stick together and evolve." },
     "タンゴミル": { name: "Tangomiru", desc: "Just paste in English text to create your own vocabulary list and multiple-choice quizzes." },
-    "酒田道場": { name: "Sakata Dojo", desc: "Learn 30 candlestick patterns with quizzes and a pattern guide, all illustrated with real charts." },
+    "酒田道場": { name: "Sakata Dojo", desc: "Learn 58 candlestick patterns with quizzes and a pattern guide, all illustrated with real charts." },
     "かぶ戦記": { name: "Stock War Chronicles", desc: "Record your stock trading battles along with your emotions and notes." },
     "AI俳句バトル": { name: "AI Haiku Battle", desc: "AI Haiku Battle is a fresh take on word games, blending haiku, a traditional Japanese art form, with the latest AI technology." },
     "ぺろのーむ": { name: "Peronome", desc: "A metronome app whose pendulum swings like a tongue licking a lollipop." },

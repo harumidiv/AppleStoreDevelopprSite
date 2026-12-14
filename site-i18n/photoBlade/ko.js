@@ -120,6 +120,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </ul>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>포토블레이드는 무료로 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 포토블레이드는 App Store에서 무료로 다운로드할 수 있습니다. 앱 내에 광고가 표시됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>포토블레이드는 iPad에서도 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 포토블레이드는 iPhone과 iPad를 모두 지원합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>포토블레이드는 어떤 iOS 버전을 지원하나요?</summary>
+          <div class="faq-answer"><p>포토블레이드는 iOS 18.6 이상을 지원합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>포토블레이드에서 사진으로 팽이를 만들려면 어떻게 하나요?</summary>
+          <div class="faq-answer"><p>iPhone 사진 앱에서 피사체를 길게 눌러 ‘복사’한 뒤 앱에 붙여넣거나 드래그 앤 드롭하세요. 앱 안에서 찍은 사진이나 앨범의 사진에서 피사체를 자동으로 오려 내 팽이로 만들 수도 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사진이 없어도 포토블레이드를 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 앱 내 사진 검색으로 팽이를 만들 수 있습니다. 사진 검색에는 Pexels가 제공하는 사진을 사용합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>포토블레이드에서 팽이의 강함은 어떻게 정해지나요?</summary>
+          <div class="faq-answer"><p>오려 낸 사진의 모양과 색에 따라 자동으로 정해집니다. 뾰족한 모양은 공격, 큰 모양은 방어, 둥글고 공기 저항이 적은 모양은 스태미나, 선명한 색은 스피드가 올라갑니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>포토블레이드에서 사용한 사진이나 데이터가 외부로 전송되나요?</summary>
+          <div class="faq-answer"><p>사진으로 만든 팽이와 스토리 진행 상황, 연승 기록은 기기에만 저장합니다. 앱 내 사진 검색을 사용하면 검색어를 Pexels로, 랭킹을 위해 연승 기록을 Apple의 Game Center로 전송합니다. 또한 광고 표시에 Google AdMob을 이용합니다.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="포토블레이드 다운로드">
       <img class="download-icon" src="../image/icon/photoBlade.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>당신의 사진으로 <wbr />최강의 팽이를.</h2><p>사진을 오려 싸우는 3D 팽이 배틀.</p></div>

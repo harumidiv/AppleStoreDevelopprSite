@@ -147,6 +147,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>炸虾飞飞可以免费玩吗？</summary>
+          <div class="faq-answer"><p>炸虾飞飞可以在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸虾飞飞可以在 iPad 上玩吗？</summary>
+          <div class="faq-answer"><p>可以。炸虾飞飞支持 iPhone 与 iPad，需要 iOS 17.6 或更高版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸虾飞飞是什么样的游戏？</summary>
+          <div class="faq-answer"><p>这是一款制作炸虾、裹上面包糠、油炸、淋上酱汁后发射上天，一边躲避障碍物一边比拼能飞多高的动作游戏。最终的飞行距离就是得分。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸虾飞飞有让炸虾飞得更远的诀窍吗？</summary>
+          <div class="faq-answer"><p>面包糠和火候决定燃料，酱汁决定上升速度。油炸时瞄准金黄酥脆，淋酱汁时摇动 iPhone 越多，上升得越快。飞行中吃到酱汁瓶就能补充燃料。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸虾飞飞玩不顺时该怎么办？</summary>
+          <div class="faq-answer"><p>摇动没有反应时，也可以点击屏幕来淋酱汁。不方便倾斜时，也可以在屏幕上左右拖动来躲避。无法查看排行榜时，请在设备的“设置”中登录 Game Center。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>炸虾飞飞会把动作数据或记录发送到外部吗？</summary>
+          <div class="faq-answer"><p>iPhone 的摇动和倾斜动作仅在设备内用于操作，绝不会发送到外部。制作的炸虾和记录只保存在设备中，为了排行榜功能，飞行距离会发送到 Apple 的 Game Center。本应用使用 Google AdMob 展示广告（详情请查看<a href="../privacy.html">隐私政策</a>）。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>关于炸虾飞飞的意见或故障该向哪里反馈？</summary>
+          <div class="faq-answer"><p>欢迎通过<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私信</a>提出意见、建议或反馈问题。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载炸虾飞飞">
       <img class="download-icon" src="../image/icon/ebiFly.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>谁才是真正的<wbr />炸虾飞行家！？</h2><p>裹上面衣，下锅油炸，飞向天空尽头。免费畅玩。</p></div>

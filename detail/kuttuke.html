@@ -366,6 +366,50 @@
     .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     footer a { text-underline-offset: 4px; }
 
+    /* よくある質問 */
+    .faq > h2 { margin-bottom: 34px; }
+    .faq-list { display: grid; gap: 16px; max-width: 900px; }
+    .faq-item {
+      border: var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      box-shadow: 4px 4px 0 var(--ink);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      position: relative;
+      display: block;
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 64px 18px 22px;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      transform: translateY(-50%);
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--yellow);
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--mint); }
+    .faq-item summary:hover { background: var(--cream); }
+    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: -6px; border-radius: 16px; }
+    .faq-item[open] summary { border-bottom: 2px dashed var(--ink); }
+    .faq-answer { padding: 16px 22px 20px; }
+    .faq-answer p { margin: 0; color: var(--muted); font-weight: 500; }
+    .faq-answer a { font-weight: 900; color: #c4451b; text-underline-offset: 4px; }
+
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; padding-top: 28px; }
       .hero-copy { text-align: center; }
@@ -394,6 +438,9 @@
       .download-cta .button { grid-column: auto; }
       main { padding: 64px 0; }
       .section { margin-bottom: 76px; }
+      .faq-item summary { padding: 16px 56px 16px 18px; font-size: 1rem; }
+      .faq-item summary::after { right: 14px; }
+      .faq-answer { padding: 14px 18px 18px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -402,6 +449,169 @@
     }
   </style>
   <script src="../site-i18n/lang.js" data-page="kuttuke" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "くっつけ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html",
+        "description": "くっつけは、じぶんの写真を切り抜いて遊ぶ落ちものパズルです。同じ写真同士がくっつくと次の写真に進化。家族やペット、推しの写真で、自分だけの進化セットを作れるiPhone・iPadアプリです。",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/kuttuke.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "iOS 18.6 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id6820843882",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "くっつけ - 写真で遊ぶ落ちものパズル",
+        "datePublished": "2026-10-13",
+        "softwareVersion": "1.4.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id6820843882"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/screen_editor.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/screen_result.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/screen_game.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/screen_home.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/screen_share.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/01_game.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/02_editor.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Kuttuke/03_result.jpg"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html",
+        "name": "くっつけ - 写真がくっついて進化する落ちものパズル",
+        "description": "くっつけは、じぶんの写真を切り抜いて遊ぶ落ちものパズルです。同じ写真同士がくっつくと次の写真に進化。家族やペット、推しの写真で、自分だけの進化セットを作れるiPhone・iPadアプリです。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "くっつけは無料で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "くっつけは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけはどの端末で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "くっつけは iPhone と iPad に対応しています。iOS 18.6 以降が必要です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけで使った写真は外部に送信されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "写真から切り抜いた画像、作成したステージ、録音した進化の音は端末内にのみ保存され、写真は自分で選んだものだけが読み込まれます。「友達に共有」で共有コードを発行したときに限り、そのステージの切り抜き画像・進化の音・ステージ名が Apple の iCloud（CloudKit）の公開データベースにアップロードされ、コードを知っている人なら誰でも受け取れます。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけで作ったステージを友達と共有するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "作ったステージは8文字の共有コードで友達に送れます。受け取った友達も、同じ写真と進化の音で遊べます。共有は「共有をやめる」またはステージの削除で、いつでも止められます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけで進化するときの音を変えるには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "「高度な詳細設定」から、写真ごとに進化したときの音を設定できます。その場で録音しても、音声ファイルを選んでもかまいません。設定しない写真では、標準の「ぽよん」が鳴ります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけのランキングに参加するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Game Center にサインインすると、使う写真の数（6〜11個）ごとに分かれたランキングに参加できます。ランキングのために、ゲームのスコアが Apple の Game Center に送信されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "くっつけについての問い合わせ先は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、TwitterのDM（@u11238123）で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "くっつけ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kuttuke.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
   <header class="hero">
@@ -540,6 +750,40 @@
       <div>
         <h2 id="sound-heading">進化の音も、<wbr />じぶんの声で。</h2>
         <p>「高度な詳細設定」から、写真ごとに進化したときの音を設定できます。その場で録音しても、音声ファイルを選んでもOK。設定しない写真では、標準の「ぽよん」が鳴ります。</p>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>くっつけは無料で遊べますか？</summary>
+          <div class="faq-answer"><p>くっつけは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけはどの端末で遊べますか？</summary>
+          <div class="faq-answer"><p>くっつけは iPhone と iPad に対応しています。iOS 18.6 以降が必要です。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけで使った写真は外部に送信されますか？</summary>
+          <div class="faq-answer"><p>写真から切り抜いた画像、作成したステージ、録音した進化の音は端末内にのみ保存され、写真は自分で選んだものだけが読み込まれます。「友達に共有」で共有コードを発行したときに限り、そのステージの切り抜き画像・進化の音・ステージ名が Apple の iCloud（CloudKit）の公開データベースにアップロードされ、コードを知っている人なら誰でも受け取れます。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけで作ったステージを友達と共有するには？</summary>
+          <div class="faq-answer"><p>作ったステージは8文字の共有コードで友達に送れます。受け取った友達も、同じ写真と進化の音で遊べます。共有は「共有をやめる」またはステージの削除で、いつでも止められます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけで進化するときの音を変えるには？</summary>
+          <div class="faq-answer"><p>「高度な詳細設定」から、写真ごとに進化したときの音を設定できます。その場で録音しても、音声ファイルを選んでもかまいません。設定しない写真では、標準の「ぽよん」が鳴ります。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけのランキングに参加するには？</summary>
+          <div class="faq-answer"><p>Game Center にサインインすると、使う写真の数（6〜11個）ごとに分かれたランキングに参加できます。ランキングのために、ゲームのスコアが Apple の Game Center に送信されます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>くっつけについての問い合わせ先は？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">TwitterのDM（@u11238123）</a>で受け付けています。</p></div>
+        </details>
       </div>
     </section>
 

@@ -137,6 +137,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">常见问题</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Mikke Answer 可以免费使用吗？</summary>
+          <div class="faq-answer"><p>可以。Mikke Answer 可在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 可以在 iPad 上使用吗？</summary>
+          <div class="faq-answer"><p>可以。Mikke Answer 同时支持 iPhone 和 iPad。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 支持哪个 iOS 版本？</summary>
+          <div class="faq-answer"><p>Mikke Answer 需要 iOS 17.0 或更高版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何用 Mikke Answer 找到找不同的答案？</summary>
+          <div class="faq-answer"><p>拍下找不同题目或从照片中选择，把 ● 对齐两张图的四个角。用手指把两张图完全叠在一起后，点按“查找不同”，不同之处就会标上⭕️和编号。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>用 Mikke Answer 拍摄的照片会被发送到外部吗？</summary>
+          <div class="faq-answer"><p>不会。拍摄的照片和选择的图片，只会在设备上处理，用于查找不同之处。照片不会被发送到外部，也不会保存在应用中。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 也能用于杂志或书上的找不同吗？</summary>
+          <div class="faq-answer"><p>可以。无论是杂志、练习册，还是餐厅纸质餐垫上的找不同，拍张照片就能核对答案。斜着拍的照片也会先校正倾斜和透视变形，再进行比较。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Mikke Answer 找不准不同之处时该怎么办？</summary>
+          <div class="faq-answer"><p>请在明亮的地方重新拍摄，确保两张图完整入镜，或通过“调整范围与叠加”重新对齐四角和重合位置。如果仍然找不到，可以将结果界面的滑块调向“高”后重新分析。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="下载 Mikke Answer">
       <img class="download-icon" src="../image/icon/mikkeAnswer.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>最后那 1 处不同，<wbr />找到它吧。</h2><p>只需拍照、叠加，就能知道答案的找不同应用。</p></div>

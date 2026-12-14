@@ -137,6 +137,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Mikke Answer free to use?</summary>
+          <div class="faq-answer"><p>Yes. Mikke Answer is free to download from the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Mikke Answer on iPad?</summary>
+          <div class="faq-answer"><p>Yes. Mikke Answer works on both iPhone and iPad.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which iOS version does Mikke Answer require?</summary>
+          <div class="faq-answer"><p>Mikke Answer requires iOS 17.0 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I find the answers to a spot-the-difference puzzle with Mikke Answer?</summary>
+          <div class="faq-answer"><p>Take a photo of the puzzle or choose one from your photos, then drag the ● handles to the four corners of both pictures. Overlay the two pictures exactly with your finger and tap "Find Differences," and each difference gets a ⭕️ and a number.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are photos taken with Mikke Answer sent anywhere?</summary>
+          <div class="faq-answer"><p>No. Photos you take and images you choose are processed only on your device to find the differences. Photos are never sent outside the device or saved in the app.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Mikke Answer for puzzles in magazines and books?</summary>
+          <div class="faq-answer"><p>Yes. Spot-the-difference puzzles from magazines, workbooks, or even restaurant paper placemats can be checked just by taking a photo. Photos taken at an angle are corrected for tilt and perspective before the pictures are compared.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What should I do if Mikke Answer can't find the differences?</summary>
+          <div class="faq-answer"><p>Retake the photo in a bright place so both pictures are fully visible, or use "Adjust Areas &amp; Overlay" to redo the corners and alignment. If that still doesn't work, move the slider on the results screen toward "High" to analyze again.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Mikke Answer">
       <img class="download-icon" src="../image/icon/mikkeAnswer.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Spot that last <wbr />difference.</h2><p>A spot-the-difference app that reveals the answers. Just snap and overlay.</p></div>

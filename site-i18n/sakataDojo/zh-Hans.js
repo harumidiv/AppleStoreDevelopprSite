@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["sakataDojo"] = window.SITE_I18N["sakataDojo"] || {})["zh-Hans"] = {
   title: "酒田道场 - K线测验与形态图鉴",
-  description: "酒田道场是一款通过真实历史图表，以测验和图鉴学习 30 种 K 线形态的 iPhone 和 iPad 应用。",
+  description: "酒田道场是一款通过真实历史图表，以测验和图鉴学习 58 种 K 线形态的 iPhone 和 iPad 应用。",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="页面导航">
@@ -30,14 +30,14 @@ window.SITE_I18N = window.SITE_I18N || {};
         </div>
         <ul class="hero-note" aria-label="支持信息">
           <li>支持 iPhone 和 iPad</li>
-          <li>收录 30 种形态</li>
+          <li>收录 58 种形态</li>
           <li>按自己的节奏反复练习</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="hero-stack">
           <img class="hero-shot left" src="../image/SakataDojo/02_direction.jpg?v=3" alt="预测上涨还是下跌的测验界面" width="739" height="1600" />
-          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="可查看 30 种形态的图鉴界面" width="739" height="1600" />
+          <img class="hero-shot right" src="../image/SakataDojo/05_study.jpg?v=3" alt="可查看 58 种形态的图鉴界面" width="739" height="1600" />
           <img class="hero-shot main" src="../image/SakataDojo/01_title.jpg?v=3" alt="酒田道场选择出题形式和题目数量的界面" width="739" height="1600" />
         </div>
       </div>
@@ -45,7 +45,7 @@ window.SITE_I18N = window.SITE_I18N || {};
   </header>
 
   <div class="statbar wrap" aria-label="应用收录内容">
-    <div class="stat"><strong>30</strong><span>种 K 线形态</span></div>
+    <div class="stat"><strong>58</strong><span>种 K 线形态</span></div>
     <div class="stat"><strong>2</strong><span>种测验模式可选</span></div>
     <div class="stat"><strong>10 · 20 · 50 · ∞</strong><span>题目数量任选</span></div>
   </div>
@@ -76,7 +76,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         </article>
         <article class="feature" data-number="4">
           <div class="feature-icon" aria-hidden="true">本</div>
-          <h3>30 种形态图鉴</h3>
+          <h3>58 种形态图鉴</h3>
           <p>按看涨信号与看跌信号分类，随时复习每种形态的含义、看法以及多个真实图表案例。</p>
         </article>
       </div>
@@ -106,7 +106,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="section pattern-panel" id="patterns">
       <div class="pattern-panel-copy">
-        <p class="section-label">30 PATTERNS</p>
+        <p class="section-label">58 PATTERNS</p>
         <h2>酒田战法的形态，<br />一个一个学。</h2>
         <p>从经典的看涨、看跌信号到组合形态，结合真实案例有条理地学习。</p>
       </div>
@@ -133,7 +133,7 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/SakataDojo/02_direction.jpg?v=2" alt="看图表选择上涨或下跌的测验界面" loading="lazy" width="739" height="1600" /><figcaption>涨跌测验</figcaption></figure>
         <figure><img src="../image/SakataDojo/03_pattern.jpg?v=2" alt="四选一回答 K 线形态名称的界面" loading="lazy" width="739" height="1600" /><figcaption>形态名称四选一</figcaption></figure>
         <figure><img src="../image/SakataDojo/04_answer.jpg?v=4" alt="显示正确答案与形态出现后走势的界面" loading="lazy" width="739" height="1600" /><figcaption>答案与后续走势</figcaption></figure>
-        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="一览 30 种 K 线形态的图鉴界面" loading="lazy" width="739" height="1600" /><figcaption>30 种形态图鉴</figcaption></figure>
+        <figure><img src="../image/SakataDojo/05_study.jpg?v=2" alt="一览 58 种 K 线形态的图鉴界面" loading="lazy" width="739" height="1600" /><figcaption>58 种形态图鉴</figcaption></figure>
       </div>
     </section>
 
@@ -148,6 +148,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div>
         <h2 id="investment-notice">投资风险提示</h2>
         <p>本应用仅用于学习 K 线形态，不构成对任何特定证券的买卖建议或投资建议。所列案例均为历史数据，不代表对未来走势的任何保证。</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">常见问题</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>酒田道场是免费的吗？</summary>
+          <div class="faq-answer"><p>酒田道场可以在 App Store 免费下载。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道场支持哪些设备？</summary>
+          <div class="faq-answer"><p>酒田道场支持 iOS 18.6 及以上版本的 iPhone 和 iPad。在 iPad 上可以用更大的画面查看图表。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道场有哪些测验？</summary>
+          <div class="faq-answer"><p>共有两种：看图表预测之后股价会上涨还是下跌的“涨跌测验”，以及根据 K 线的排列从4个选项中选出形态名称的“形态名称四选一”。题目数量可从10题、20题、50题和无限中选择。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道场的图表是真实的股价吗？</summary>
+          <div class="faq-answer"><p>是的，酒田道场以日本股票真实的历史图表作为案例出题。核对答案后，还能查看形态出现后的实际走势。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>可以在酒田道场中复习学过的形态吗？</summary>
+          <div class="faq-answer"><p>可以，在酒田道场的形态图鉴中，随时可以查看各形态的含义、看法和真实案例图表。全部 58 种形态按看涨信号和看跌信号分类整理。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道场会提供投资建议吗？</summary>
+          <div class="faq-answer"><p>不会。酒田道场以学习 K 线形态为目的，并不推荐买卖特定股票或做出任何投资判断。所收录的案例均为历史数据，不保证未来的走势。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>酒田道场的联系方式是什么？</summary>
+          <div class="faq-answer"><p>意见、建议和问题反馈请通过 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私信</a> 联系我们。</p></div>
+        </details>
       </div>
     </section>
 

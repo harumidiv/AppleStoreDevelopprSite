@@ -115,8 +115,266 @@
         justify-content: center;
       }
     }
+    .feature-list,
+    .steps-list {
+      margin: 12px 0 0;
+      padding-left: 1.4em;
+    }
+    .feature-list li,
+    .steps-list li {
+      margin-bottom: 10px;
+    }
+    .feature-list li:last-child,
+    .steps-list li:last-child {
+      margin-bottom: 0;
+    }
+    .steps-list li::marker {
+      color: #007bff;
+      font-weight: 700;
+    }
+    .section h3 {
+      margin: 20px 0 0;
+      font-size: 1.15rem;
+    }
+    .note {
+      margin: 16px 0 0;
+      font-size: 0.85rem;
+      color: #6c757d;
+      overflow-wrap: anywhere;
+    }
+    .note a,
+    .faq-answer a {
+      color: #007bff;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+    .faq-item[open] {
+      border-color: #cfe2ff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    .faq-item summary {
+      position: relative;
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 48px 14px 18px;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "+";
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: #007bff;
+    }
+    .faq-item[open] summary::after {
+      content: "\2212";
+    }
+    .faq-item summary:hover {
+      background-color: #f8f9fa;
+    }
+    .faq-item summary:focus-visible {
+      outline: 3px solid rgba(0, 123, 255, 0.5);
+      outline-offset: 2px;
+    }
+    .faq-answer {
+      padding: 0 18px 16px;
+    }
+    .faq-answer p {
+      margin: 0;
+    }
+    @media (max-width: 480px) {
+      .faq-item summary {
+        padding: 12px 42px 12px 14px;
+      }
+      .faq-item summary::after {
+        right: 14px;
+      }
+      .faq-answer {
+        padding: 0 14px 14px;
+      }
+    }
   </style>
   <script src="../site-i18n/lang.js" data-page="toioController" defer></script>
+  <!-- seo:head 自動生成（.github/scripts/update_seo.py）。手で編集しない -->
+  <meta name="description" content="toio 用コントローラ、ゲームソフトがなくてもtoioを操作してラジコンのように楽しめます" />
+  <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html" />
+  <meta property="og:title" content="toio コントローラアプリ - サポート" />
+  <meta property="og:description" content="toio 用コントローラ、ゲームソフトがなくてもtoioを操作してラジコンのように楽しめます" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/toioController.png" />
+  <meta property="og:site_name" content="野生のプログラマZ" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "toio コントローラアプリ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html",
+        "description": "toio 用コントローラ、ゲームソフトがなくてもtoioを操作してラジコンのように楽しめます",
+        "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/toioController.png",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "iOS 17.0 以降",
+        "installUrl": "https://apps.apple.com/jp/app/id1469030441",
+        "author": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "publisher": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer"
+        },
+        "alternateName": "toioコントローラ - ゲームなしでラジコン操作",
+        "datePublished": "2019-06-19",
+        "softwareVersion": "3.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": 0.0,
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/jp/app/id1469030441"
+        },
+        "screenshot": [
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ToioController/0.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ToioController/1.png",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/ToioController/2.png"
+        ],
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#app"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html",
+        "name": "toio コントローラアプリ - サポート",
+        "description": "toio 用コントローラ、ゲームソフトがなくてもtoioを操作してラジコンのように楽しめます",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
+        },
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#app"
+        },
+        "dateModified": "2026-11-10",
+        "breadcrumb": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#faq",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html",
+        "inLanguage": "ja",
+        "about": {
+          "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#app"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "toio コントローラアプリは無料ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "toio コントローラアプリは App Store から無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "toio コントローラアプリを使うには何が必要ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sony Interactive Entertainment が発売している toio™コア キューブが必要です。キューブとスマートフォンは Bluetooth で接続します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "toio コントローラアプリは iPad でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、toio コントローラアプリは iOS 17.0 以降の iPhone と iPad に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ゲームソフトがなくても toio で遊べますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、toio コントローラアプリを使えば、ゲームソフトがなくても toio™コア キューブをラジコンのように操作して遊べます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "toio コントローラアプリは DUALSHOCK 4 で操作できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、toio コントローラアプリはゲームコントローラー「DUALSHOCK 4」での操作に対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "toio のキューブが動くスピードは変えられますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、toio コントローラアプリでは、キューブを操作するスピードを自分で設定できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "toio コントローラアプリの問い合わせ先はどこですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ご意見・ご要望や不具合のご報告は、Twitter で受け付けています。"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "野生のプログラマZ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "toio コントローラアプリ",
+            "item": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/toioController.html"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#developer",
+        "name": "Harumi Sagawa",
+        "alternateName": "野生のプログラマZ",
+        "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/",
+        "sameAs": [
+          "https://twitter.com/u11238123",
+          "https://apps.apple.com/jp/developer/harumi-sagawa/id1454250246"
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /seo:head -->
 </head>
 <body>
 
@@ -143,6 +401,13 @@
     <section class="section">
       <h2>アプリの機能</h2>
       <p>シンプルなUIで、toio™コア キューブの基本的な操作を簡単に実行できます。</p>
+      <h3>主な機能</h3>
+      <ul class="feature-list">
+        <li><strong>ラジコンのように操作</strong>：ゲームソフトがなくても、toio™コア キューブをラジコンのように動かして遊べます。</li>
+        <li><strong>スピード設定</strong>：キューブを操作するスピードを、自分の好みに合わせて設定できます。</li>
+        <li><strong>DUALSHOCK 4 対応</strong>：ゲームコントローラー「DUALSHOCK 4」での操作に対応しています。</li>
+        <li><strong>プログラミング</strong>：プログラミングで toio を動かせる機能があります。</li>
+      </ul>
       <div class="screenshots-group">
         <img src="../image/ToioController/0.png" alt="アプリ画面1" class="screenshot" />
         <img src="../image/ToioController/1.png" alt="アプリ画面2" class="screenshot" />
@@ -150,6 +415,51 @@
       </div>
     </section>
     
+    <section class="section">
+      <h2>ご利用にあたって</h2>
+      <ul class="feature-list">
+        <li>本アプリは、Sony Interactive Entertainment が発売している toio™コア キューブ用のコントローラアプリです。操作するコア キューブは別途ご用意ください。</li>
+        <li>コア キューブとスマートフォンは Bluetooth で接続します。</li>
+        <li>対応環境：iOS 17.0 以降の iPhone・iPad</li>
+        <li>価格：App Store から無料でダウンロードできます。</li>
+      </ul>
+      <p class="note">ライセンス：Original document by Sony Interactive Entertainment Inc., is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. (<a href="https://github.com/toio/toio-spec" target="_blank" rel="noopener">toio-spec</a>)</p>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">よくある質問</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>toio コントローラアプリは無料ですか？</summary>
+          <div class="faq-answer"><p>toio コントローラアプリは App Store から無料でダウンロードできます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>toio コントローラアプリを使うには何が必要ですか？</summary>
+          <div class="faq-answer"><p>Sony Interactive Entertainment が発売している toio™コア キューブが必要です。キューブとスマートフォンは Bluetooth で接続します。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>toio コントローラアプリは iPad でも使えますか？</summary>
+          <div class="faq-answer"><p>はい、toio コントローラアプリは iOS 17.0 以降の iPhone と iPad に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>ゲームソフトがなくても toio で遊べますか？</summary>
+          <div class="faq-answer"><p>はい、toio コントローラアプリを使えば、ゲームソフトがなくても toio™コア キューブをラジコンのように操作して遊べます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>toio コントローラアプリは DUALSHOCK 4 で操作できますか？</summary>
+          <div class="faq-answer"><p>はい、toio コントローラアプリはゲームコントローラー「DUALSHOCK 4」での操作に対応しています。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>toio のキューブが動くスピードは変えられますか？</summary>
+          <div class="faq-answer"><p>はい、toio コントローラアプリでは、キューブを操作するスピードを自分で設定できます。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>toio コントローラアプリの問い合わせ先はどこですか？</summary>
+          <div class="faq-answer"><p>ご意見・ご要望や不具合のご報告は、<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter</a> で受け付けています。</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="section">
       <h2>お問い合わせ</h2>
       <p>アプリに関するご意見・ご要望、不具合のご報告など、お気軽にお問い合わせください。</p>

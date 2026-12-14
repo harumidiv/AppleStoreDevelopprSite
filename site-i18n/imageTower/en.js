@@ -133,6 +133,43 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">Q&amp;A</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Nokke Tower free to play?</summary>
+          <div class="faq-answer"><p>Nokke Tower is free to download and play from the App Store. The app displays ads.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I play Nokke Tower on iPad?</summary>
+          <div class="faq-answer"><p>Yes, it works on both iPhone and iPad. It requires iOS 26.2 or later (iPadOS 26.2 or later on iPad).</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I play Nokke Tower?</summary>
+          <div class="faq-answer"><p>Slide the falling item left and right, then let go to drop it. Rotate it with the button in the bottom right and see how high you can stack without losing your balance.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can every device cut out subjects from photos?</summary>
+          <div class="faq-answer"><p>Automatic subject cutouts are available only on supported devices. You can also add cutout images you copied in the Photos app directly.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I make my own stage in Nokke Tower?</summary>
+          <div class="faq-answer"><p>Just choose 6 to 11 cutouts and set the order they fall in. Give it any name and save it, and you can play it anytime from My Stages.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I share a stage with friends?</summary>
+          <div class="faq-answer"><p>You can send a stage you made to friends with an 8-character share code, and they can play it by entering the code. Sharing stages requires signing in to iCloud.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are my photos sent anywhere from Nokke Tower?</summary>
+          <div class="faq-answer"><p>Your cutout images and stages are stored only on your device. Only when you issue a share code are that stage's cutout images and name uploaded to the public iCloud (CloudKit) database, where anyone who knows the code can receive them. You can stop sharing anytime with "Stop Sharing" or by deleting the stage.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download Nokke Tower">
       <img class="download-icon" src="../image/icon/imageTower.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Stack up the photos <wbr />you love.</h2><p>A tower game you play with your own photos.</p></div>

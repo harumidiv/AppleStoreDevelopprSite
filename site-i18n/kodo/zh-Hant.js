@@ -30,7 +30,7 @@ window.SITE_I18N = window.SITE_I18N || {};
           <a class="button secondary" href="#features">查看特色</a>
         </div>
         <ul class="hero-note" aria-label="支援資訊">
-          <li>支援 iPhone</li>
+          <li>支援 iPhone 與 iPad</li>
           <li>透過震動感受心跳</li>
           <li>支援10種語言</li>
         </ul>
@@ -154,6 +154,43 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/Kodo/03_monitor_list.jpg" alt="以心電圖波形排列的列表畫面" loading="lazy" width="739" height="1606" /><figcaption>用心電圖排列</figcaption></figure>
         <figure><img src="../image/Kodo/04_monitor_detail_horse.jpg" alt="馬的心電圖監視器畫面" loading="lazy" width="739" height="1606" /><figcaption>心電圖監視器</figcaption></figure>
         <figure><img src="../image/Kodo/05_detail_human.jpg" alt="人類的心跳詳細畫面" loading="lazy" width="739" height="1606" /><figcaption>與自己的心跳比較</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Kodo -心臟博物館- 是免費的嗎？</summary>
+          <div class="faq-answer"><p>Kodo -心臟博物館- 可以在 App Store 免費下載。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>在 Kodo -心臟博物館- 中可以感受哪些生物的心跳？</summary>
+          <div class="faq-answer"><p>共有人類、麻雀、大象、章魚、雞、貓、狗、馬、老鼠9種。選擇生物後，iPhone 會依照牠的心跳間隔「咚」地震動。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臟博物館- 的心率準確嗎？</summary>
+          <div class="faq-answer"><p>顯示的心率只是大約的參考值。切換狀態（例如人類的安靜、運動、睡眠）後，心跳的速度也會改變。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臟博物館- 可以在 iPad 上使用嗎？</summary>
+          <div class="faq-answer"><p>Kodo -心臟博物館- 支援 iPhone 與 iPad，需要 iOS 17.0 或以上版本。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>在 Kodo -心臟博物館- 中感覺不到震動時怎麼辦？</summary>
+          <div class="faq-answer"><p>只有在開啟生物詳細畫面時才會震動。請在裝置的「設定」＞「聲音與觸覺」中確認「系統觸覺回饋」已開啟，並用掌心穩穩握住 iPhone。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Kodo -心臟博物館- 會收集個人資料嗎？</summary>
+          <div class="faq-answer"><p>本 App 不會收集姓名等可識別個人身分的資訊。本 App 使用 Google AdMob 顯示廣告。詳情請參閱<a href="../privacy.html">隱私權政策</a>。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>關於 Kodo -心臟博物館- 的意見或問題該向哪裡回報？</summary>
+          <div class="faq-answer"><p>歡迎透過<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊</a>提供意見、建議或回報問題。</p></div>
+        </details>
       </div>
     </section>
 

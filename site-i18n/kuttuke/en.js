@@ -142,6 +142,40 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
     </section>
 
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is KUTTUKE free to play?</summary>
+          <div class="faq-answer"><p>KUTTUKE is free to download on the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which devices can I play KUTTUKE on?</summary>
+          <div class="faq-answer"><p>KUTTUKE works on iPhone and iPad. It requires iOS 18.6 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are the photos I use in KUTTUKE sent anywhere?</summary>
+          <div class="faq-answer"><p>Your cutouts, the stages you make, and the evolution sounds you record are saved only on your device, and only the photos you choose are loaded. Only when you issue a share code with Share with Friends are that stage&#39;s cutouts, evolution sounds, and stage name uploaded to the public database of Apple&#39;s iCloud (CloudKit), where anyone who knows the code can receive them. For details, please see the <a href="../privacy.html">Privacy Policy</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I share a KUTTUKE stage with friends?</summary>
+          <div class="faq-answer"><p>Send any stage you make to friends with an 8-character share code. They can play it with the same photos and evolution sounds. You can stop sharing at any time by choosing Stop Sharing or deleting the stage.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I change the evolution sound in KUTTUKE?</summary>
+          <div class="faq-answer"><p>In "Advanced Settings," you can set the sound that plays when each photo evolves. Record on the spot or pick an audio file. Photos without a sound play the default "boing."</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I join the KUTTUKE rankings?</summary>
+          <div class="faq-answer"><p>Sign in to Game Center to join the rankings, which are split by the number of photos used (6–11). For the rankings, your game scores are sent to Apple&#39;s Game Center.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How can I contact the developer of KUTTUKE?</summary>
+          <div class="faq-answer"><p>Feedback, requests, and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM (@u11238123)</a>.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download KUTTUKE">
       <img class="download-icon" src="../image/icon/kuttuke.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Merge your favorite <wbr />photos together.</h2><p>A drop puzzle you play with your own photos.</p></div>

@@ -120,6 +120,41 @@ window.SITE_I18N = window.SITE_I18N || {};
       </ul>
     </section>
 
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is PhotoBlade free to play?</summary>
+          <div class="faq-answer"><p>Yes. PhotoBlade is free to download from the App Store. The app displays ads.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I play PhotoBlade on iPad?</summary>
+          <div class="faq-answer"><p>Yes. PhotoBlade works on both iPhone and iPad.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which iOS version does PhotoBlade require?</summary>
+          <div class="faq-answer"><p>PhotoBlade requires iOS 18.6 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I make a top from a photo in PhotoBlade?</summary>
+          <div class="faq-answer"><p>In the iPhone Photos app, touch and hold a subject, tap "Copy," then paste it into the app, or drag and drop it. You can also take a photo in the app or pick one from your albums, and the subject is cut out automatically to make a top.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I play PhotoBlade without any photos of my own?</summary>
+          <div class="faq-answer"><p>Yes. You can create a top with the in-app photo search, which uses photos provided by Pexels.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How is a top's strength decided in PhotoBlade?</summary>
+          <div class="faq-answer"><p>It is set automatically by the shape and color of your cutout. Spikier shapes raise Attack, bigger shapes raise Defense, rounder and more aerodynamic shapes raise Stamina, and more vivid colors raise Speed.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does PhotoBlade send my photos or data anywhere?</summary>
+          <div class="faq-answer"><p>The tops you make from photos, your story progress, and your win streak records are stored only on your device. If you use the in-app photo search, your search terms are sent to Pexels, and your win streak records are sent to Apple's Game Center for the leaderboards. The app also uses Google AdMob to display ads.</p></div>
+        </details>
+      </div>
+    </section>
+
     <section class="download-cta" aria-label="Download PhotoBlade">
       <img class="download-icon" src="../image/icon/photoBlade.png" alt="" width="92" height="92" />
       <div class="download-copy"><h2>Build the ultimate top <wbr />from your photos.</h2><p>Cut out your photos and battle—3D spinning top action.</p></div>

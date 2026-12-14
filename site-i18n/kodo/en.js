@@ -30,7 +30,7 @@ window.SITE_I18N = window.SITE_I18N || {};
           <a class="button secondary" href="#features">See Features</a>
         </div>
         <ul class="hero-note" aria-label="Highlights">
-          <li>For iPhone</li>
+          <li>For iPhone &amp; iPad</li>
           <li>Feel heartbeats through vibration</li>
           <li>Available in 10 languages</li>
         </ul>
@@ -154,6 +154,43 @@ window.SITE_I18N = window.SITE_I18N || {};
         <figure><img src="../image/Kodo/03_monitor_list.jpg" alt="List screen with heartbeats shown as ECG waveforms" loading="lazy" width="739" height="1606" /><figcaption>Line them up as ECGs</figcaption></figure>
         <figure><img src="../image/Kodo/04_monitor_detail_horse.jpg" alt="ECG monitor screen for the horse" loading="lazy" width="739" height="1606" /><figcaption>ECG monitor</figcaption></figure>
         <figure><img src="../image/Kodo/05_detail_human.jpg" alt="Detail screen of a human's heartbeat" loading="lazy" width="739" height="1606" /><figcaption>Compare with your own heartbeat</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-heading">FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Kodo -Heart Museum- free?</summary>
+          <div class="faq-answer"><p>Kodo -Heart Museum- is a free download on the App Store.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Which creatures' heartbeats can I feel in Kodo -Heart Museum-?</summary>
+          <div class="faq-answer"><p>There are 9: human, sparrow, elephant, octopus, chicken, cat, dog, horse and mouse. When you choose a creature, your iPhone vibrates with a "thump" at the interval of its heartbeat.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are the heart rates in Kodo -Heart Museum- accurate?</summary>
+          <div class="faq-answer"><p>The heart rates shown are approximate. Switching states, such as resting, exercising or sleeping for humans, also changes how fast the heart beats.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Kodo -Heart Museum- on iPad?</summary>
+          <div class="faq-answer"><p>Kodo -Heart Museum- supports both iPhone and iPad. It requires iOS 17.0 or later.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What if I can't feel the vibration in Kodo -Heart Museum-?</summary>
+          <div class="faq-answer"><p>Vibration only plays while a creature's detail screen is open. Check that "System Haptics" is turned on in Settings &gt; Sounds &amp; Haptics, and try holding your iPhone firmly in your palm.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Kodo -Heart Museum- collect personal information?</summary>
+          <div class="faq-answer"><p>The app never collects personally identifiable information such as your name. It uses Google AdMob to display ads. For details, please see our <a href="../privacy.html">Privacy Policy</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I contact the developer or report a bug in Kodo -Heart Museum-?</summary>
+          <div class="faq-answer"><p>Feedback, feature requests and bug reports are welcome via <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>.</p></div>
+        </details>
       </div>
     </section>
 
