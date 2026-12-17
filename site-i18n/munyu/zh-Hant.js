@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["munyu"] = window.SITE_I18N["munyu"] || {})["zh-Hant"] = {
-  title: "Munyu - 吃蘑菇進化的毛毛蟲動作遊戲",
-  description: "Munyu 是一款毛毛蟲吃蘑菇不斷進化的單線動作遊戲。蘑菇顏色與魔法自由搭配，最終型態共12種。只要用手指滑動就能輕鬆操作，挑戰3個區域與3隻魔王吧！",
+  title: "Munyu - 甜點王國的3D跳躍動作遊戲",
+  description: "Munyu 是一款3D跳躍動作遊戲。和戴著草莓頭套的小白兔一起，在五個由甜點構成的世界中冒險。用蓄力大跳和三段跳自由跳躍，奪回被硬梆梆國王搶走的15顆「Munyu果實」吧！",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="頁面導覽">
@@ -9,8 +9,8 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div class="nav-links">
         <span data-lang-slot></span>
         <a href="#features">特色</a>
-        <a href="#evolution">進化</a>
-        <a href="#areas">區域</a>
+        <a href="#worlds">世界</a>
+        <a href="#enemies">敵人</a>
         <a href="#screenshots">畫面</a>
         <a href="#support">支援</a>
       </div>
@@ -22,139 +22,124 @@ window.SITE_I18N = window.SITE_I18N || {};
           <img class="app-icon" src="../image/icon/munyu.png" alt="Munyu 的 App 圖示" width="84" height="84" />
           <div><strong>Munyu</strong><span>支援 iPhone 與 iPad</span></div>
         </div>
-        <h1>吃吧，<wbr />進化吧，<br /><em>打倒魔王！</em></h1>
-        <p class="lead">小小的毛毛蟲「Munyu」<wbr />一邊吃蘑菇<wbr />一邊沿著小路前進的動作遊戲。<wbr />依照吃下的蘑菇顏色<wbr />與魔法的組合，<wbr />進化成各式各樣的模樣。<wbr />你的 Munyu<wbr />會變成什麼樣子呢？</p>
+        <h1>軟綿綿，<wbr />蹦蹦跳！<br /><em>甜點王國<wbr />大冒險！</em></h1>
+        <p class="lead">和草莓兔「Munyu」一起，<wbr />在甜點做成的世界裡<wbr />蹦蹦跳跳的<wbr />3D動作遊戲。<wbr />從硬梆梆國王手中<wbr />奪回「Munyu果實」，<wbr />讓軟綿綿的王國<wbr />恢復原樣吧！</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">在 App Store 查看</a>
           <a class="button secondary" href="#features">查看特色</a>
         </div>
         <ul class="hero-note" aria-label="支援資訊">
-          <li>滑動就能玩的簡單操作</li>
-          <li>最終型態共12種</li>
-          <li>Game Center排行榜</li>
+          <li>5個寬廣的世界</li>
+          <li>共有15顆果實</li>
+          <li>免費下載</li>
         </ul>
       </div>
       <div class="hero-visual">
-        <img class="hero-shot left" src="../image/Munyu/screen_title.jpg" alt="介紹各種進化型態的標題畫面" width="739" height="1606" />
-        <img class="hero-shot right" src="../image/Munyu/screen_boss.jpg" alt="與螳螂將軍對戰的魔王戰畫面" width="739" height="1606" />
-        <img class="hero-shot main" src="../image/Munyu/screen_evo.jpg" alt="進化成岩漿Munyu瞬間的遊戲畫面" width="739" height="1606" />
+        <img class="hero-main" src="../image/Munyu/munyu.jpg" alt="Munyu" width="900" height="900" />
+        <img class="hero-shot left" src="../image/Munyu/jump.jpg" alt="按住查看軌跡，瞄準大跳" width="1434" height="660" />
+        <img class="hero-shot right" src="../image/Munyu/boss.jpg" alt="躲開硬梆梆國王的衝撞" width="1434" height="660" />
       </div>
     </div>
   </header>
 
   <div class="statbar wrap" aria-label="App 特色">
-    <div class="stat"><strong>共12種</strong><span>由蘑菇與魔法決定的最終型態</span></div>
-    <div class="stat"><strong>最高Lv.10</strong><span>每次升級都會進化</span></div>
-    <div class="stat"><strong>3隻魔王</strong><span>草原、洞窟、夕陽森林</span></div>
+    <div class="stat"><strong>5個世界</strong><span>草原、瀑布、雪山、火山、星空</span></div>
+    <div class="stat"><strong>15顆果實</strong><span>過關、全滅、隱藏地點</span></div>
+    <div class="stat"><strong>4種敵人</strong><span>還有魔王硬梆梆國王</span></div>
   </div>
 
   <main class="wrap">
     <section class="section" id="features">
       <div class="section-heading">
         <p class="section-label">FEATURES</p>
-        <h2>滑動前進，<wbr />越來越強。</h2>
-        <p>只要用手指滑動，就能吃蘑菇、打倒蟲子、挑戰魔王。</p>
+        <h2>跳躍，<wbr />就是這麼爽快。</h2>
+        <p>左側搖桿移動，右側按鈕跳躍。基本操作只有這些。</p>
       </div>
       <div class="features">
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">👆</div>
-          <h3>滑動就能玩的簡單操作</h3>
-          <p>在畫面上滑動，Munyu 就會上下左右移動。等級提升後會自動發射葉子彈，把擋路的蟲子和岩石一一擊倒，一路前進。</p>
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>能瞄準的蓄力大跳</h3>
+          <p>按住按鈕越久，跳得越高。按住時會顯示軌跡和落點，遠處的平台也能瞄準落地。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🍄</div>
-          <h3>蘑菇顏色決定進化方向</h3>
-          <p>紅蘑菇代表攻擊，藍蘑菇代表防禦，綠蘑菇代表魔法。吃最多的蘑菇決定進化路線。每次升級名字與外觀都會改變，到了Lv.10就會變成「傳說型態」。</p>
+          <div class="feature-icon" aria-hidden="true">🤸</div>
+          <h3>三段跳與蹬牆跳</h3>
+          <p>奔跑時配合落地節奏連按三次，第三次就會變成空翻大跳。在蛋糕懸崖上，還能蹬著牆壁往上爬。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🎁</div>
-          <h3>寶箱與強化道具</h3>
-          <p>擊碎岩石或打開寶箱，就能取得連射UP、彈數UP、追蹤彈、貫穿彈等強化道具。取得火、冰、雷魔法後，還能使用專屬攻擊。</p>
+          <div class="feature-icon" aria-hidden="true">🍮</div>
+          <h3>踩上去會下陷的甜點平台</h3>
+          <p>果凍、布丁、馬卡龍、泡泡，踩上去都會軟軟地下陷。從空中急速下墜的「Munyu衝壓」能讓你彈得更高。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🕳️</div>
-          <h3>秘密洞窟</h3>
-          <p>小路途中藏著滿是蘑菇與寶箱的「秘密洞窟」。找到的話就進去看看吧。善加利用，就能一口氣變強。</p>
+          <div class="feature-icon" aria-hidden="true">🍓</div>
+          <h3>奪回柔軟王國的故事</h3>
+          <p>討厭一切柔軟之物的硬梆梆國王搶走了所有「Munyu果實」，王國因此褪去了顏色。收集的果實越多，城堡廣場的色彩就越鮮豔。</p>
         </article>
       </div>
     </section>
 
-    <section class="section evo-panel" id="evolution" aria-labelledby="evo-heading">
+    <section class="section" id="worlds">
       <div class="section-heading">
-        <p class="section-label">EVOLUTION</p>
-        <h2 id="evo-heading">蘑菇顏色 × 魔法，<wbr />共12種型態。</h2>
-        <p>Lv.2時由蘑菇顏色決定進化路線，Lv.5時由持有的魔法決定最終型態。</p>
-      </div>
-      <div class="lines">
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--red)" aria-hidden="true"></span>犄角Munyu</h3>
-          <p>紅蘑菇 · 擅長攻擊</p>
-          <ul class="forms">
-            <li>獨角仙Munyu<small>無魔法</small></li>
-            <li>岩漿Munyu<small>火</small></li>
-            <li>冰柱Munyu<small>冰</small></li>
-            <li>霹靂Munyu<small>雷</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--blue)" aria-hidden="true"></span>甲殼Munyu</h3>
-          <p>藍蘑菇 · 擅長防禦</p>
-          <ul class="forms">
-            <li>鎧甲Munyu<small>無魔法</small></li>
-            <li>熔岩Munyu<small>火</small></li>
-            <li>冰山Munyu<small>冰</small></li>
-            <li>雷神Munyu<small>雷</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--leaf)" aria-hidden="true"></span>葉子Munyu</h3>
-          <p>綠蘑菇 · 擅長魔法</p>
-          <ul class="forms">
-            <li>妖精Munyu<small>無魔法</small></li>
-            <li>火鳥Munyu<small>火</small></li>
-            <li>雪精靈Munyu<small>冰</small></li>
-            <li>雷鳥Munyu<small>雷</small></li>
-          </ul>
-        </article>
-      </div>
-      <p class="evo-note">之後還會經過「大」「超」「王者」「神」不斷變強，在Lv.10成為「傳說的〇〇Munyu」。犄角變長、鎧甲上的尖刺變多、翅膀變大……每個等級的外觀也都不一樣。</p>
-    </section>
-
-    <section class="section" id="areas">
-      <div class="section-heading">
-        <p class="section-label">AREAS</p>
-        <h2>3個區域，<wbr />3隻魔王。</h2>
-        <p>每個區域的盡頭都有魔王在等著你。打倒牠就會出現階梯，可以前往下一個區域。</p>
+        <p class="section-label">WORLDS</p>
+        <h2>甜點做成的<wbr />5個寬廣世界。</h2>
+        <p>跳進城堡廣場的畫框，冒險就開始了。收集的「Munyu果實」越多，開放的世界也越多。</p>
       </div>
       <div class="areas">
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_play.jpg" alt="在草原上噴火戰鬥的畫面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 1</small><h3>草原 與 烏鴉大王</h3><p>螞蟻、蜜蜂、瓢蟲出沒的第一個區域。魔王是會撒下羽毛的烏鴉大王。</p>
+          <div class="area-media"><img src="../image/Munyu/world_island.jpg" alt="水滴之島" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 1</small><h3>水滴之島</h3><p>探索草原和離島，收集金色水滴，在風車前與硬梆梆國王對決。</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_cave.jpg" alt="在洞窟中與鼠婦和蝙蝠戰鬥的畫面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 2</small><h3>洞窟 與 鼴鼠頭目</h3><p>鼠婦、蝙蝠、蜘蛛潛伏的黑暗洞窟。小心從地底探出頭來的鼴鼠頭目。</p>
+          <div class="area-media"><img src="../image/Munyu/world_jelly.jpg" alt="彈彈瀑布攀登" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 2</small><h3>彈彈瀑布攀登</h3><p>踩著移動的果凍登上瀑布頂端。在果凍上按住按鈕可以跳得更高。</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_boss.jpg" alt="在夕陽森林中與螳螂將軍戰鬥的畫面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 3</small><h3>夕陽森林 與 螳螂將軍</h3><p>鍬形蟲、飛蛾、蝸牛擋住去路的最後森林。打倒用風刃與衝撞猛攻的螳螂將軍吧！</p>
+          <div class="area-media"><img src="../image/Munyu/world_ice.jpg" alt="沙沙冰雪大回轉" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 3</small><h3>沙沙冰雪大回轉</h3><p>從山頂一口氣滑下，穿過5道旗門。</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_chocolate.jpg" alt="濃濃巧克力火山" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 4</small><h3>濃濃巧克力火山</h3><p>踩碎5個封印，前往火山口。掉進巧克力海會減少一顆心。</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_night.jpg" alt="群星環繞的天空城" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 5</small><h3>群星環繞的天空城</h3><p>在輕飄飄的星空中環遊5個月亮，在天空城前展開最終決戰。</p>
         </article>
       </div>
+    </section>
+
+    <section class="section foe-panel" id="enemies" aria-labelledby="foe-heading">
+      <div class="section-heading">
+        <p class="section-label">ENEMIES</p>
+        <h2 id="foe-heading">踩踏的時機，<wbr />決定勝負。</h2>
+        <p>不同的敵人有不同的打法。每打倒5個敵人，恢復1顆心。</p>
+      </div>
+      <div class="foe-grid">
+        <img src="../image/Munyu/enemies.jpg" alt="踩倒敵人" loading="lazy" width="1434" height="660" />
+        <ul class="foes">
+          <li><strong>鐵甲士兵</strong><span>從上方踩它金色的頂蓋。</span></li>
+          <li><strong>麻糬</strong><span>會蹦跳著追來，踩兩次就能打倒。</span></li>
+          <li><strong>金平糖</strong><span>等尖刺收回、變成金色時再踩。</span></li>
+          <li><strong>棉花糖幽靈</strong><span>在空中飄來飄去，踩上去會高高彈起。</span></li>
+        </ul>
+      </div>
+      <p class="foe-note">魔王是硬梆梆國王。看清地面的紅色箭頭，躲開衝撞，趁他停下時踩他的王冠。踩中三次就能獲勝。</p>
     </section>
 
     <section class="section" id="screenshots">
       <div class="section-heading">
         <p class="section-label">SCREENSHOTS</p>
-        <h2>Munyu 的畫面</h2>
-        <p>橫向捲動即可查看所有畫面。</p>
+        <h2>Munyu 畫面</h2>
+        <p>左右滑動即可查看所有畫面。</p>
       </div>
       <div class="gallery" aria-label="Munyu 的螢幕截圖">
-        <figure><img src="../image/Munyu/01_title.jpg" alt="吃吧，進化吧，打倒魔王！" loading="lazy" width="739" height="1606" /><figcaption>吃吧，進化吧，打倒魔王</figcaption></figure>
-        <figure><img src="../image/Munyu/02_evo.jpg" alt="蘑菇顏色改變進化！" loading="lazy" width="739" height="1606" /><figcaption>蘑菇顏色改變進化</figcaption></figure>
-        <figure><img src="../image/Munyu/03_forms.jpg" alt="最終型態共12種！" loading="lazy" width="739" height="1606" /><figcaption>最終型態共12種</figcaption></figure>
-        <figure><img src="../image/Munyu/04_play.jpg" alt="滑動就能玩的簡單操作！" loading="lazy" width="739" height="1606" /><figcaption>滑動就能玩的簡單操作</figcaption></figure>
-        <figure><img src="../image/Munyu/05_boss.jpg" alt="挑戰3隻強大的魔王！" loading="lazy" width="739" height="1606" /><figcaption>挑戰3隻魔王</figcaption></figure>
-        <figure><img src="../image/Munyu/06_cave.jpg" alt="橫越3個區域的大冒險！" loading="lazy" width="739" height="1606" /><figcaption>橫越3個區域的大冒險</figcaption></figure>
+        <figure><img src="../image/Munyu/castle.jpg" alt="從城堡廣場出發冒險" loading="lazy" width="1434" height="660" /><figcaption>從城堡廣場出發冒險</figcaption></figure>
+        <figure><img src="../image/Munyu/jump.jpg" alt="按住查看軌跡，瞄準大跳" loading="lazy" width="1434" height="660" /><figcaption>按住查看軌跡，瞄準大跳</figcaption></figure>
+        <figure><img src="../image/Munyu/enemies.jpg" alt="踩倒敵人" loading="lazy" width="1434" height="660" /><figcaption>踩倒敵人</figcaption></figure>
+        <figure><img src="../image/Munyu/boss.jpg" alt="躲開硬梆梆國王的衝撞" loading="lazy" width="1434" height="660" /><figcaption>躲開硬梆梆國王的衝撞</figcaption></figure>
+        <figure><img src="../image/Munyu/slide.jpg" alt="從冰雪山上滑下" loading="lazy" width="1434" height="660" /><figcaption>從冰雪山上滑下</figcaption></figure>
+        <figure><img src="../image/Munyu/story.jpg" alt="Munyu 王國的故事" loading="lazy" width="1434" height="660" /><figcaption>Munyu 王國的故事</figcaption></figure>
       </div>
     </section>
 
@@ -166,38 +151,42 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div class="faq-list">
         <details class="faq-item">
           <summary>Munyu 可以免費玩嗎？</summary>
-          <div class="faq-answer"><p>Munyu 可以在 App Store 免費下載。</p></div>
+          <div class="faq-answer"><p>Munyu 可在 App Store 免費下載。遊戲結束時，看完一段影片廣告就能從中斷處繼續。是否觀看由您決定。</p></div>
         </details>
         <details class="faq-item">
           <summary>Munyu 可以在 iPad 上玩嗎？</summary>
-          <div class="faq-answer"><p>可以。Munyu 支援 iPhone 與 iPad，需要 iOS 17.0 或以上版本。</p></div>
+          <div class="faq-answer"><p>可以。Munyu 支援 iPhone 和 iPad，需要 iOS 17.0 或以上版本，以橫向畫面遊玩。</p></div>
         </details>
         <details class="faq-item">
           <summary>Munyu 是什麼樣的遊戲？</summary>
-          <div class="faq-answer"><p>這是一款小小的毛毛蟲「Munyu」一邊吃蘑菇一邊沿著小路前進的動作遊戲。用手指在畫面上滑動就能上下左右移動，等級提升後會發射葉子彈，擊倒蟲子和岩石繼續前進。</p></div>
+          <div class="faq-answer"><p>這是一款3D跳躍動作遊戲。操控戴著草莓頭套的小白兔「Munyu」，在五個由甜點構成的世界中冒險，踩倒敵人、借果凍彈跳，奪回被搶走的「Munyu果實」。</p></div>
         </details>
         <details class="faq-item">
-          <summary>Munyu 有幾種進化型態？</summary>
-          <div class="faq-answer"><p>吃最多的是紅、藍、綠哪一種蘑菇決定進化路線，再搭配火、冰、雷魔法，最終型態共有12種。培育到 Lv.10 就會變成「傳說型態」。</p></div>
+          <summary>「Munyu果實」一共有多少顆？</summary>
+          <div class="faq-answer"><p>一共15顆，五個世界各有3顆。抵達終點、打倒所有敵人、找到隱藏地點，都能獲得果實。</p></div>
         </details>
         <details class="faq-item">
-          <summary>Munyu 可以選擇難度嗎？</summary>
-          <div class="faq-answer"><p>可以。共有「簡單」「普通」「困難」3種難度。</p></div>
+          <summary>遊戲支援中文嗎？</summary>
+          <div class="faq-answer"><p>遊戲內的文字目前只有日文。</p></div>
         </details>
         <details class="faq-item">
-          <summary>Munyu 會把分數等資料傳送到外部嗎？</summary>
-          <div class="faq-answer"><p>最佳分數只會儲存在裝置中。為了排行榜功能，分數會傳送至 Apple 的 Game Center；此外，本 App 使用 Google AdMob 顯示廣告。詳情請參閱<a href="../privacy.html">隱私權政策</a>。</p></div>
+          <summary>這和以前的毛毛蟲遊戲不一樣嗎？</summary>
+          <div class="faq-answer"><p>不一樣。從 3.0.0 版起，Munyu 由毛毛蟲進化動作遊戲全面更新為3D跳躍動作遊戲。</p></div>
         </details>
         <details class="faq-item">
-          <summary>關於 Munyu 的意見或問題該向哪裡回報？</summary>
-          <div class="faq-answer"><p>歡迎透過<a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊</a>提供意見、建議或回報問題。</p></div>
+          <summary>Munyu 會向外部傳送遊戲紀錄等資料嗎？</summary>
+          <div class="faq-answer"><p>遊戲紀錄僅儲存於您的裝置中。App 使用 Google AdMob 顯示廣告。詳情請參閱<a href="../privacy.html">隱私權政策</a>。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>如何聯絡 Munyu 的開發者或回報問題？</summary>
+          <div class="faq-answer"><p>歡迎透過 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter 私訊</a>提供意見、建議或回報問題。</p></div>
         </details>
       </div>
     </section>
 
     <section class="download-cta" aria-label="下載 Munyu">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
-      <div class="download-copy"><h2>你的 Munyu，<wbr />會進化成什麼模樣？</h2><p>只要滑動就能玩的毛毛蟲進化動作遊戲。</p></div>
+      <div class="download-copy"><h2>來吧，<wbr />跳進畫框的另一邊。</h2><p>軟綿綿的王國正在等著你。</p></div>
       <a class="button" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">在 App Store 查看</a>
     </section>
 
@@ -209,7 +198,7 @@ window.SITE_I18N = window.SITE_I18N || {};
       </article>
       <article class="support-card">
         <h2>隱私權</h2>
-        <p>最佳分數會儲存在裝置中。為了排行榜功能，分數會傳送至 Game Center。此外，本 App 使用 Google AdMob 顯示廣告。詳情請參閱隱私權政策。</p>
+        <p>遊戲紀錄會儲存在裝置中。此外，本 App 使用 Google AdMob 顯示廣告。詳情請參閱隱私權政策。</p>
         <a class="text-link" href="../privacy.html">閱讀隱私權政策</a>
       </article>
       <article class="support-card">

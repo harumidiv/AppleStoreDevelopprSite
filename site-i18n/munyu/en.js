@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["munyu"] = window.SITE_I18N["munyu"] || {})["en"] = {
-  title: "Munyu - The Caterpillar Action Game Where You Eat to Evolve",
-  description: "Munyu is a one-way action game about a caterpillar that evolves by eating mushrooms. Combine mushroom colors and magic to unlock 12 final forms. With simple swipe-to-move controls, take on 3 areas and 3 bosses.",
+  title: "Munyu - A 3D Jumping Adventure in a Land of Sweets",
+  description: "Munyu is a 3D platform game starring a white bunny in a strawberry hood. Explore five worlds made of sweets, master charged jumps and triple jumps, and win back the 15 Munyu Berries stolen by the Rock-Hard King.",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="Page navigation">
@@ -9,8 +9,8 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div class="nav-links">
         <span data-lang-slot></span>
         <a href="#features">Features</a>
-        <a href="#evolution">Evolution</a>
-        <a href="#areas">Areas</a>
+        <a href="#worlds">Worlds</a>
+        <a href="#enemies">Enemies</a>
         <a href="#screenshots">Screens</a>
         <a href="#support">Support</a>
       </div>
@@ -22,124 +22,109 @@ window.SITE_I18N = window.SITE_I18N || {};
           <img class="app-icon" src="../image/icon/munyu.png" alt="Munyu app icon" width="84" height="84" />
           <div><strong>Munyu</strong><span>For iPhone and iPad</span></div>
         </div>
-        <h1>Eat, <wbr />evolve, <br /><em>beat the boss!</em></h1>
-        <p class="lead">Guide Munyu, a tiny caterpillar, <wbr />down a winding path, <wbr />munching mushrooms as you go. <wbr />Mix mushroom colors <wbr />with magic <wbr />to evolve into all kinds of forms. <wbr />What will your Munyu <wbr />become?</p>
+        <h1>Squish, <wbr />bounce, <br /><em>and save the <wbr />land of sweets!</em></h1>
+        <p class="lead">Join Munyu, <wbr />a bunny in a strawberry hood, <wbr />on a bouncy 3D adventure <wbr />through worlds made of sweets. <wbr />Win back the Munyu Berries <wbr />stolen by the Rock-Hard King <wbr />and make the kingdom <wbr />soft again!</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">View on the App Store</a>
           <a class="button secondary" href="#features">See Features</a>
         </div>
         <ul class="hero-note" aria-label="Highlights">
-          <li>Simple swipe controls</li>
-          <li>12 final forms</li>
-          <li>Game Center leaderboards</li>
+          <li>5 wide-open worlds</li>
+          <li>15 berries to find</li>
+          <li>Free to download</li>
         </ul>
       </div>
       <div class="hero-visual">
-        <img class="hero-shot left" src="../image/Munyu/screen_title.jpg" alt="Title screen showing many evolved forms" width="739" height="1606" />
-        <img class="hero-shot right" src="../image/Munyu/screen_boss.jpg" alt="Boss battle against General Mantis" width="739" height="1606" />
-        <img class="hero-shot main" src="../image/Munyu/screen_evo.jpg" alt="Gameplay at the moment of evolving into Magma Munyu" width="739" height="1606" />
+        <img class="hero-main" src="../image/Munyu/munyu.jpg" alt="Munyu" width="900" height="900" />
+        <img class="hero-shot left" src="../image/Munyu/jump.jpg" alt="Hold to see your path, then jump" width="1434" height="660" />
+        <img class="hero-shot right" src="../image/Munyu/boss.jpg" alt="Dodge the king’s charge" width="1434" height="660" />
       </div>
     </div>
   </header>
 
   <div class="statbar wrap" aria-label="App highlights">
-    <div class="stat"><strong>12 forms</strong><span>Final forms shaped by mushrooms and magic</span></div>
-    <div class="stat"><strong>Up to Lv.10</strong><span>Evolve every time you level up</span></div>
-    <div class="stat"><strong>3 bosses</strong><span>Grassland, Cave and Sunset Forest</span></div>
+    <div class="stat"><strong>5 worlds</strong><span>Meadow, falls, snow, volcano, stars</span></div>
+    <div class="stat"><strong>15 berries</strong><span>Goals, full clears and hidden spots</span></div>
+    <div class="stat"><strong>4 enemies</strong><span>Plus the mighty Rock-Hard King</span></div>
   </div>
 
   <main class="wrap">
     <section class="section" id="features">
       <div class="section-heading">
         <p class="section-label">FEATURES</p>
-        <h2>Swipe, advance, <wbr />and keep getting stronger.</h2>
-        <p>Just trace your finger to eat mushrooms, defeat bugs and challenge the bosses.</p>
+        <h2>Jumping just <wbr />feels good.</h2>
+        <p>Move with the stick on the left and jump with the button on the right. That is all you need to start.</p>
       </div>
       <div class="features">
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">👆</div>
-          <h3>Simple swipe controls</h3>
-          <p>Trace the screen to move Munyu up, down, left and right. As you level up, Munyu fires leaf shots automatically, blasting through the bugs and rocks blocking the way.</p>
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>Big jumps you can aim</h3>
+          <p>The longer you hold the button, the higher you jump. While you hold it, a dotted line shows your path and landing spot, so you can aim for faraway platforms.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🍄</div>
-          <h3>Mushroom colors shape your evolution</h3>
-          <p>Red mushrooms boost attack, blue ones boost defense, and green ones boost magic. Whichever you eat most decides your evolution line. Your name and look change with every level, until you reach your Legendary form at Lv.10.</p>
+          <div class="feature-icon" aria-hidden="true">🤸</div>
+          <h3>Triple jumps and wall kicks</h3>
+          <p>Tap in time with your landings while running, and the third jump becomes a huge somersault. On cake cliffs, kick off the walls to climb.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🎁</div>
-          <h3>Treasure chests and power-ups</h3>
-          <p>Smash rocks and open treasure chests to get power-ups like Rapid Fire UP, Shot Count UP, Homing Shots and Piercing Shots. Pick up fire, ice or thunder magic to unlock special attacks.</p>
+          <div class="feature-icon" aria-hidden="true">🍮</div>
+          <h3>Squishy platforms made of sweets</h3>
+          <p>Jelly, pudding, macarons and foam all sink under your feet. Dive onto them with the Munyu Press to bounce back even higher.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🕳️</div>
-          <h3>Secret caves</h3>
-          <p>Along the path hide "Secret Caves" packed with mushrooms and treasure chests. If you find one, step inside. Use them well and you can power up in no time.</p>
+          <div class="feature-icon" aria-hidden="true">🍓</div>
+          <h3>A story about a soft kingdom</h3>
+          <p>The Rock-Hard King hates everything soft. He stole every Munyu Berry, and the kingdom lost its color. The more berries you find, the more color returns to the castle garden.</p>
         </article>
       </div>
     </section>
 
-    <section class="section evo-panel" id="evolution" aria-labelledby="evo-heading">
+    <section class="section" id="worlds">
       <div class="section-heading">
-        <p class="section-label">EVOLUTION</p>
-        <h2 id="evo-heading">Mushroom color × magic: <wbr />12 forms in all.</h2>
-        <p>At Lv.2, your mushroom color decides your evolution line. At Lv.5, the magic you hold decides your final form.</p>
-      </div>
-      <div class="lines">
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--red)" aria-hidden="true"></span>Horn Munyu</h3>
-          <p>Red mushrooms · Attack specialist</p>
-          <ul class="forms">
-            <li>Beetle Munyu<small>No magic</small></li>
-            <li>Magma Munyu<small>Fire</small></li>
-            <li>Icicle Munyu<small>Ice</small></li>
-            <li>Thunderbolt Munyu<small>Thunder</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--blue)" aria-hidden="true"></span>Shell Munyu</h3>
-          <p>Blue mushrooms · Defense specialist</p>
-          <ul class="forms">
-            <li>Armor Munyu<small>No magic</small></li>
-            <li>Lava Munyu<small>Fire</small></li>
-            <li>Iceberg Munyu<small>Ice</small></li>
-            <li>Thunder God Munyu<small>Thunder</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--leaf)" aria-hidden="true"></span>Leaf Munyu</h3>
-          <p>Green mushrooms · Magic specialist</p>
-          <ul class="forms">
-            <li>Fairy Munyu<small>No magic</small></li>
-            <li>Phoenix Munyu<small>Fire</small></li>
-            <li>Snow Sprite Munyu<small>Ice</small></li>
-            <li>Thunderbird Munyu<small>Thunder</small></li>
-          </ul>
-        </article>
-      </div>
-      <p class="evo-note">From there it keeps growing stronger through "Big", "Super", "King" and "God", becoming "Legendary ___ Munyu" at Lv.10. Horns grow longer, armor sprouts more spikes, wings get bigger: your look changes at every level, too.</p>
-    </section>
-
-    <section class="section" id="areas">
-      <div class="section-heading">
-        <p class="section-label">AREAS</p>
-        <h2>3 areas, <wbr />3 bosses.</h2>
-        <p>A boss lies in wait at the end of each area. Defeat it and a staircase appears, leading you to the next area.</p>
+        <p class="section-label">WORLDS</p>
+        <h2>Five wide-open worlds, <wbr />all made of sweets.</h2>
+        <p>Leap into a picture frame in the castle garden to begin. New worlds open as you collect Munyu Berries.</p>
       </div>
       <div class="areas">
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_play.jpg" alt="Fighting with fire breath in the grassland" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 1</small><h3>Grassland &amp; the Crow King</h3><p>The first area, home to ants, bees and ladybugs. The boss is the Crow King, who scatters feathers everywhere.</p>
+          <div class="area-media"><img src="../image/Munyu/world_island.jpg" alt="Droplet Island" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 1</small><h3>Droplet Island</h3><p>Explore meadows and islets for golden drops, then face the Rock-Hard King by the windmill.</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_cave.jpg" alt="Fighting pill bugs and bats in the cave" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 2</small><h3>Cave &amp; the Mole Chief</h3><p>A dark cave where pill bugs, bats and spiders lurk. Watch out for the Mole Chief popping up from underground.</p>
+          <div class="area-media"><img src="../image/Munyu/world_jelly.jpg" alt="Jiggly Waterfall Climb" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 2</small><h3>Jiggly Waterfall Climb</h3><p>Cross moving jellies to the top of the falls. Hold the button on a jelly for an extra-big jump.</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_boss.jpg" alt="Fighting General Mantis in the sunset forest" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 3</small><h3>Sunset Forest &amp; General Mantis</h3><p>The final forest, where stag beetles, moths and snails block your way. Defeat General Mantis and his slashing whirlwinds and charging attacks.</p>
+          <div class="area-media"><img src="../image/Munyu/world_ice.jpg" alt="Frosty Giant Slalom" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 3</small><h3>Frosty Giant Slalom</h3><p>Slide down from the summit and pass through five gates.</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_chocolate.jpg" alt="Melty Chocolate Volcano" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 4</small><h3>Melty Chocolate Volcano</h3><p>Smash five seals and reach the crater. Falling into the chocolate sea costs a heart.</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_night.jpg" alt="Starry Sky Castle" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 5</small><h3>Starry Sky Castle</h3><p>Float between five moons in low gravity, then fight the final battle at the sky castle.</p>
         </article>
       </div>
+    </section>
+
+    <section class="section foe-panel" id="enemies" aria-labelledby="foe-heading">
+      <div class="section-heading">
+        <p class="section-label">ENEMIES</p>
+        <h2 id="foe-heading">Timing your stomp <wbr />is everything.</h2>
+        <p>Every enemy has its own weak point. Beat five of them to recover a heart.</p>
+      </div>
+      <div class="foe-grid">
+        <img src="../image/Munyu/enemies.jpg" alt="Stomp on the enemies" loading="lazy" width="1434" height="660" />
+        <ul class="foes">
+          <li><strong>Iron Soldier</strong><span>Stomp on its golden lid from above.</span></li>
+          <li><strong>Mochi</strong><span>It hops after you. Two stomps will beat it.</span></li>
+          <li><strong>Konpeito</strong><span>Wait until its spikes go in and it turns gold.</span></li>
+          <li><strong>Cotton Candy Ghost</strong><span>It drifts through the air. Stomp on it for a big bounce.</span></li>
+        </ul>
+      </div>
+      <p class="foe-note">The boss is the Rock-Hard King. Watch the red arrow on the floor, dodge his charge, and stomp on his crown when he stops. Three stomps and you win.</p>
     </section>
 
     <section class="section" id="screenshots">
@@ -149,12 +134,12 @@ window.SITE_I18N = window.SITE_I18N || {};
         <p>Scroll sideways to see every screen.</p>
       </div>
       <div class="gallery" aria-label="Munyu screenshots">
-        <figure><img src="../image/Munyu/01_title.jpg" alt="Eat, evolve, beat the boss!" loading="lazy" width="739" height="1606" /><figcaption>Eat, evolve, beat the boss</figcaption></figure>
-        <figure><img src="../image/Munyu/02_evo.jpg" alt="Mushroom colors change your evolution!" loading="lazy" width="739" height="1606" /><figcaption>Mushroom colors change your evolution</figcaption></figure>
-        <figure><img src="../image/Munyu/03_forms.jpg" alt="12 final forms in all!" loading="lazy" width="739" height="1606" /><figcaption>12 final forms in all</figcaption></figure>
-        <figure><img src="../image/Munyu/04_play.jpg" alt="Simple swipe controls!" loading="lazy" width="739" height="1606" /><figcaption>Simple swipe controls</figcaption></figure>
-        <figure><img src="../image/Munyu/05_boss.jpg" alt="Take on 3 mighty bosses!" loading="lazy" width="739" height="1606" /><figcaption>Take on 3 bosses</figcaption></figure>
-        <figure><img src="../image/Munyu/06_cave.jpg" alt="A big adventure across 3 areas!" loading="lazy" width="739" height="1606" /><figcaption>A big adventure across 3 areas</figcaption></figure>
+        <figure><img src="../image/Munyu/castle.jpg" alt="Set out from the castle garden" loading="lazy" width="1434" height="660" /><figcaption>Set out from the castle garden</figcaption></figure>
+        <figure><img src="../image/Munyu/jump.jpg" alt="Hold to see your path, then jump" loading="lazy" width="1434" height="660" /><figcaption>Hold to see your path, then jump</figcaption></figure>
+        <figure><img src="../image/Munyu/enemies.jpg" alt="Stomp on the enemies" loading="lazy" width="1434" height="660" /><figcaption>Stomp on the enemies</figcaption></figure>
+        <figure><img src="../image/Munyu/boss.jpg" alt="Dodge the king’s charge" loading="lazy" width="1434" height="660" /><figcaption>Dodge the king’s charge</figcaption></figure>
+        <figure><img src="../image/Munyu/slide.jpg" alt="Slide down the icy mountain" loading="lazy" width="1434" height="660" /><figcaption>Slide down the icy mountain</figcaption></figure>
+        <figure><img src="../image/Munyu/story.jpg" alt="The story of the Munyu Kingdom" loading="lazy" width="1434" height="660" /><figcaption>The story of the Munyu Kingdom</figcaption></figure>
       </div>
     </section>
 
@@ -166,27 +151,31 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div class="faq-list">
         <details class="faq-item">
           <summary>Is Munyu free to play?</summary>
-          <div class="faq-answer"><p>Munyu is a free download on the App Store.</p></div>
+          <div class="faq-answer"><p>Munyu is a free download on the App Store. After a game over, you can watch a video ad to the end to continue where you left off. Watching is optional.</p></div>
         </details>
         <details class="faq-item">
           <summary>Can I play Munyu on iPad?</summary>
-          <div class="faq-answer"><p>Yes. Munyu works on both iPhone and iPad and requires iOS 17.0 or later.</p></div>
+          <div class="faq-answer"><p>Yes. Munyu works on both iPhone and iPad and requires iOS 17.0 or later. It is played in landscape.</p></div>
         </details>
         <details class="faq-item">
           <summary>What kind of game is Munyu?</summary>
-          <div class="faq-answer"><p>Munyu is an action game where a tiny caterpillar named Munyu munches mushrooms as it travels down a one-way path. Trace the screen to move up, down, left and right, and as you level up, Munyu fires leaf shots to clear away bugs and rocks.</p></div>
+          <div class="faq-answer"><p>Munyu is a 3D platform game. You guide Munyu, a white bunny in a strawberry hood, through five worlds made of sweets, stomping on enemies and bouncing on jelly to win back the stolen Munyu Berries.</p></div>
         </details>
         <details class="faq-item">
-          <summary>How many evolutions does Munyu have?</summary>
-          <div class="faq-answer"><p>Whichever mushroom you eat most (red, blue or green) decides your evolution line, and combined with Fire, Ice or Thunder magic, there are 12 final forms in all. Raise Munyu to Lv.10 to reach its Legendary form.</p></div>
+          <summary>How many Munyu Berries are there?</summary>
+          <div class="faq-answer"><p>There are 15 in all, three in each of the five worlds. You earn them by reaching the goal, beating every enemy and finding a hidden spot.</p></div>
         </details>
         <details class="faq-item">
-          <summary>Can I choose the difficulty in Munyu?</summary>
-          <div class="faq-answer"><p>Yes. There are three difficulty levels: Easy, Normal and Hard.</p></div>
+          <summary>Is the game available in English?</summary>
+          <div class="faq-answer"><p>The text in the game is in Japanese only.</p></div>
         </details>
         <details class="faq-item">
-          <summary>Does Munyu send my scores or other data anywhere?</summary>
-          <div class="faq-answer"><p>Your best score is saved only on your device. Scores are sent to Apple's Game Center for leaderboards, and the app uses Google AdMob to display ads. For details, please see our <a href="../privacy.html">Privacy Policy</a>.</p></div>
+          <summary>Is this different from the old caterpillar game?</summary>
+          <div class="faq-answer"><p>Yes. With version 3.0.0, Munyu changed from a caterpillar evolution game into a brand-new 3D platform game.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Munyu send my progress or other data anywhere?</summary>
+          <div class="faq-answer"><p>Your progress is saved only on your device. The app uses Google AdMob to display ads. For details, please see our <a href="../privacy.html">Privacy Policy</a>.</p></div>
         </details>
         <details class="faq-item">
           <summary>How do I contact the developer or report a bug in Munyu?</summary>
@@ -197,7 +186,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="download-cta" aria-label="Download Munyu">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
-      <div class="download-copy"><h2>What will your Munyu <wbr />evolve into?</h2><p>A caterpillar evolution action game you play with just a swipe.</p></div>
+      <div class="download-copy"><h2>Step through <wbr />the picture frame.</h2><p>A soft and squishy kingdom is waiting for you.</p></div>
       <a class="button" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">View on the App Store</a>
     </section>
 
@@ -209,7 +198,7 @@ window.SITE_I18N = window.SITE_I18N || {};
       </article>
       <article class="support-card">
         <h2>Privacy</h2>
-        <p>Your best score is saved on your device. Scores are sent to Game Center for leaderboards. The app also uses Google AdMob to display ads. For details, please see our Privacy Policy.</p>
+        <p>Your progress is saved on your device. The app uses Google AdMob to display ads. For details, please see our Privacy Policy.</p>
         <a class="text-link" href="../privacy.html">Read the Privacy Policy</a>
       </article>
       <article class="support-card">

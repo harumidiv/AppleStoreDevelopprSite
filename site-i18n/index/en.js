@@ -42,7 +42,7 @@ window.SITE_I18N = window.SITE_I18N || {};
     "まんがのしおり": { name: "Manga Bookmark", desc: "Reading lots of manga? Ever lost track of which volume or chapter you were on?" },
     "アニメ手帳": { name: "Anime Notebook", desc: "Manage all the anime you're watching this season in one place, and jump straight to the sites where you watch them!" },
     "だれのあし": { name: "Whose Feet?", desc: "A quiz game where you look at all kinds of feet and guess whose they are. Can you tell?" },
-    "むにゅ": { name: "Munyu", desc: "An action game about a caterpillar that evolves by eating mushrooms. Combine mushroom colors and magic to unlock 12 final forms!" },
+    "むにゅ": { name: "Munyu", desc: "A 3D platform game starring a bunny in a strawberry hood. Bounce through five worlds made of sweets and win back the stolen Munyu Berries!" },
     "えびフライ": { name: "Ebi Fly", desc: "Coat it, fry it, add sauce, and launch it into the sky! Dodge obstacles and see how high your 🍤 can fly." },
     "Kodo-心臓博物館": { name: "Kodo -Heart Museum-", desc: "Every creature's heart beats at its own pace. Feel the rhythm of life right in your hand." },
     "たぷれこ": { name: "TapReco", desc: "A safety app that starts recording with a single tap, so you're always ready to document workplace harassment." },

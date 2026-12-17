@@ -15,7 +15,7 @@ window.SITE_APPS = [
   { name:'まんがのしおり', url:'https://apps.apple.com/jp/app/id6469087739', desc:'たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？', category:'ユーティリティ', image:'image/icon/DigitalBookmark.png', page:'detail/digiralBookmark.html' },
   { name:'アニメ手帳', url:'https://apps.apple.com/jp/app/id1556976347', desc:'今期視聴しているアニメを一括管理できるアプリ、見ているサイトに直接飛べる！', category:'エンターテインメント', image:'image/icon/animeSchedule.png', page:'https://animeschedule-23f6d.web.app/' },
   { name:'だれのあし', url:'https://apps.apple.com/jp/app/1465352189', desc:'いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？', category:'ゲーム', image:'image/icon/whoLeg.png', page:'detail/whoLeg.html' },
-  { name:'むにゅ', url:'https://apps.apple.com/jp/app/id1461761608', desc:'キノコを食べて進化するイモムシのアクションゲーム。キノコの色と魔法の組み合わせで、最終形態は全12種類！', category:'ゲーム', image:'image/icon/munyu.png', page:'detail/munyu.html' },
+  { name:'むにゅ', url:'https://apps.apple.com/jp/app/id1461761608', desc:'いちごうさぎと、お菓子でできた5つの世界を跳びまわる3Dジャンプアクション。うばわれた「むにゅの実」を取り戻そう！', category:'ゲーム', image:'image/icon/munyu.png', page:'detail/munyu.html' },
   { name:'えびフライ', url:'https://apps.apple.com/jp/app/id1461666071', desc:'衣をつけて、揚げて、ソースをかけて空へ発射！障害物をよけて、🍤をどこまで高く飛ばせるかな？', category:'ゲーム', image:'image/icon/ebiFly.png', page:'detail/ebiFly.html' },
   { name:'Kodo-心臓博物館', url:'https://apps.apple.com/jp/app/6444230294', desc:'心臓の鼓動は生き物によって速さが違う、みんなの生きる速さを手の中で感じてください', category:'教育', image:'image/icon/kodo.png', page:'detail/kodo.html' },
   { name:'たぷれこ', url:'https://apps.apple.com/jp/app/id6443822117', desc:'パワハラが横行する現代社会でいつでもワンタップで録音ができる防犯アプリ', category:'仕事効率化', image:'image/icon/tapreco.png', page:'detail/tapreco.html' },
