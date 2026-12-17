@@ -23,7 +23,7 @@
 - [まんがのしおり](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/digiralBookmark.html): たくさんの漫画を読んでいると何巻まで、何話まで読んだかわからなくなる瞬間ありませんか？（ユーティリティ / 無料・App Store: https://apps.apple.com/jp/app/id6469087739）
 - [アニメ手帳](https://animeschedule-23f6d.web.app/): 今期視聴しているアニメを一括管理できるアプリ、見ているサイトに直接飛べる！（エンターテインメント / 無料・App Store: https://apps.apple.com/jp/app/id1556976347）
 - [だれのあし](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/whoLeg.html): いろんな足を見て一体それは誰の足なのかを当てるクイズゲームです、わかるかな？（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/1465352189）
-- [むにゅ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html): キノコを食べて進化するイモムシのアクションゲーム。キノコの色と魔法の組み合わせで、最終形態は全12種類！（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1461761608）
+- [むにゅ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html): いちごうさぎと、お菓子でできた5つの世界を跳びまわる3Dジャンプアクション。うばわれた「むにゅの実」を取り戻そう！（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1461761608）
 - [えびフライ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/ebiFly.html): 衣をつけて、揚げて、ソースをかけて空へ発射！障害物をよけて、🍤をどこまで高く飛ばせるかな？（ゲーム / 無料・App Store: https://apps.apple.com/jp/app/id1461666071）
 - [Kodo-心臓博物館](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/kodo.html): 心臓の鼓動は生き物によって速さが違う、みんなの生きる速さを手の中で感じてください（教育 / 無料・App Store: https://apps.apple.com/jp/app/6444230294）
 - [たぷれこ](https://harumidiv.github.io/AppleStoreDevelopprSite/detail/tapreco.html): パワハラが横行する現代社会でいつでもワンタップで録音ができる防犯アプリ（仕事効率化 / 無料・App Store: https://apps.apple.com/jp/app/id6443822117）

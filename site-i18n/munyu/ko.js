@@ -1,7 +1,7 @@
 window.SITE_I18N = window.SITE_I18N || {};
 (window.SITE_I18N["munyu"] = window.SITE_I18N["munyu"] || {})["ko"] = {
-  title: "무뉴 - 먹고 진화하는 애벌레 액션",
-  description: "무뉴는 버섯을 먹고 진화하는 애벌레의 일직선 액션 게임입니다. 버섯 색깔과 마법의 조합으로 최종 형태는 모두 12종류. 손가락으로 쓱 미는 간단한 조작으로 3개의 지역과 3마리의 보스에 도전하세요.",
+  title: "무뉴 - 과자 나라의 3D 점프 액션",
+  description: "무뉴는 딸기 후드를 쓴 하얀 토끼와 함께 과자로 만든 5개의 세계를 모험하는 3D 점프 액션 게임입니다. 길게 눌러 크게 점프하고 3단 점프도 써서, 딱딱왕에게 빼앗긴 15개의 \"무뉴 열매\"를 되찾으세요.",
   html: `
   <header class="hero">
     <nav class="topbar wrap" aria-label="페이지 내비게이션">
@@ -9,8 +9,8 @@ window.SITE_I18N = window.SITE_I18N || {};
       <div class="nav-links">
         <span data-lang-slot></span>
         <a href="#features">특징</a>
-        <a href="#evolution">진화</a>
-        <a href="#areas">지역</a>
+        <a href="#worlds">세계</a>
+        <a href="#enemies">적과 보스</a>
         <a href="#screenshots">화면</a>
         <a href="#support">지원</a>
       </div>
@@ -22,139 +22,124 @@ window.SITE_I18N = window.SITE_I18N || {};
           <img class="app-icon" src="../image/icon/munyu.png" alt="무뉴 앱 아이콘" width="84" height="84" />
           <div><strong>무뉴</strong><span>iPhone·iPad 지원</span></div>
         </div>
-        <h1>먹고, <wbr />진화하고, <br /><em>보스를 쓰러뜨려라!</em></h1>
-        <p class="lead">작은 애벌레 '무뉴'가 <wbr />버섯을 먹으며 <wbr />외길을 나아가는 액션 게임. <wbr />먹은 버섯의 색깔과 <wbr />마법의 조합에 따라 <wbr />다양한 모습으로 진화합니다. <wbr />당신의 무뉴는 <wbr />어떤 모습이 될까요?</p>
+        <h1>말랑말랑 <wbr />통통! <br /><em>과자 나라 <wbr />대모험!</em></h1>
+        <p class="lead">딸기 토끼 "무뉴"와 함께 <wbr />과자로 만든 세계를 <wbr />통통 뛰어다니는 <wbr />3D 액션 게임. <wbr />딱딱왕에게 빼앗긴 <wbr />"무뉴 열매"를 되찾아 <wbr />말랑말랑한 왕국을 <wbr />되살려 주세요!</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">App Store에서 보기</a>
           <a class="button secondary" href="#features">특징 보기</a>
         </div>
         <ul class="hero-note" aria-label="지원 정보">
-          <li>쓱 밀기만 하면 되는 간단 조작</li>
-          <li>최종 형태 총 12종류</li>
-          <li>Game Center 랭킹</li>
+          <li>5개의 넓은 세계</li>
+          <li>모을 열매는 모두 15개</li>
+          <li>무료 다운로드</li>
         </ul>
       </div>
       <div class="hero-visual">
-        <img class="hero-shot left" src="../image/Munyu/screen_title.jpg" alt="다양한 진화 모습을 소개하는 타이틀 화면" width="739" height="1606" />
-        <img class="hero-shot right" src="../image/Munyu/screen_boss.jpg" alt="사마귀 장군과 싸우는 보스전 화면" width="739" height="1606" />
-        <img class="hero-shot main" src="../image/Munyu/screen_evo.jpg" alt="마그마 무뉴로 진화한 순간의 플레이 화면" width="739" height="1606" />
+        <img class="hero-main" src="../image/Munyu/munyu.jpg" alt="무뉴" width="900" height="900" />
+        <img class="hero-shot left" src="../image/Munyu/jump.jpg" alt="길게 눌러 궤도를 보며 대점프" width="1434" height="660" />
+        <img class="hero-shot right" src="../image/Munyu/boss.jpg" alt="딱딱왕의 돌진 피하기" width="1434" height="660" />
       </div>
     </div>
   </header>
 
   <div class="statbar wrap" aria-label="앱의 특징">
-    <div class="stat"><strong>총 12종류</strong><span>버섯과 마법으로 달라지는 최종 형태</span></div>
-    <div class="stat"><strong>Lv.10까지</strong><span>레벨이 오를 때마다 진화</span></div>
-    <div class="stat"><strong>보스 3마리</strong><span>초원·동굴·노을 숲</span></div>
+    <div class="stat"><strong>5개의 세계</strong><span>들판, 폭포, 설산, 화산, 별하늘</span></div>
+    <div class="stat"><strong>열매 15개</strong><span>골인·전멸·숨은 장소에서 획득</span></div>
+    <div class="stat"><strong>적 4종류</strong><span>여기에 보스 딱딱왕까지</span></div>
   </div>
 
   <main class="wrap">
     <section class="section" id="features">
       <div class="section-heading">
         <p class="section-label">FEATURES</p>
-        <h2>쓱 밀며 나아가고, <wbr />점점 강해진다.</h2>
-        <p>손가락으로 밀기만 하면 버섯을 먹고, 벌레를 쓰러뜨리고, 보스에 도전할 수 있어요.</p>
+        <h2>점프하는 재미가 <wbr />남다르다.</h2>
+        <p>왼쪽 스틱으로 이동하고 오른쪽 버튼으로 점프. 기본 조작은 이것뿐입니다.</p>
       </div>
       <div class="features">
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">👆</div>
-          <h3>쓱 밀기만 하면 되는 간단 조작</h3>
-          <p>화면을 밀면 무뉴가 상하좌우로 움직입니다. 레벨이 오르면 나뭇잎 탄을 자동으로 쏘아, 길을 막는 벌레와 바위를 차례차례 쓰러뜨리며 나아갑니다.</p>
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>노려서 뛰는 대점프</h3>
+          <p>버튼을 길게 누를수록 높이 뛰어오릅니다. 누르는 동안 궤도와 착지 지점이 표시되어 멀리 있는 발판에도 노려서 착지할 수 있습니다.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🍄</div>
-          <h3>버섯 색깔로 진화가 달라진다</h3>
-          <p>빨간 버섯은 공격, 파란 버섯은 방어, 초록 버섯은 마법. 어떤 버섯을 가장 많이 먹었는지에 따라 진화 계통이 정해집니다. 레벨이 오를 때마다 이름과 모습이 바뀌고, Lv.10에서 '전설의 모습'이 됩니다.</p>
+          <div class="feature-icon" aria-hidden="true">🤸</div>
+          <h3>3단 점프와 벽 차기</h3>
+          <p>달리면서 착지에 맞춰 톡·톡·톡! 누르면 세 번째는 공중제비를 도는 대점프가 됩니다. 케이크 절벽에서는 벽을 차고 올라갈 수 있습니다.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🎁</div>
-          <h3>보물상자와 강화 아이템</h3>
-          <p>바위를 부수거나 보물상자를 열면 연사 UP·탄 수 UP·추적탄·관통탄 등의 강화 아이템을 얻을 수 있습니다. 불·얼음·번개 마법을 얻으면 전용 공격을 쓸 수 있게 됩니다.</p>
+          <div class="feature-icon" aria-hidden="true">🍮</div>
+          <h3>말랑하게 꺼지는 과자 발판</h3>
+          <p>젤리, 푸딩, 마카롱, 거품. 과자 발판은 밟으면 푹 꺼집니다. 공중에서 급강하하는 "무뉴 프레스"를 쓰면 더 높이 튀어 오릅니다.</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🕳️</div>
-          <h3>비밀 동굴</h3>
-          <p>길 중간에는 버섯과 보물상자가 가득한 '비밀 동굴'이 숨어 있습니다. 발견하면 들어가 보세요. 잘 활용하면 단숨에 강해질 수 있어요.</p>
+          <div class="feature-icon" aria-hidden="true">🍓</div>
+          <h3>말랑말랑한 왕국을 되찾는 이야기</h3>
+          <p>말랑한 것을 아주 싫어하는 딱딱왕이 "무뉴 열매"를 모두 빼앗아 왕국은 색을 잃었습니다. 열매를 모을수록 성의 광장에 색이 돌아옵니다.</p>
         </article>
       </div>
     </section>
 
-    <section class="section evo-panel" id="evolution" aria-labelledby="evo-heading">
+    <section class="section" id="worlds">
       <div class="section-heading">
-        <p class="section-label">EVOLUTION</p>
-        <h2 id="evo-heading">버섯 색깔 × 마법으로, <wbr />총 12종류.</h2>
-        <p>Lv.2에서 버섯 색깔에 따라 계통이 정해지고, Lv.5에서 가지고 있는 마법에 따라 최종 형태가 정해집니다.</p>
-      </div>
-      <div class="lines">
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--red)" aria-hidden="true"></span>뿔 무뉴</h3>
-          <p>빨간 버섯·공격이 특기</p>
-          <ul class="forms">
-            <li>투구 무뉴<small>마법 없음</small></li>
-            <li>마그마 무뉴<small>불</small></li>
-            <li>고드름 무뉴<small>얼음</small></li>
-            <li>벼락 무뉴<small>번개</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--blue)" aria-hidden="true"></span>껍질 무뉴</h3>
-          <p>파란 버섯·방어가 특기</p>
-          <ul class="forms">
-            <li>갑옷 무뉴<small>마법 없음</small></li>
-            <li>용암 무뉴<small>불</small></li>
-            <li>빙산 무뉴<small>얼음</small></li>
-            <li>뇌신 무뉴<small>번개</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--leaf)" aria-hidden="true"></span>이파리 무뉴</h3>
-          <p>초록 버섯·마법이 특기</p>
-          <ul class="forms">
-            <li>요정 무뉴<small>마법 없음</small></li>
-            <li>불새 무뉴<small>불</small></li>
-            <li>눈꼬마 무뉴<small>얼음</small></li>
-            <li>뇌조 무뉴<small>번개</small></li>
-          </ul>
-        </article>
-      </div>
-      <p class="evo-note">그 뒤로도 '대', '초', '킹', '갓'으로 점점 강해지고, Lv.10에서 '전설의 ○○ 무뉴'가 됩니다. 뿔이 길어지거나, 갑옷에 가시가 늘어나거나, 날개가 커지거나… 레벨마다 모습도 달라집니다.</p>
-    </section>
-
-    <section class="section" id="areas">
-      <div class="section-heading">
-        <p class="section-label">AREAS</p>
-        <h2>3개의 지역과, <wbr />3마리의 보스.</h2>
-        <p>지역의 끝에서는 보스가 기다리고 있습니다. 쓰러뜨리면 계단이 나타나 다음 지역으로 나아갈 수 있어요.</p>
+        <p class="section-label">WORLDS</p>
+        <h2>과자로 만든 <wbr />5개의 넓은 세계.</h2>
+        <p>성의 광장에 있는 액자로 뛰어들면 모험이 시작됩니다. "무뉴 열매"를 모을수록 새로운 세계가 열립니다.</p>
       </div>
       <div class="areas">
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_play.jpg" alt="초원에서 불을 뿜으며 싸우는 화면" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 1</small><h3>초원과 까마귀 대왕</h3><p>개미와 벌, 무당벌레가 나오는 첫 번째 지역. 보스는 깃털을 흩뿌리는 까마귀 대왕.</p>
+          <div class="area-media"><img src="../image/Munyu/world_island.jpg" alt="물방울 섬" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 1</small><h3>물방울 섬</h3><p>들판과 외딴섬을 탐험하며 금빛 물방울을 모으고, 풍차 앞에서 딱딱왕과 대결.</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_cave.jpg" alt="동굴에서 공벌레와 박쥐와 싸우는 화면" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 2</small><h3>동굴과 두더지 두목</h3><p>공벌레와 박쥐, 거미가 숨어 있는 어두운 동굴. 땅속에서 얼굴을 내미는 두더지 두목을 조심하세요.</p>
+          <div class="area-media"><img src="../image/Munyu/world_jelly.jpg" alt="탱글탱글 폭포 오르기" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 2</small><h3>탱글탱글 폭포 오르기</h3><p>움직이는 젤리를 건너 폭포 꼭대기로. 젤리 위에서 길게 누르면 대점프.</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_boss.jpg" alt="노을 숲에서 사마귀 장군과 싸우는 화면" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 3</small><h3>노을 숲과 사마귀 장군</h3><p>사슴벌레와 나방, 달팽이가 앞길을 가로막는 마지막 숲. 바람 칼날과 돌진으로 덤벼드는 사마귀 장군을 쓰러뜨리세요.</p>
+          <div class="area-media"><img src="../image/Munyu/world_ice.jpg" alt="사각사각 얼음 대회전" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 3</small><h3>사각사각 얼음 대회전</h3><p>산꼭대기에서 단숨에 미끄러져 내려와 깃발 사이를 5번 통과하세요.</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_chocolate.jpg" alt="걸쭉한 초코 화산" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 4</small><h3>걸쭉한 초코 화산</h3><p>5개의 봉인을 밟아 깨고 분화구로. 초코 바다에 빠지면 하트가 줄어듭니다.</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_night.jpg" alt="별을 도는 천공성" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 5</small><h3>별을 도는 천공성</h3><p>둥실 떠오르는 별하늘에서 5개의 달을 돌고, 천공성 앞에서 마지막 결전.</p>
         </article>
       </div>
+    </section>
+
+    <section class="section foe-panel" id="enemies" aria-labelledby="foe-heading">
+      <div class="section-heading">
+        <p class="section-label">ENEMIES</p>
+        <h2 id="foe-heading">밟는 타이밍이 <wbr />승부를 가른다.</h2>
+        <p>적마다 쓰러뜨리는 방법이 다릅니다. 5마리를 쓰러뜨릴 때마다 하트가 1개 회복됩니다.</p>
+      </div>
+      <div class="foe-grid">
+        <img src="../image/Munyu/enemies.jpg" alt="적을 밟아 물리치기" loading="lazy" width="1434" height="660" />
+        <ul class="foes">
+          <li><strong>철 병정</strong><span>금색 뚜껑을 위에서 밟으세요.</span></li>
+          <li><strong>모찌</strong><span>통통 뛰며 쫓아옵니다. 두 번 밟으면 쓰러집니다.</span></li>
+          <li><strong>별사탕</strong><span>가시가 들어가고 금색으로 변하면 밟을 기회.</span></li>
+          <li><strong>솜사탕 유령</strong><span>둥실둥실 떠다닙니다. 밟으면 크게 튀어 오릅니다.</span></li>
+        </ul>
+      </div>
+      <p class="foe-note">보스는 딱딱왕. 바닥의 빨간 화살표를 보고 돌진을 피한 뒤, 멈췄을 때 왕관을 밟으세요. 세 번 밟으면 승리입니다.</p>
     </section>
 
     <section class="section" id="screenshots">
       <div class="section-heading">
         <p class="section-label">SCREENSHOTS</p>
-        <h2>무뉴의 화면</h2>
+        <h2>무뉴 화면</h2>
         <p>옆으로 스크롤하면 모든 화면을 볼 수 있습니다.</p>
       </div>
-      <div class="gallery" aria-label="무뉴의 스크린샷">
-        <figure><img src="../image/Munyu/01_title.jpg" alt="먹고, 진화하고, 보스를 쓰러뜨려라!" loading="lazy" width="739" height="1606" /><figcaption>먹고, 진화하고, 보스를 쓰러뜨려라</figcaption></figure>
-        <figure><img src="../image/Munyu/02_evo.jpg" alt="버섯 색깔로 진화가 달라진다!" loading="lazy" width="739" height="1606" /><figcaption>버섯 색깔로 진화가 달라진다</figcaption></figure>
-        <figure><img src="../image/Munyu/03_forms.jpg" alt="최종 형태는 총 12종류!" loading="lazy" width="739" height="1606" /><figcaption>최종 형태는 총 12종류</figcaption></figure>
-        <figure><img src="../image/Munyu/04_play.jpg" alt="쓱 밀기만 하면 되는 간단 조작!" loading="lazy" width="739" height="1606" /><figcaption>쓱 밀기만 하면 되는 간단 조작</figcaption></figure>
-        <figure><img src="../image/Munyu/05_boss.jpg" alt="강력한 보스 3마리에 도전하라!" loading="lazy" width="739" height="1606" /><figcaption>보스 3마리에 도전</figcaption></figure>
-        <figure><img src="../image/Munyu/06_cave.jpg" alt="3개의 지역을 누비는 대모험!" loading="lazy" width="739" height="1606" /><figcaption>3개의 지역을 누비는 대모험</figcaption></figure>
+      <div class="gallery" aria-label="무뉴 스크린샷">
+        <figure><img src="../image/Munyu/castle.jpg" alt="성의 광장에서 모험으로" loading="lazy" width="1434" height="660" /><figcaption>성의 광장에서 모험으로</figcaption></figure>
+        <figure><img src="../image/Munyu/jump.jpg" alt="길게 눌러 궤도를 보며 대점프" loading="lazy" width="1434" height="660" /><figcaption>길게 눌러 궤도를 보며 대점프</figcaption></figure>
+        <figure><img src="../image/Munyu/enemies.jpg" alt="적을 밟아 물리치기" loading="lazy" width="1434" height="660" /><figcaption>적을 밟아 물리치기</figcaption></figure>
+        <figure><img src="../image/Munyu/boss.jpg" alt="딱딱왕의 돌진 피하기" loading="lazy" width="1434" height="660" /><figcaption>딱딱왕의 돌진 피하기</figcaption></figure>
+        <figure><img src="../image/Munyu/slide.jpg" alt="얼음 산 미끄러져 내려가기" loading="lazy" width="1434" height="660" /><figcaption>얼음 산 미끄러져 내려가기</figcaption></figure>
+        <figure><img src="../image/Munyu/story.jpg" alt="무뉴 왕국의 이야기" loading="lazy" width="1434" height="660" /><figcaption>무뉴 왕국의 이야기</figcaption></figure>
       </div>
     </section>
 
@@ -165,31 +150,35 @@ window.SITE_I18N = window.SITE_I18N || {};
       </div>
       <div class="faq-list">
         <details class="faq-item">
-          <summary>무뉴는 무료로 플레이할 수 있나요?</summary>
-          <div class="faq-answer"><p>무뉴는 App Store에서 무료로 다운로드할 수 있습니다.</p></div>
+          <summary>무뉴는 무료로 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>무뉴는 App Store에서 무료로 다운로드할 수 있습니다. 게임 오버가 되었을 때 동영상 광고를 끝까지 보면 이어서 플레이할 수 있습니다. 광고를 볼지는 직접 선택할 수 있습니다.</p></div>
         </details>
         <details class="faq-item">
-          <summary>무뉴는 iPad에서도 플레이할 수 있나요?</summary>
-          <div class="faq-answer"><p>네, 무뉴는 iPhone과 iPad를 지원합니다. iOS 17.0 이상이 필요합니다.</p></div>
+          <summary>무뉴는 iPad에서도 즐길 수 있나요?</summary>
+          <div class="faq-answer"><p>네, 무뉴는 iPhone과 iPad를 지원합니다. iOS 17.0 이상이 필요하며, 화면은 가로 방향입니다.</p></div>
         </details>
         <details class="faq-item">
           <summary>무뉴는 어떤 게임인가요?</summary>
-          <div class="faq-answer"><p>작은 애벌레 '무뉴'가 버섯을 먹으며 외길을 나아가는 액션 게임입니다. 화면을 손가락으로 밀면 상하좌우로 움직이고, 레벨이 오르면 나뭇잎 탄으로 벌레와 바위를 쓰러뜨리며 나아갑니다.</p></div>
+          <div class="faq-answer"><p>딸기 후드를 쓴 하얀 토끼 "무뉴"를 움직여 과자로 만든 5개의 세계를 모험하는 3D 점프 액션 게임입니다. 적을 밟고 젤리 위에서 튀어 오르며, 빼앗긴 "무뉴 열매"를 되찾습니다.</p></div>
         </details>
         <details class="faq-item">
-          <summary>무뉴의 진화는 몇 종류인가요?</summary>
-          <div class="faq-answer"><p>빨강·파랑·초록 중 어떤 버섯을 가장 많이 먹었는지에 따라 진화 계통이 정해지고, 불·얼음·번개 마법과의 조합으로 최종 형태는 모두 12종류입니다. Lv.10까지 키우면 '전설의 모습'이 됩니다.</p></div>
+          <summary>"무뉴 열매"는 몇 개 있나요?</summary>
+          <div class="faq-answer"><p>모두 15개입니다. 5개의 세계에 3개씩 있으며, 골인하기, 적을 모두 쓰러뜨리기, 숨은 장소 찾기의 세 가지 방법으로 얻을 수 있습니다.</p></div>
         </details>
         <details class="faq-item">
-          <summary>무뉴는 난이도를 고를 수 있나요?</summary>
-          <div class="faq-answer"><p>네, '쉬움', '보통', '어려움'의 3가지 난이도가 있습니다.</p></div>
+          <summary>게임은 한국어를 지원하나요?</summary>
+          <div class="faq-answer"><p>게임 안의 글은 일본어로만 표시됩니다.</p></div>
         </details>
         <details class="faq-item">
-          <summary>무뉴는 점수 등의 데이터를 외부로 보내나요?</summary>
-          <div class="faq-answer"><p>최고 점수는 기기 내에만 저장됩니다. 랭킹을 위해 점수를 Apple의 Game Center로 전송하며, 광고 표시에 Google AdMob을 이용하고 있습니다. 자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요.</p></div>
+          <summary>예전의 애벌레 게임과 다른 게임인가요?</summary>
+          <div class="faq-answer"><p>네. 버전 3.0.0에서 애벌레가 진화하는 액션 게임에서 3D 점프 액션 게임으로 새롭게 바뀌었습니다.</p></div>
         </details>
         <details class="faq-item">
-          <summary>무뉴에 관한 문의나 버그 신고는 어디로 하면 되나요?</summary>
+          <summary>무뉴는 플레이 기록 등의 데이터를 외부로 전송하나요?</summary>
+          <div class="faq-answer"><p>플레이 기록은 기기에만 저장됩니다. 광고 표시에는 Google AdMob을 이용합니다. 자세한 내용은 <a href="../privacy.html">개인정보 처리방침</a>을 확인해 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>무뉴에 대한 문의나 버그 신고는 어디로 하면 되나요?</summary>
           <div class="faq-answer"><p>의견·요청 사항, 버그 신고는 <a href="https://twitter.com/u11238123" target="_blank" rel="noopener">Twitter DM</a>으로 받고 있습니다.</p></div>
         </details>
       </div>
@@ -197,7 +186,7 @@ window.SITE_I18N = window.SITE_I18N || {};
 
     <section class="download-cta" aria-label="무뉴 다운로드">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
-      <div class="download-copy"><h2>당신의 무뉴는 <wbr />어떤 모습으로 진화할까?</h2><p>쓱 밀기만 하면 즐길 수 있는 애벌레 진화 액션.</p></div>
+      <div class="download-copy"><h2>자, 액자 너머로.</h2><p>말랑말랑한 왕국이 기다리고 있습니다.</p></div>
       <a class="button" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">App Store에서 보기</a>
     </section>
 
@@ -209,7 +198,7 @@ window.SITE_I18N = window.SITE_I18N || {};
       </article>
       <article class="support-card">
         <h2>개인정보</h2>
-        <p>최고 점수는 기기 내에 저장됩니다. 랭킹을 위해 점수를 Game Center로 전송합니다. 또한 광고 표시에 Google AdMob을 이용하고 있습니다. 자세한 내용은 개인정보 처리방침을 확인해 주세요.</p>
+        <p>플레이 기록은 기기 내에 저장됩니다. 또한 광고 표시에 Google AdMob을 이용하고 있습니다. 자세한 내용은 개인정보 처리방침을 확인해 주세요.</p>
         <a class="text-link" href="../privacy.html">개인정보 처리방침 읽기</a>
       </article>
       <article class="support-card">

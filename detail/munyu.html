@@ -3,33 +3,33 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="むにゅは、キノコを食べて進化するイモムシの一本道アクションゲームです。キノコの色と魔法の組み合わせで最終形態は全12種類。指でなぞるだけのかんたん操作で、3つのエリアと3体のボスに挑もう。" />
-  <meta name="theme-color" content="#7fcf6a" />
+  <meta name="description" content="むにゅは、いちごのフードをかぶった白いうさぎと、お菓子でできた5つの世界を冒険する3Dジャンプアクションゲームです。長押しの大ジャンプや3段ジャンプで跳びまわり、カチコチ王にうばわれた15個の「むにゅの実」を取り戻そう。" />
+  <meta name="theme-color" content="#8fdcff" />
   <meta name="okiba-verification" content="okiba-6744a45a7d52c54e3b95461aeb374dd2">
-  <meta property="og:title" content="むにゅ - 食べて進化するイモムシアクション" />
-  <meta property="og:description" content="キノコの色で進化が変わる！最終形態は全12種類。なぞるだけの操作で、3体のボスをたおそう。" />
+  <meta property="og:title" content="むにゅ - お菓子の国の3Dジャンプアクション" />
+  <meta property="og:description" content="いちごうさぎと、お菓子でできた5つの世界へ。ゼリーで跳ねて、敵を踏んで、うばわれた「むにゅの実」を取り戻そう。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html" />
-  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/01_title.jpg" />
+  <meta property="og:image" content="https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/title.jpg" />
   <link rel="canonical" href="https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html" />
-  <title>むにゅ - 食べて進化するイモムシアクション</title>
+  <title>むにゅ - お菓子の国の3Dジャンプアクション</title>
   <style>
     :root {
       color-scheme: light;
-      /* アプリと同じ配色（草原の緑・道のクリーム・キノコの赤青緑） */
-      --grass: #7fcf6a;
-      --grass-2: #4fae4a;
-      --road: #f0d9a4;
-      --red: #ff5a47;
-      --blue: #4fa8ff;
-      --leaf: #6fd14f;
-      --gold: #ffd23f;
-      --orange: #ff8a3d;
-      --purple: #7d5cff;
-      --ink: #2b2a22;
-      --paper: #fffdf3;
-      --text: #2b2a22;
-      --muted: #5d5a4c;
+      /* アプリと同じ配色（空の水色・いちごの赤・ゼリーの青緑・お菓子のクリーム） */
+      --sky: #8fdcff;
+      --sky-2: #bdeaff;
+      --cream: #f6dfb8;
+      --berry: #e5395f;
+      --pink: #f56d95;
+      --mint: #4fd6c4;
+      --gold: #ffe45c;
+      --grape: #8f6bd8;
+      --link: #2a68b8;
+      --ink: #413551;
+      --paper: #fffaf3;
+      --text: #413551;
+      --muted: #665a75;
       --card: #ffffff;
       --radius: 26px;
       --line: 3px solid var(--ink);
@@ -50,28 +50,28 @@
     /* 見出しは言葉の途中で折り返さず、<wbr> の位置で折り返す */
     h1, h2, h3, .stat strong, .lead { word-break: keep-all; overflow-wrap: anywhere; }
     img { display: block; max-width: 100%; height: auto; }
-    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    a:focus-visible { outline: 3px solid var(--berry); outline-offset: 4px; }
     .wrap { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
 
-    /* ヒーロー：草原と道 */
+    /* ヒーロー：空と雲、お菓子の丘 */
     .hero {
       position: relative;
       overflow: hidden;
       background:
-        radial-gradient(circle at 12% 18%, rgba(255,255,255,.28) 0 5%, transparent 5.4%),
-        radial-gradient(circle at 88% 80%, rgba(255,255,255,.22) 0 7%, transparent 7.4%),
-        repeating-linear-gradient(180deg, var(--grass) 0 40px, #74c460 40px 80px);
+        radial-gradient(ellipse at 8% 24%, rgba(255,255,255,.7) 0 5%, transparent 5.3%),
+        radial-gradient(ellipse at 13% 27%, rgba(255,255,255,.7) 0 6%, transparent 6.3%),
+        radial-gradient(ellipse at 92% 14%, rgba(255,255,255,.7) 0 5%, transparent 5.3%),
+        linear-gradient(180deg, var(--sky), var(--sky-2) 78%);
       border-bottom: var(--line);
     }
     .hero::before {
       content: "";
       position: absolute;
-      inset: 0 auto 0 50%;
-      width: min(46vw, 560px);
-      transform: translateX(-10%);
-      background: var(--road);
-      border-inline: 6px solid var(--grass-2);
-      opacity: .55;
+      inset: auto -12% -190px;
+      height: 360px;
+      border: 10px solid #fff;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffc0d3 18%, transparent 20%) 0 0 / 58px 58px, #ffd3e0;
     }
     .topbar {
       position: relative;
@@ -149,7 +149,7 @@
       transition: transform .15s ease, box-shadow .15s ease;
     }
     .button:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
-    .button.primary { background: var(--orange); color: var(--paper); }
+    .button.primary { background: var(--berry); color: var(--paper); }
     .button.secondary { background: var(--paper); color: var(--ink); }
     .hero-note { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
     .hero-note li {
@@ -161,20 +161,11 @@
       font-weight: 800;
     }
 
-    .hero-visual { position: relative; min-height: 560px; }
-    .hero-shot {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: min(62%, 280px);
-      border: var(--line);
-      border-radius: 28px;
-      box-shadow: var(--pop);
-      background: var(--road);
-    }
-    .hero-shot.main { z-index: 3; transform: translate(-50%, -50%) rotate(2deg); animation: float 6s ease-in-out infinite; }
-    .hero-shot.left { z-index: 1; width: min(52%, 236px); transform: translate(-98%, -44%) rotate(-9deg); }
-    .hero-shot.right { z-index: 2; width: min(52%, 236px); transform: translate(-2%, -44%) rotate(9deg); }
+    .hero-visual { position: relative; padding: 0 0 22%; }
+    .hero-main { width: min(82%, 440px); margin-inline: auto; border: var(--line); border-radius: 40px; box-shadow: var(--pop); animation: float 6s ease-in-out infinite; }
+    .hero-shot { position: absolute; bottom: 0; width: 54%; border: var(--line); border-radius: 18px; box-shadow: 4px 4px 0 var(--ink); background: var(--cream); }
+    .hero-shot.left { left: -3%; bottom: 3%; transform: rotate(-5deg); }
+    .hero-shot.right { right: -1%; transform: rotate(4deg); }
     @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -12px; } }
 
     .statbar {
@@ -192,9 +183,9 @@
     .stat { padding: 22px; text-align: center; }
     .stat + .stat { border-left: var(--line); }
     .stat strong { display: block; font-size: clamp(1.4rem, 3.6vw, 2.2rem); line-height: 1.2; }
-    .stat:nth-child(1) strong { color: #e0483a; }
-    .stat:nth-child(2) strong { color: #2f7fd6; }
-    .stat:nth-child(3) strong { color: #3b9a35; }
+    .stat:nth-child(1) strong { color: #d42c52; }
+    .stat:nth-child(2) strong { color: #2a68b8; }
+    .stat:nth-child(3) strong { color: #7a55c7; }
     .stat span { font-size: .86rem; font-weight: 700; color: var(--muted); }
 
     main { padding: 88px 0; }
@@ -227,39 +218,39 @@
       font-size: 1.5rem;
       background: var(--gold);
     }
-    .feature:nth-child(2) .feature-icon { background: var(--red); }
-    .feature:nth-child(3) .feature-icon { background: var(--blue); }
-    .feature:nth-child(4) .feature-icon { background: var(--leaf); }
+    .feature:nth-child(2) .feature-icon { background: #ffb3c8; }
+    .feature:nth-child(3) .feature-icon { background: var(--sky); }
+    .feature:nth-child(4) .feature-icon { background: var(--mint); }
     .feature h3 { margin: 0 0 8px; font-size: 1.32rem; }
     .feature p { margin: 0; color: var(--muted); font-weight: 500; }
 
-    /* 進化の系統 */
-    .evo-panel {
+    /* 敵とボス */
+    .foe-panel {
       padding: clamp(28px, 5vw, 56px);
       border: var(--line);
       border-radius: var(--radius);
       background:
-        radial-gradient(circle at 92% 10%, rgba(255,255,255,.2) 0 14%, transparent 14.2%),
-        linear-gradient(135deg, #8fd8ff, #7d5cff);
+        radial-gradient(circle at 92% 10%, rgba(255,255,255,.16) 0 14%, transparent 14.2%),
+        linear-gradient(135deg, #6f4fc0, #3f2d7c);
       box-shadow: var(--pop);
     }
-    .evo-panel h2 { color: var(--paper); -webkit-text-stroke: 1.5px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); }
-    .evo-panel .section-heading > p:last-child { color: var(--paper); text-shadow: 0 1px 2px rgba(0,0,0,.35); }
-    .lines { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .line-card { padding: 22px; border: var(--line); border-radius: 22px; background: var(--paper); }
-    .line-card h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 4px; font-size: 1.2rem; }
-    .mush { width: 22px; height: 22px; border: 2px solid var(--ink); border-radius: 50% 50% 30% 30%; background: var(--c); flex: none; }
-    .line-card > p { margin: 0 0 12px; color: var(--muted); font-size: .9rem; font-weight: 600; }
-    .forms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
-    .forms li { padding: 6px 10px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; font-size: .82rem; font-weight: 800; line-height: 1.4; }
-    .forms small { display: block; color: var(--muted); font-weight: 700; font-size: .7rem; }
-    .evo-note { margin: 22px 0 0; padding: 14px 18px; border: var(--line); border-radius: 18px; background: var(--paper); font-weight: 700; }
+    .foe-panel h2 { color: var(--paper); }
+    .foe-panel .section-heading > p:last-child { color: var(--paper); }
+    .foe-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 22px; align-items: center; }
+    .foe-grid img { width: 100%; border: var(--line); border-radius: 22px; }
+    .foes { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .foes li { padding: 10px 16px; border: 2px solid var(--ink); border-radius: 16px; background: var(--paper); line-height: 1.5; }
+    .foes strong { display: block; }
+    .foes span { color: var(--muted); font-size: .88rem; font-weight: 600; }
+    .foe-note { margin: 22px 0 0; padding: 14px 18px; border: var(--line); border-radius: 18px; background: var(--gold); font-weight: 700; }
 
-    /* エリアとボス */
-    .areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    /* 5つの世界（上段2つ、下段3つ） */
+    .areas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+    .area { grid-column: span 2; }
+    .area:nth-child(-n+2) { grid-column: span 3; }
     .area { overflow: hidden; border: var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--pop); }
-    .area-media { height: 260px; overflow: hidden; border-bottom: var(--line); background: var(--road); }
-    .area-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+    .area-media { aspect-ratio: 16 / 9; overflow: hidden; border-bottom: var(--line); background: var(--cream); }
+    .area-media img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
     .area small {
       display: inline-block;
       margin: 18px 20px 0;
@@ -275,7 +266,7 @@
 
     .gallery { display: flex; gap: 20px; overflow-x: auto; padding: 4px 4px 22px; scroll-snap-type: x mandatory; }
     figure {
-      flex: 0 0 min(62vw, 250px);
+      flex: 0 0 min(84vw, 560px);
       margin: 0;
       padding: 10px;
       border: var(--line);
@@ -284,7 +275,7 @@
       box-shadow: 4px 4px 0 var(--ink);
       scroll-snap-align: start;
     }
-    figure img { width: 100%; aspect-ratio: 739 / 1606; object-fit: cover; border-radius: 15px; }
+    figure img { width: 100%; aspect-ratio: 1434 / 660; object-fit: cover; border-radius: 15px; }
     figcaption { padding: 10px 4px 2px; text-align: center; font-size: .84rem; font-weight: 800; }
 
     .download-cta {
@@ -296,7 +287,7 @@
       padding: clamp(26px, 5vw, 46px);
       border: var(--line);
       border-radius: var(--radius);
-      background-color: var(--grass-2);
+      background-color: var(--berry);
       background-image: radial-gradient(rgba(255,255,255,.2) 20%, transparent 22%);
       background-size: 34px 34px;
       box-shadow: var(--pop);
@@ -310,9 +301,9 @@
     .support-card { padding: 28px; border: var(--line); border-radius: var(--radius); background: var(--card); }
     .support-card h2 { font-size: 1.4rem; letter-spacing: 0; }
     .support-card p { color: var(--muted); font-weight: 500; }
-    .text-link { font-weight: 900; color: #2f7fd6; text-underline-offset: 4px; }
+    .text-link { font-weight: 900; color: var(--link); text-underline-offset: 4px; }
 
-    footer { padding: 30px 0 44px; border-top: var(--line); background: var(--grass); font-weight: 600; }
+    footer { padding: 30px 0 44px; border-top: var(--line); background: var(--sky-2); font-weight: 600; }
     .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     footer a { text-underline-offset: 4px; }
 
@@ -320,8 +311,9 @@
       .hero-grid { grid-template-columns: 1fr; padding-top: 28px; }
       .hero-copy { text-align: center; }
       .app-brand, .actions, .hero-note { justify-content: center; }
-      .hero-visual { width: min(100%, 520px); min-height: 500px; margin-inline: auto; }
-      .lines, .areas, .support { grid-template-columns: 1fr; }
+      .hero-visual { width: min(100%, 520px); margin-inline: auto; }
+      .foe-grid, .areas, .support { grid-template-columns: 1fr; }
+      .area, .area:nth-child(-n+2) { grid-column: auto; }
       .download-cta { grid-template-columns: auto 1fr; }
       .download-cta .button { grid-column: 1 / -1; }
     }
@@ -331,9 +323,6 @@
       .statbar { grid-template-columns: 1fr; margin-top: -28px; }
       .stat + .stat { border-left: 0; border-top: var(--line); }
       .features { grid-template-columns: 1fr; }
-      .hero-visual { min-height: 420px; }
-      .hero-shot { width: min(56vw, 230px); }
-      .hero-shot.left, .hero-shot.right { width: min(44vw, 180px); }
       .download-cta { grid-template-columns: 1fr; text-align: center; }
       .download-icon { margin-inline: auto; }
       .download-cta .button { grid-column: auto; }
@@ -342,7 +331,7 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .hero-shot.main { animation: none; }
+      .hero-main { animation: none; }
       .button { transition: none; }
     }
     /* よくある質問 */
@@ -376,12 +365,12 @@
       font-weight: 900;
       line-height: 1;
     }
-    .faq-item[open] summary::after { content: "\2212"; background: var(--leaf); }
+    .faq-item[open] summary::after { content: "\2212"; background: var(--mint); }
     .faq-item summary:hover { background: #fff8dc; }
-    .faq-item summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .faq-item summary:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
     .faq-answer { padding: 0 20px 18px; }
-    .faq-answer p { margin: 0; padding-top: 14px; border-top: 2px dashed var(--road); color: var(--muted); font-weight: 500; }
-    .faq-answer a { font-weight: 900; color: #2f7fd6; text-underline-offset: 4px; }
+    .faq-answer p { margin: 0; padding-top: 14px; border-top: 2px dashed var(--cream); color: var(--muted); font-weight: 500; }
+    .faq-answer a { font-weight: 900; color: var(--link); text-underline-offset: 4px; }
     @media (max-width: 620px) {
       .faq-item summary { padding: 14px 16px; font-size: 1rem; }
       .faq-answer { padding: 0 16px 16px; }
@@ -400,7 +389,7 @@
         "@type": "MobileApplication",
         "name": "むにゅ",
         "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
-        "description": "むにゅは、キノコを食べて進化するイモムシの一本道アクションゲームです。キノコの色と魔法の組み合わせで最終形態は全12種類。指でなぞるだけのかんたん操作で、3つのエリアと3体のボスに挑もう。",
+        "description": "むにゅは、いちごのフードをかぶった白いうさぎと、お菓子でできた5つの世界を冒険する3Dジャンプアクションゲームです。長押しの大ジャンプや3段ジャンプで跳びまわり、カチコチ王にうばわれた15個の「むにゅの実」を取り戻そう。",
         "image": "https://harumidiv.github.io/AppleStoreDevelopprSite/image/icon/munyu.png",
         "applicationCategory": "GameApplication",
         "operatingSystem": "iOS 17.0 以降",
@@ -413,7 +402,7 @@
         },
         "alternateName": "むにゅ - 進化する育成ゲーム",
         "datePublished": "2019-05-01",
-        "softwareVersion": "2.0.3",
+        "softwareVersion": "2.0.4",
         "offers": {
           "@type": "Offer",
           "price": 0.0,
@@ -422,14 +411,14 @@
           "url": "https://apps.apple.com/jp/app/id1461761608"
         },
         "screenshot": [
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_title.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_boss.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_evo.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_play.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/screen_cave.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/01_title.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/02_evo.jpg",
-          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/03_forms.jpg"
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/munyu.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/jump.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/boss.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/world_island.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/world_jelly.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/world_ice.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/world_chocolate.jpg",
+          "https://harumidiv.github.io/AppleStoreDevelopprSite/image/Munyu/world_night.jpg"
         ],
         "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#app"
       },
@@ -437,8 +426,8 @@
         "@type": "WebPage",
         "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
         "url": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html",
-        "name": "むにゅ - 食べて進化するイモムシアクション",
-        "description": "むにゅは、キノコを食べて進化するイモムシの一本道アクションゲームです。キノコの色と魔法の組み合わせで最終形態は全12種類。指でなぞるだけのかんたん操作で、3つのエリアと3体のボスに挑もう。",
+        "name": "むにゅ - お菓子の国の3Dジャンプアクション",
+        "description": "むにゅは、いちごのフードをかぶった白いうさぎと、お菓子でできた5つの世界を冒険する3Dジャンプアクションゲームです。長押しの大ジャンプや3段ジャンプで跳びまわり、カチコチ王にうばわれた15個の「むにゅの実」を取り戻そう。",
         "inLanguage": "ja",
         "isPartOf": {
           "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/#website"
@@ -446,7 +435,7 @@
         "about": {
           "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#app"
         },
-        "dateModified": "2026-11-10",
+        "dateModified": "2026-12-14",
         "breadcrumb": {
           "@id": "https://harumidiv.github.io/AppleStoreDevelopprSite/detail/munyu.html#breadcrumb"
         }
@@ -465,7 +454,7 @@
             "name": "むにゅは無料で遊べますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "むにゅは、App Store から無料でダウンロードできます。"
+              "text": "むにゅは、App Store から無料でダウンロードできます。ゲームオーバーのときに動画広告を最後まで見ると、続きから再開できます。広告を見るかどうかは選べます。"
             }
           },
           {
@@ -473,7 +462,7 @@
             "name": "むにゅは iPad でも遊べますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。"
+              "text": "はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。画面は横向きです。"
             }
           },
           {
@@ -481,31 +470,31 @@
             "name": "むにゅはどんなゲームですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "小さなイモムシ「むにゅ」が、キノコを食べながら一本道を進むアクションゲームです。画面を指でなぞると上下左右に動き、レベルが上がると葉っぱ弾で虫や岩をたおしながら進めます。"
+              "text": "いちごのフードをかぶった白いうさぎ「むにゅ」を動かして、お菓子でできた5つの世界を冒険する3Dジャンプアクションゲームです。敵を踏んだり、ゼリーで跳ねたりしながら、うばわれた「むにゅの実」を取り戻します。"
             }
           },
           {
             "@type": "Question",
-            "name": "むにゅの進化は何種類ありますか？",
+            "name": "「むにゅの実」はいくつありますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "赤・青・緑のどのキノコを多く食べたかで進化の系統が決まり、炎・氷・雷の魔法との組み合わせで、最終形態は全12種類あります。Lv.10まで育てると「伝説の姿」になります。"
+              "text": "全部で15個です。5つの世界に3つずつあり、ゴールする、敵をすべて倒す、隠れた場所を見つける、の3つの方法で手に入ります。"
             }
           },
           {
             "@type": "Question",
-            "name": "むにゅの難易度は選べますか？",
+            "name": "以前のイモムシの「むにゅ」とはちがうゲームですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい、「かんたん」「ふつう」「むずかしい」の3つの難易度があります。"
+              "text": "はい。バージョン 3.0.0 で、イモムシが進化するアクションゲームから、3Dジャンプアクションゲームに生まれ変わりました。"
             }
           },
           {
             "@type": "Question",
-            "name": "むにゅはスコアなどのデータを外部に送信しますか？",
+            "name": "むにゅは遊んだ記録などのデータを外部に送信しますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ベストスコアは端末内にのみ保存します。ランキングのためにスコアを Apple の Game Center に送信するほか、広告の表示に Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。"
+              "text": "遊んだ記録は端末内にのみ保存します。広告の表示には Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。"
             }
           },
           {
@@ -559,8 +548,8 @@
       <div class="nav-links">
         <span data-lang-slot></span>
         <a href="#features">特徴</a>
-        <a href="#evolution">進化</a>
-        <a href="#areas">エリア</a>
+        <a href="#worlds">世界</a>
+        <a href="#enemies">敵とボス</a>
         <a href="#screenshots">画面</a>
         <a href="#support">サポート</a>
       </div>
@@ -572,124 +561,109 @@
           <img class="app-icon" src="../image/icon/munyu.png" alt="むにゅのアプリアイコン" width="84" height="84" />
           <div><strong>むにゅ</strong><span>iPhone・iPad対応</span></div>
         </div>
-        <h1>食べて、<wbr />進化して、<br /><em>ボスをたおせ！</em></h1>
-        <p class="lead">小さなイモムシ「むにゅ」が、<wbr />キノコを食べながら<wbr />一本道を進むアクションゲーム。<wbr />食べたキノコの色と<wbr />魔法の組み合わせで、<wbr />いろいろな姿に進化します。<wbr />あなたのむにゅは、<wbr />どんな姿になる？</p>
+        <h1>むにゅっと、<wbr />はねる。<br /><em>お菓子の国の<wbr />大冒険！</em></h1>
+        <p class="lead">いちごうさぎの「むにゅ」と、<wbr />お菓子でできた世界を<wbr />ぴょんぴょん跳びまわる<wbr />3Dアクションゲーム。<wbr />カチコチ王に<wbr />うばわれた「むにゅの実」を<wbr />取り戻して、<wbr />やわらかい王国を<wbr />よみがえらせよう！</p>
         <div class="actions">
           <a class="button primary" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">App Storeで見る</a>
           <a class="button secondary" href="#features">特徴を見る</a>
         </div>
         <ul class="hero-note" aria-label="対応情報">
-          <li>なぞるだけのかんたん操作</li>
-          <li>最終形態は全12種類</li>
-          <li>Game Centerランキング</li>
+          <li>5つのひろい世界</li>
+          <li>集める実は全部で15個</li>
+          <li>ダウンロード無料</li>
         </ul>
       </div>
       <div class="hero-visual">
-        <img class="hero-shot left" src="../image/Munyu/screen_title.jpg" alt="いろいろな進化の姿を紹介するタイトル画面" width="739" height="1606" />
-        <img class="hero-shot right" src="../image/Munyu/screen_boss.jpg" alt="カマキリ将軍と戦うボス戦の画面" width="739" height="1606" />
-        <img class="hero-shot main" src="../image/Munyu/screen_evo.jpg" alt="マグマむにゅに進化した瞬間のプレイ画面" width="739" height="1606" />
+        <img class="hero-main" src="../image/Munyu/munyu.jpg" alt="むにゅ" width="900" height="900" />
+        <img class="hero-shot left" src="../image/Munyu/jump.jpg" alt="長押しで軌道を見ながら大ジャンプ" width="1434" height="660" />
+        <img class="hero-shot right" src="../image/Munyu/boss.jpg" alt="カチコチ王の突進をかわす" width="1434" height="660" />
       </div>
     </div>
   </header>
 
   <div class="statbar wrap" aria-label="アプリの特徴">
-    <div class="stat"><strong>全12種類</strong><span>キノコと魔法で変わる最終形態</span></div>
-    <div class="stat"><strong>Lv.10まで</strong><span>レベルが上がるたびに進化</span></div>
-    <div class="stat"><strong>3体のボス</strong><span>草原・どうくつ・夕やけの森</span></div>
+    <div class="stat"><strong>5つの世界</strong><span>野原、滝、雪山、火山、星空</span></div>
+    <div class="stat"><strong>15個の実</strong><span>ゴール・全滅・隠し場所で集める</span></div>
+    <div class="stat"><strong>4種類の敵</strong><span>さらにボスのカチコチ王も</span></div>
   </div>
 
   <main class="wrap">
     <section class="section" id="features">
       <div class="section-heading">
         <p class="section-label">FEATURES</p>
-        <h2>なぞって進んで、<wbr />どんどん強くなる。</h2>
-        <p>指でなぞるだけの操作で、キノコを食べて、虫をたおして、ボスに挑みます。</p>
+        <h2>跳ぶのが、<wbr />とにかく気持ちいい。</h2>
+        <p>左のスティックで移動、右のボタンでジャンプ。基本の操作はこれだけです。</p>
       </div>
       <div class="features">
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">👆</div>
-          <h3>なぞるだけのかんたん操作</h3>
-          <p>画面をなぞると、むにゅが上下左右に動きます。レベルが上がると葉っぱ弾を自動で撃ち、道をふさぐ虫や岩をどんどんたおして進みます。</p>
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>ねらって跳べる大ジャンプ</h3>
+          <p>ボタンを長押しするほど高く跳べます。長押し中は軌道と着地点が表示されるので、離れた足場にもねらって着地できます。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🍄</div>
-          <h3>キノコの色で進化が変わる</h3>
-          <p>赤いキノコは攻撃、青いキノコは守り、緑のキノコは魔法。どのキノコを多く食べたかで、進化の系統が決まります。レベルが上がるたびに名前と見た目が変わり、Lv.10で「伝説の姿」になります。</p>
+          <div class="feature-icon" aria-hidden="true">🤸</div>
+          <h3>3段ジャンプと壁キック</h3>
+          <p>走りながら着地に合わせてポン・ポン・ポン！と押すと、3回目は宙返りつきの大ジャンプ。ケーキの崖では、壁を蹴って登れます。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🎁</div>
-          <h3>宝箱と強化アイテム</h3>
-          <p>岩をこわしたり宝箱を開けたりすると、連射UP・弾の数UP・追尾弾・貫通弾などの強化アイテムが手に入ります。炎・氷・雷の魔法を手に入れると、専用の攻撃が使えるようになります。</p>
+          <div class="feature-icon" aria-hidden="true">🍮</div>
+          <h3>むにゅっと沈む、お菓子の足場</h3>
+          <p>ゼリー、プリン、マカロン、泡。お菓子の足場は踏むと沈みます。空中から急降下する「むにゅプレス」なら、もっと高く跳ね返ります。</p>
         </article>
         <article class="feature">
-          <div class="feature-icon" aria-hidden="true">🕳️</div>
-          <h3>ひみつの洞窟</h3>
-          <p>道のとちゅうには、キノコと宝箱がいっぱいの「ひみつの洞窟」が隠れています。見つけたら入ってみよう。うまく使えば、一気に強くなれます。</p>
+          <div class="feature-icon" aria-hidden="true">🍓</div>
+          <h3>やわらかい王国を取り戻す物語</h3>
+          <p>やわらかいものが大きらいなカチコチ王が「むにゅの実」をすべてうばい、王国は色あせてしまいました。実を集めるほど、お城の広場に色が戻ります。</p>
         </article>
       </div>
     </section>
 
-    <section class="section evo-panel" id="evolution" aria-labelledby="evo-heading">
+    <section class="section" id="worlds">
       <div class="section-heading">
-        <p class="section-label">EVOLUTION</p>
-        <h2 id="evo-heading">キノコの色 × 魔法で、<wbr />全12種類。</h2>
-        <p>Lv.2でキノコの色によって系統が決まり、Lv.5で持っている魔法によって最終形態が決まります。</p>
-      </div>
-      <div class="lines">
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--red)" aria-hidden="true"></span>ツノむにゅ</h3>
-          <p>赤いキノコ・攻撃が得意</p>
-          <ul class="forms">
-            <li>カブトむにゅ<small>魔法なし</small></li>
-            <li>マグマむにゅ<small>炎</small></li>
-            <li>ツララむにゅ<small>氷</small></li>
-            <li>イカヅチむにゅ<small>雷</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--blue)" aria-hidden="true"></span>カラむにゅ</h3>
-          <p>青いキノコ・守りが得意</p>
-          <ul class="forms">
-            <li>ヨロイむにゅ<small>魔法なし</small></li>
-            <li>ヨウガンむにゅ<small>炎</small></li>
-            <li>ヒョウザンむにゅ<small>氷</small></li>
-            <li>ライジンむにゅ<small>雷</small></li>
-          </ul>
-        </article>
-        <article class="line-card">
-          <h3><span class="mush" style="--c: var(--leaf)" aria-hidden="true"></span>ハッパむにゅ</h3>
-          <p>緑のキノコ・魔法が得意</p>
-          <ul class="forms">
-            <li>ようせいむにゅ<small>魔法なし</small></li>
-            <li>ひのとりむにゅ<small>炎</small></li>
-            <li>ゆきんこむにゅ<small>氷</small></li>
-            <li>らいちょうむにゅ<small>雷</small></li>
-          </ul>
-        </article>
-      </div>
-      <p class="evo-note">そのあとも「大」「超」「キング」「ゴッド」と強くなり、Lv.10で「伝説の〇〇むにゅ」に。ツノが伸びたり、よろいにトゲが増えたり、羽が大きくなったり、レベルごとに見た目も変わります。</p>
-    </section>
-
-    <section class="section" id="areas">
-      <div class="section-heading">
-        <p class="section-label">AREAS</p>
-        <h2>3つのエリアと、<wbr />3体のボス。</h2>
-        <p>エリアの最後にはボスが待ちかまえています。たおすと階段が現れ、次のエリアへ進めます。</p>
+        <p class="section-label">WORLDS</p>
+        <h2>お菓子でできた、<wbr />5つのひろい世界。</h2>
+        <p>お城の広場にある額縁へ飛び込むと、冒険のはじまり。「むにゅの実」を集めるほど、新しい世界が開きます。</p>
       </div>
       <div class="areas">
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_play.jpg" alt="草原で炎を吐いて戦う画面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 1</small><h3>草原 と カラス大王</h3><p>アリやハチ、テントウムシが出てくる最初のエリア。ボスは羽根をばらまくカラス大王。</p>
+          <div class="area-media"><img src="../image/Munyu/world_island.jpg" alt="しずくの島" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 1</small><h3>しずくの島</h3><p>野原と離れ島を探検して金のしずくを集め、風車の前でカチコチ王と対決。</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_cave.jpg" alt="どうくつでダンゴムシやコウモリと戦う画面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 2</small><h3>どうくつ と モグラ親方</h3><p>ダンゴムシやコウモリ、クモがひそむ暗いどうくつ。地中から顔を出すモグラ親方に注意。</p>
+          <div class="area-media"><img src="../image/Munyu/world_jelly.jpg" alt="ぷるぷる滝のぼり" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 2</small><h3>ぷるぷる滝のぼり</h3><p>動くゼリーを渡って、滝のてっぺんへ。ゼリーの上で長押しすると大ジャンプ。</p>
         </article>
         <article class="area">
-          <div class="area-media"><img src="../image/Munyu/screen_boss.jpg" alt="夕やけの森でカマキリ将軍と戦う画面" loading="lazy" width="739" height="1606" /></div>
-          <small>AREA 3</small><h3>夕やけの森 と カマキリ将軍</h3><p>クワガタやガ、カタツムリが行く手をはばむ最後の森。かまいたちと突進で襲いかかるカマキリ将軍をたおそう。</p>
+          <div class="area-media"><img src="../image/Munyu/world_ice.jpg" alt="しゃりしゃり氷の大回転" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 3</small><h3>しゃりしゃり氷の大回転</h3><p>山頂から一気にすべりおりて、旗の間を5か所通過しよう。</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_chocolate.jpg" alt="とろとろチョコ火山" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 4</small><h3>とろとろチョコ火山</h3><p>5つの封印を踏み割って火口へ。チョコの海に落ちるとハートが減ります。</p>
+        </article>
+        <article class="area">
+          <div class="area-media"><img src="../image/Munyu/world_night.jpg" alt="星めぐりの天空城" loading="lazy" width="1434" height="660" /></div>
+          <small>WORLD 5</small><h3>星めぐりの天空城</h3><p>ふわっと跳べる星空で5つの月をめぐり、天空城の前で最後の決戦。</p>
         </article>
       </div>
+    </section>
+
+    <section class="section foe-panel" id="enemies" aria-labelledby="foe-heading">
+      <div class="section-heading">
+        <p class="section-label">ENEMIES</p>
+        <h2 id="foe-heading">踏むタイミングが、<wbr />勝負の分かれ目。</h2>
+        <p>敵によって、倒し方がちがいます。5体倒すごとに、ハートが1つ回復します。</p>
+      </div>
+      <div class="foe-grid">
+        <img src="../image/Munyu/enemies.jpg" alt="敵を踏んでやっつける" loading="lazy" width="1434" height="660" />
+        <ul class="foes">
+          <li><strong>鉄の兵隊</strong><span>金色の天板を、上から踏もう。</span></li>
+          <li><strong>もち</strong><span>跳ねて追ってきます。2回踏むと倒せます。</span></li>
+          <li><strong>金平糖</strong><span>トゲが引っ込んで、金色に変わったら踏むチャンス。</span></li>
+          <li><strong>わたあめおばけ</strong><span>ふわふわ漂うおばけ。踏むと大きく跳ねます。</span></li>
+        </ul>
+      </div>
+      <p class="foe-note">ボスはカチコチ王。床の赤い矢印を見て突進をかわし、止まったところで王冠を踏もう。3回踏めば勝利です。</p>
     </section>
 
     <section class="section" id="screenshots">
@@ -699,12 +673,12 @@
         <p>横にスクロールして、すべての画面を見られます。</p>
       </div>
       <div class="gallery" aria-label="むにゅのスクリーンショット">
-        <figure><img src="../image/Munyu/01_title.jpg" alt="食べて、進化して、ボスをたおせ！" loading="lazy" width="739" height="1606" /><figcaption>食べて、進化して、ボスをたおせ</figcaption></figure>
-        <figure><img src="../image/Munyu/02_evo.jpg" alt="キノコの色で進化が変わる！" loading="lazy" width="739" height="1606" /><figcaption>キノコの色で進化が変わる</figcaption></figure>
-        <figure><img src="../image/Munyu/03_forms.jpg" alt="最終形態は全12種類！" loading="lazy" width="739" height="1606" /><figcaption>最終形態は全12種類</figcaption></figure>
-        <figure><img src="../image/Munyu/04_play.jpg" alt="なぞるだけのかんたん操作！" loading="lazy" width="739" height="1606" /><figcaption>なぞるだけのかんたん操作</figcaption></figure>
-        <figure><img src="../image/Munyu/05_boss.jpg" alt="3体の強力なボスにいどめ！" loading="lazy" width="739" height="1606" /><figcaption>3体のボスにいどむ</figcaption></figure>
-        <figure><img src="../image/Munyu/06_cave.jpg" alt="3つのエリアを大冒険！" loading="lazy" width="739" height="1606" /><figcaption>3つのエリアを大冒険</figcaption></figure>
+        <figure><img src="../image/Munyu/castle.jpg" alt="お城の広場から冒険へ" loading="lazy" width="1434" height="660" /><figcaption>お城の広場から冒険へ</figcaption></figure>
+        <figure><img src="../image/Munyu/jump.jpg" alt="長押しで軌道を見ながら大ジャンプ" loading="lazy" width="1434" height="660" /><figcaption>長押しで軌道を見ながら大ジャンプ</figcaption></figure>
+        <figure><img src="../image/Munyu/enemies.jpg" alt="敵を踏んでやっつける" loading="lazy" width="1434" height="660" /><figcaption>敵を踏んでやっつける</figcaption></figure>
+        <figure><img src="../image/Munyu/boss.jpg" alt="カチコチ王の突進をかわす" loading="lazy" width="1434" height="660" /><figcaption>カチコチ王の突進をかわす</figcaption></figure>
+        <figure><img src="../image/Munyu/slide.jpg" alt="氷の山をすべりおりる" loading="lazy" width="1434" height="660" /><figcaption>氷の山をすべりおりる</figcaption></figure>
+        <figure><img src="../image/Munyu/story.jpg" alt="むにゅ王国の物語" loading="lazy" width="1434" height="660" /><figcaption>むにゅ王国の物語</figcaption></figure>
       </div>
     </section>
 
@@ -716,27 +690,27 @@
       <div class="faq-list">
         <details class="faq-item">
           <summary>むにゅは無料で遊べますか？</summary>
-          <div class="faq-answer"><p>むにゅは、App Store から無料でダウンロードできます。</p></div>
+          <div class="faq-answer"><p>むにゅは、App Store から無料でダウンロードできます。ゲームオーバーのときに動画広告を最後まで見ると、続きから再開できます。広告を見るかどうかは選べます。</p></div>
         </details>
         <details class="faq-item">
           <summary>むにゅは iPad でも遊べますか？</summary>
-          <div class="faq-answer"><p>はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。</p></div>
+          <div class="faq-answer"><p>はい、むにゅは iPhone と iPad に対応しています。iOS 17.0 以降が必要です。画面は横向きです。</p></div>
         </details>
         <details class="faq-item">
           <summary>むにゅはどんなゲームですか？</summary>
-          <div class="faq-answer"><p>小さなイモムシ「むにゅ」が、キノコを食べながら一本道を進むアクションゲームです。画面を指でなぞると上下左右に動き、レベルが上がると葉っぱ弾で虫や岩をたおしながら進めます。</p></div>
+          <div class="faq-answer"><p>いちごのフードをかぶった白いうさぎ「むにゅ」を動かして、お菓子でできた5つの世界を冒険する3Dジャンプアクションゲームです。敵を踏んだり、ゼリーで跳ねたりしながら、うばわれた「むにゅの実」を取り戻します。</p></div>
         </details>
         <details class="faq-item">
-          <summary>むにゅの進化は何種類ありますか？</summary>
-          <div class="faq-answer"><p>赤・青・緑のどのキノコを多く食べたかで進化の系統が決まり、炎・氷・雷の魔法との組み合わせで、最終形態は全12種類あります。Lv.10まで育てると「伝説の姿」になります。</p></div>
+          <summary>「むにゅの実」はいくつありますか？</summary>
+          <div class="faq-answer"><p>全部で15個です。5つの世界に3つずつあり、ゴールする、敵をすべて倒す、隠れた場所を見つける、の3つの方法で手に入ります。</p></div>
         </details>
         <details class="faq-item">
-          <summary>むにゅの難易度は選べますか？</summary>
-          <div class="faq-answer"><p>はい、「かんたん」「ふつう」「むずかしい」の3つの難易度があります。</p></div>
+          <summary>以前のイモムシの「むにゅ」とはちがうゲームですか？</summary>
+          <div class="faq-answer"><p>はい。バージョン 3.0.0 で、イモムシが進化するアクションゲームから、3Dジャンプアクションゲームに生まれ変わりました。</p></div>
         </details>
         <details class="faq-item">
-          <summary>むにゅはスコアなどのデータを外部に送信しますか？</summary>
-          <div class="faq-answer"><p>ベストスコアは端末内にのみ保存します。ランキングのためにスコアを Apple の Game Center に送信するほか、広告の表示に Google AdMob を利用しています。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
+          <summary>むにゅは遊んだ記録などのデータを外部に送信しますか？</summary>
+          <div class="faq-answer"><p>遊んだ記録は端末内にのみ保存します。広告の表示には Google AdMob を利用しています。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div>
         </details>
         <details class="faq-item">
           <summary>むにゅの問い合わせや不具合の報告はどこにすればいいですか？</summary>
@@ -747,7 +721,7 @@
 
     <section class="download-cta" aria-label="むにゅをダウンロード">
       <img class="download-icon" src="../image/icon/munyu.png" alt="" width="92" height="92" />
-      <div class="download-copy"><h2>あなたのむにゅは、<wbr />どんな姿に進化する？</h2><p>なぞるだけで遊べる、イモムシの進化アクション。</p></div>
+      <div class="download-copy"><h2>さあ、額縁の向こうへ。</h2><p>やわらかい王国が、むにゅを待っています。</p></div>
       <a class="button" href="https://apps.apple.com/jp/app/id1461761608" target="_blank" rel="noopener">App Storeで見る</a>
     </section>
 
@@ -759,7 +733,7 @@
       </article>
       <article class="support-card">
         <h2>プライバシー</h2>
-        <p>ベストスコアは端末内に保存します。ランキングのためにスコアを Game Center に送信します。また、広告の表示に Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。</p>
+        <p>遊んだ記録は端末内に保存します。また、広告の表示に Google AdMob を利用しています。詳しくはプライバシーポリシーをご覧ください。</p>
         <a class="text-link" href="../privacy.html">プライバシーポリシーを読む</a>
       </article>
       <article class="support-card">
