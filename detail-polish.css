@@ -1,0 +1,25 @@
+/* Shared finishing layer for app detail pages.
+   It keeps each app's own colours and hero, while aligning spacing,
+   interaction states, and the older support-style pages with the gallery. */
+::selection{background:#ffc93d;color:#19182e}
+html{scroll-behavior:smooth}
+a,button{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid #5b8cff;outline-offset:3px}
+.button,.btn{transition:translate .16s ease,box-shadow .16s ease,background .16s ease}
+.button:hover,.btn:hover{translate:0 -2px}
+.feature,.faq-item,.gallery img,.area,.foe-grid>*{transition:translate .18s ease,box-shadow .18s ease}
+.feature:hover,.faq-item:hover{translate:0 -3px}
+.gallery img:hover{translate:0 -4px}
+.download-cta{box-shadow:8px 8px 0 rgba(25,24,46,.9)}
+/* Older detail pages use header + .container + .section instead of .hero-grid. */
+body:not(:has(.hero-grid)){background:radial-gradient(#eadfc8 1.5px,transparent 1.7px) 0 0/22px 22px,#fff7e6;color:#19182e}
+body:not(:has(.hero-grid))>header{border-bottom:3px solid #19182e;padding:clamp(48px,8vw,84px) 20px}
+body:not(:has(.hero-grid))>header h1{letter-spacing:-.025em;text-shadow:4px 4px 0 rgba(25,24,46,.35)}
+body:not(:has(.hero-grid)) .container{max-width:1040px;padding:34px 20px 64px}
+body:not(:has(.hero-grid)) .section{border:3px solid #19182e;border-radius:26px;box-shadow:6px 6px 0 #19182e;padding:clamp(24px,4vw,38px);margin-bottom:24px}
+body:not(:has(.hero-grid)) .section h2{border-bottom:3px solid #ffc93d;padding-bottom:10px;letter-spacing:-.015em}
+body:not(:has(.hero-grid)) .btn{border:2.5px solid #19182e;border-radius:999px;background:#19182e;box-shadow:3px 3px 0 #ff5a5f}
+body:not(:has(.hero-grid)) .btn:hover{background:#ffc93d;color:#19182e}
+body:not(:has(.hero-grid)) .screenshot,body:not(:has(.hero-grid)) .media-card img{border:3px solid #19182e;border-radius:22px;box-shadow:5px 5px 0 #19182e}
+body:not(:has(.hero-grid)) footer{padding:34px 20px 48px;color:#625f78;font-weight:650}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.btn,.feature,.faq-item,.gallery img,.area{transition:none}}
