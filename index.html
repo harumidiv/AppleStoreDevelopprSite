@@ -47,7 +47,7 @@
   .phone:hover{translate:0 -8px;rotate:0deg}.phone.main:hover{translate:-50% -8px}
   @keyframes float{0%,100%{margin-top:0}50%{margin-top:-10px}}
   .stickers{display:grid;grid-template-columns:repeat(20,1fr);gap:9px;margin:24px auto 2px;padding-inline:4px}
-  .stickers a{display:block;aspect-ratio:1;border:2.5px solid var(--ink);border-radius:26%;background:var(--paper);box-shadow:3px 3px 0 var(--ink);overflow:hidden;rotate:var(--tilt,0deg);transition:rotate .15s ease,scale .15s ease;animation:stick .45s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*35ms)}
+  .stickers a{display:block;aspect-ratio:1;border:2.5px solid var(--ink);border-radius:26%;background:var(--paper);box-shadow:3px 3px 0 var(--ink);overflow:hidden;rotate:var(--tilt,0deg);transition:rotate .15s ease,scale .15s ease;animation:stick .45s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*15ms)}
   .stickers a:hover{rotate:0deg;scale:1.14;z-index:2}.stickers img{width:100%;height:100%;object-fit:cover}
   @keyframes stick{from{opacity:0;scale:.4}to{opacity:1;scale:1}}
   .filters{position:sticky;top:0;z-index:20;margin-top:28px;padding:13px 0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
@@ -99,7 +99,7 @@
     .hero h1{font-size:3.15rem}.showcase{min-height:410px}.phone{width:43%;border-radius:26px}
     .phone.left{top:62px}.phone.right{top:62px}.grid{grid-template-columns:1fr}.feature{flex-direction:column}
     .feature-top{min-height:190px;border-right:0;border-bottom:var(--line)}.section-head{display:block}.section-note{margin-top:8px;text-align:left}
-    .stickers{gap:7px}.hero-links .pill{flex:1;justify-content:center}
+    .stickers{gap:7px}.hero-links{flex-wrap:nowrap;gap:9px}.hero-links .pill{flex:1;justify-content:center;padding:0 10px;font-size:.82rem;white-space:nowrap}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stickers a,.phone.main{animation:none}.phone,.pill,.chip,.feature,.card,.btn{transition:none}}
 </style>
